@@ -8,3 +8,9 @@ Fetched: 2026-11-28
   License: Public domain
   URL:     https://commons.wikimedia.org/wiki/File:Eisenhower_Interstate_System_sign.jpg
 
+11_eisenhower.jpg
+  Title:   File:Eisenhower official.jpg
+  Author:  White House
+  License: Public domain
+  URL:     https://commons.wikimedia.org/wiki/File:Eisenhower_official.jpg
+
