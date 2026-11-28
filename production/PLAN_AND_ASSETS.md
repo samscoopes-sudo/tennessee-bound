@@ -2,8 +2,9 @@
 ## Revised Style Plan + Full Asset Manifest (for approval before build)
 
 **Format:** 16:9, 1920×1080, 30 fps · **Runtime:** ~16–18 min (~2,450 words @ ~140 wpm)
-**Editorial density:** ~110–150 cuts, avg 5–8 s, **varied** (hero shots hold longest, cutaways shortest) · ~1 strong archival image per 8–12 s → **~90–110 archival stills/clips** + graphic beats
-**Voice:** older white US male — **Kokoro `am_onyx`** (first choice, deepest/gravelliest), **`am_michael`** safe default; Piper `ryan` fallback. *Audition clips to be confirmed by ear.*
+**Editorial density:** ~120–135 cuts, **avg 7–8 s**, **varied** (hero shots hold longest, cutaways shortest; min motion on every clip) · ~1 strong archival image per ~10 s → **~75–95 archival stills/clips** + graphic beats
+**Voice:** **Kokoro `am_onyx`** — CONFIRMED (older white US male, deepest/gravelliest). `am_michael` fallback only if a specific line misreads.
+**Pacing guardrail (anti-slideshow):** track live clip count + a shot-length histogram; enforce hold-time variance (no run of similar-length static holds), ≥1 active technique per clip, ≤4 transition types, no two adjacent cuts sharing subject AND scale.
 **Constraints:** free/local only · no live per-frame `scale()` on text/full frames (glitch-free) · real footage via your machine (container blocked for Wikimedia/LoC/NARA)
 
 ---
@@ -110,6 +111,11 @@
 **Legend:** `[EXACT]` = verified/deterministic direct URL · `[PICK]` = guaranteed-resolve curated page — open it and grab the best **PD / CC-BY** frame, then download with the same command pattern. *(Container is blocked for these hosts, so `[PICK]` slots are selected by you on your machine; I can convert any `[PICK]` to `[EXACT]` on request or during build via your browser.)*
 
 **Download folder convention:** save everything under `footage/` using the **target filename** given.
+
+### 4·0) Footage delivery workflow (container is blocked; you download)
+1. I give you **copy-paste download commands** (below) → you run them on your PC; files land in one local folder using the exact target filenames.
+2. You expose that folder via **Remote Control** (Claude desktop app → Settings → Claude Code → Remote Control).
+3. I **attach to that folder** and pull the frames into the in-container `footage/` for the Remotion render (render stays in this container, which has the pinned Chromium + engines). I'll convert any `[PICK]` to an exact file at that point by eye.
 
 ### 4a) Download command patterns
 ```bash

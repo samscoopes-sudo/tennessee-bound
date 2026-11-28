@@ -6,4 +6,11 @@ venv/
 /tmp/
 *.mp4
 *.mov
+*.wav
+*.mp3
+*.aac
+*.flac
+# downloaded footage lives locally / on user's machine, not in git
+/footage/*
+!/footage/.gitkeep
 !style-presets/*
