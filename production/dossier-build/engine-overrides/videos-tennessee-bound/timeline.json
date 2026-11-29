@@ -1,0 +1,21 @@
+{
+  "fps": 30,
+  "duration": 63.94,
+  "voice": "mix.wav",
+  "ev": {
+    "title":     { "kind": "type", "t": 0.5,  "text": "A NUMBER THAT SHOULD BOTHER YOU", "cps": 17, "ding": true },
+    "eastTN":    { "kind": "type", "t": 9.4,  "text": "EAST TENNESSEE", "cps": 14 },
+    "wrongLbl":  { "kind": "type", "t": 17.7, "text": "ONE BIG THING WRONG", "cps": 18, "ding": true },
+    "circle":    { "kind": "draw", "t": 18.03, "dur": 0.95 },
+    "s1":        { "kind": "type", "t": 40.27, "text": "THE HOME PRICE", "cps": 24 },
+    "s2":        { "kind": "type", "t": 42.35, "text": "THE INCOME TAX", "cps": 24 },
+    "s3":        { "kind": "type", "t": 44.76, "text": "THE WEATHER", "cps": 24 },
+    "strike1":   { "kind": "draw", "t": 41.3, "dur": 0.3 },
+    "strike2":   { "kind": "draw", "t": 43.5, "dur": 0.3 },
+    "strike3":   { "kind": "draw", "t": 45.2, "dur": 0.3 },
+    "quiet":     { "kind": "type", "t": 52.4, "text": "THE QUIET ONES", "cps": 16, "ding": true },
+    "brand":     { "kind": "type", "t": 55.4, "text": "TENNESSEE BOUND", "cps": 13, "ding": true },
+    "brandLine": { "kind": "draw", "t": 56.6, "dur": 0.8 }
+  },
+  "sfx": []
+}
