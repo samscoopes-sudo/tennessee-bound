@@ -140,23 +140,39 @@ def loc_search(url_base, slot, limit=20):
 def main():
     fetch_maps()
     fetch_exact_photos()
-    # Towns / main streets
-    commons_category("Jonesborough, Tennessee", "town_jonesborough", 12)
-    commons_category("Greeneville, Tennessee", "town_greeneville", 10)
-    commons_category("Rogersville, Tennessee", "town_rogersville", 6)
-    commons_category("Elizabethton, Tennessee", "town_elizabethton", 6)
+    # Towns / main streets (East TN) — widened
+    for cat, slot, n in [
+        ("Jonesborough, Tennessee","town_jonesborough",20),
+        ("Greeneville, Tennessee","town_greeneville",16),
+        ("Rogersville, Tennessee","town_rogersville",10),
+        ("Elizabethton, Tennessee","town_elizabethton",10),
+        ("Dandridge, Tennessee","town_dandridge",8),
+        ("Sevierville, Tennessee","town_sevierville",8),
+        ("Kingsport, Tennessee","town_kingsport",10),
+        ("Johnson City, Tennessee","town_johnsoncity",10),
+        ("Bristol, Tennessee","town_bristol",8),
+    ]:
+        commons_category(cat, slot, n)
     # Landscapes / seasons
-    commons_category("Great Smoky Mountains National Park", "landscapes", 24)
-    commons_category("Cades Cove", "landscapes_cadescove", 8)
+    commons_category("Great Smoky Mountains National Park", "landscapes", 40)
+    commons_category("Cades Cove", "landscapes_cadescove", 14)
+    commons_category("Blue Ridge Mountains", "landscapes_blueridge", 14)
+    commons_category("Autumn in Tennessee", "landscapes_autumn", 10)
     # Government / courthouses
-    commons_category("Tennessee State Capitol", "gov_capitol", 6)
-    commons_category("Courthouses in Tennessee", "courthouses", 14)
+    commons_category("Tennessee State Capitol", "gov_capitol", 8)
+    commons_category("Courthouses in Tennessee", "courthouses", 24)
     # Healthcare
-    commons_category("Hospitals in Tennessee", "healthcare", 10)
+    commons_category("Hospitals in Tennessee", "healthcare", 16)
     # Archival East-TN (TVA / Lewis Hine)
-    commons_category("Lewis Hine's photographs for the Tennessee Valley Authority", "archival_tva", 16)
-    # LoC FSA/OWI Tennessee (public domain) — community life, farms, towns, stores
-    loc_search("https://www.loc.gov/collections/fsa-owi-black-and-white-negatives/?q=Tennessee", "archival_fsa_tn", 30)
+    commons_category("Lewis Hine's photographs for the Tennessee Valley Authority", "archival_tva", 25)
+    # Articles / newspapers / documents (for the red-pen highlight beats)
+    commons_category("Newspapers of Tennessee", "articles_commons", 20)
+    # LoC: FSA/OWI Tennessee (PD) — community life, farms, towns, stores
+    loc_search("https://www.loc.gov/collections/fsa-owi-black-and-white-negatives/?q=Tennessee", "archival_fsa_tn", 50)
+    # LoC: broad Tennessee photo B-roll (PD / no known restrictions)
+    loc_search("https://www.loc.gov/photos/?q=Tennessee+mountains+farm+town", "loc_tn_broll", 40)
+    # LoC: Tennessee newspapers (Chronicling America, PD) — article clippings
+    loc_search("https://www.loc.gov/search/?q=Tennessee+newspaper&fa=original-format:newspaper", "articles_loc", 30)
 
     # write credits
     os.makedirs(ROOT, exist_ok=True)
