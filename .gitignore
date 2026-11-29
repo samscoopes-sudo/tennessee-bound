@@ -15,5 +15,8 @@ venv/
 !/footage/.gitkeep
 !style-presets/*
 *.log
+*.png
 production/scene01/plates/
+production/scene01/ai/
+production/pub/
 production/**/out/

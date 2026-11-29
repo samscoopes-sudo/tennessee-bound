@@ -6,8 +6,8 @@
     "surfaceColor": "#1A140E",
     "textColor": "#F2E9D8",
     "mutedTextColor": "#9A8B73",
-    "headingFont": "Space Grotesk",
-    "bodyFont": "Space Grotesk",
+    "headingFont": "Playfair Display",
+    "bodyFont": "Playfair Display",
     "monoFont": "JetBrains Mono",
     "chartColors": ["#D9A441", "#B5502A", "#6E7F58", "#9A8B73", "#C8882E", "#7A5230"],
     "springConfig": { "damping": 22, "stiffness": 120, "mass": 1 },
@@ -17,17 +17,17 @@
   },
   "tailPaddingSeconds": 0.6,
   "audio": {
-    "narration": { "src": "/home/user/tennessee-bound/production/narration/s01_coldopen.wav", "volume": 1.0 }
+    "narration": { "src": "scene01/s01_coldopen.wav", "volume": 1.0 }
   },
   "cuts": [
-    { "id": "s1c1", "source": "/home/user/tennessee-bound/production/scene01/plates/p1_dusk_ridge.jpg", "animation": "zoom-in",            "in_seconds": 0.0,  "out_seconds": 9.0 },
-    { "id": "s1c2", "source": "/home/user/tennessee-bound/production/scene01/plates/p3_empty_road.jpg", "animation": "ken-burns",           "in_seconds": 9.0,  "out_seconds": 17.0 },
+    { "id": "s1c1", "source": "scene01/p1_dusk_ridge.jpg", "animation": "zoom-in",            "in_seconds": 0.0,  "out_seconds": 9.0 },
+    { "id": "s1c2", "source": "scene01/p3_empty_road.jpg", "animation": "ken-burns",           "in_seconds": 9.0,  "out_seconds": 17.0 },
     { "id": "s1c3", "type": "text_card", "text": "one big thing\nwrong", "fontSize": 120, "backgroundOverlay": 0.0, "color": "#F2E9D8", "in_seconds": 17.0, "out_seconds": 23.5 },
-    { "id": "s1c4", "source": "/home/user/tennessee-bound/production/scene01/plates/p4_sold_sign.jpg", "animation": "zoom-out",           "in_seconds": 23.5, "out_seconds": 31.0 },
-    { "id": "s1c5", "source": "/home/user/tennessee-bound/production/scene01/plates/p5_empty_room.jpg", "animation": "ken-burns-slow-zoom", "in_seconds": 31.0, "out_seconds": 39.0 },
-    { "id": "s1c6", "source": "/home/user/tennessee-bound/production/scene01/plates/p2_fog_valley.jpg", "animation": "zoom-in",            "in_seconds": 39.0, "out_seconds": 48.0 },
-    { "id": "s1c7", "source": "/home/user/tennessee-bound/production/scene01/plates/p6_porch_dusk.jpg", "animation": "ken-burns",           "in_seconds": 48.0, "out_seconds": 59.0 },
-    { "id": "s1c8", "source": "/home/user/tennessee-bound/production/scene01/plates/p1_dusk_ridge.jpg", "animation": "zoom-out",           "in_seconds": 59.0, "out_seconds": 70.2 }
+    { "id": "s1c4", "source": "scene01/p4_sold_sign.jpg", "animation": "zoom-out",           "in_seconds": 23.5, "out_seconds": 31.0 },
+    { "id": "s1c5", "source": "scene01/p5_empty_room.jpg", "animation": "ken-burns-slow-zoom", "in_seconds": 31.0, "out_seconds": 39.0 },
+    { "id": "s1c6", "source": "scene01/p2_fog_valley.jpg", "animation": "zoom-in",            "in_seconds": 39.0, "out_seconds": 48.0 },
+    { "id": "s1c7", "source": "scene01/p6_porch_dusk.jpg", "animation": "ken-burns",           "in_seconds": 48.0, "out_seconds": 59.0 },
+    { "id": "s1c8", "source": "scene01/p1_dusk_ridge.jpg", "animation": "zoom-out",           "in_seconds": 59.0, "out_seconds": 70.2 }
   ],
   "overlays": [
     { "type": "section_title", "text": "EAST TENNESSEE", "accentColor": "#D9A441", "position": "bottom-left", "in_seconds": 2.5, "out_seconds": 8.5 },
