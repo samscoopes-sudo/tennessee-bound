@@ -29,8 +29,8 @@ def grade(im):
     r = np.sqrt(((xx-cx)/(w*0.72))**2 + ((yy-cy)/(h*0.72))**2)
     vig = np.clip(1.0 - 0.38*np.clip(r-0.35,0,None), 0.55, 1.0)[...,None]
     a = a * vig
-    # fine grain
-    a = a + np.random.normal(0, 0.012, a.shape).astype(np.float32)
+    # NOTE: no baked grain — grain is added in post (ffmpeg temporal) so it does
+    # not crawl/shimmer when the Ken Burns motion resamples the still.
     a = np.clip(a, 0, 1)
     return Image.fromarray((a*255).astype(np.uint8), "RGB")
 
