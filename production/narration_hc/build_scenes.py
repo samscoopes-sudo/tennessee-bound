@@ -106,7 +106,7 @@ SC = [
  ("The others cover population trends", "KINETIC", {"eye":"A SIX-VARIABLE SCORECARD","l1":"Healthcare is one of six.","l2":"Population · Employers · Aging-in-place · Hazards · Taxes","hi":"one of six","size":48}),
  ("It has four fully worked county examples", "PHOTO", {"src":"realestate_web1","kick":"WORKED EXAMPLES + BLANK WORKSHEET","cap":"Four counties, scored start to finish.","hi":""}),
  ("including two counties that look great on paper", "PHOTO", {"src":"house3","cap":"Two that look great — until you dig in.","hi":"look great"}),
- ("The link is in the description", "KINETIC", {"eye":"LINK IN THE DESCRIPTION","l1":"tennesseebound.it.com","hi":"tennesseebound","size":80,"center":True}),
+ ("The link is in the description", "KINETIC", {"eye":"LINK IN THE DESCRIPTION","l1":"tennesseebound.it.com","hi":"tennesseebound","size":80,"center":True,"qr":True}),
  ("Let me bring this back to the big picture", "PHOTO", {"src":"smokies2","kick":"TO BE FAIR TO TENNESSEE","cap":"Some of the best retirement counties in the South.","hi":"best"}),
  ("If you land in the right part", "PHOTO", {"src":"farm1","cap":"Stable care. Reasonable taxes. Real beauty.","hi":""}),
  ("your retirement dollars will go further", "PHOTO", {"src":"downtown1","kick":"YOUR DOLLARS GO FURTHER","cap":"Further than almost any state in the country.","hi":"almost any"}),

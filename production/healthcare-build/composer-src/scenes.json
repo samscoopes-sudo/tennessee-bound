@@ -848,6 +848,7 @@
   "l1": "tennesseebound.it.com",
   "size": 80,
   "center": true,
+  "qr": true,
   "hiAtF": 34,
   "hi": "tennesseebound"
  },
