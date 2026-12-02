@@ -1,0 +1,292 @@
+[
+ {
+  "id": "b01_cnbc50",
+  "engine": "MapUSA",
+  "start": 0.0,
+  "end": 19.78,
+  "dur": 19.78,
+  "startF": 0,
+  "durF": 593,
+  "anchor": "A few months ago"
+ },
+ {
+  "id": "b02_headlines",
+  "engine": "Beat2",
+  "start": 19.78,
+  "end": 37.46,
+  "dur": 17.68,
+  "startF": 593,
+  "durF": 530,
+  "anchor": "That headline traveled fast"
+ },
+ {
+  "id": "b03_analogy",
+  "engine": "Beat3",
+  "start": 37.46,
+  "end": 51.2,
+  "dur": 13.74,
+  "startF": 1124,
+  "durF": 412,
+  "anchor": "Here's why I'm bringing"
+ },
+ {
+  "id": "b04_95counties",
+  "engine": "MapTN",
+  "start": 51.2,
+  "end": 76.68,
+  "dur": 25.48,
+  "startF": 1536,
+  "durF": 764,
+  "anchor": "Tennessee has ninety five counties"
+ },
+ {
+  "id": "b05_nottaxes",
+  "engine": "IconRow",
+  "start": 76.68,
+  "end": 116.79,
+  "dur": 40.11,
+  "startF": 2300,
+  "durF": 1203,
+  "anchor": "Today we're going to talk"
+ },
+ {
+  "id": "b06_celina",
+  "engine": "Locator",
+  "start": 116.79,
+  "end": 148.86,
+  "dur": 32.07,
+  "startF": 3504,
+  "durF": 962,
+  "anchor": "Let me tell you about a place"
+ },
+ {
+  "id": "b07_chamber",
+  "engine": "Scenery",
+  "start": 148.86,
+  "end": 171.32,
+  "dur": 22.46,
+  "startF": 4466,
+  "durF": 674,
+  "anchor": "The local chamber of commerce"
+ },
+ {
+  "id": "b08_closed",
+  "engine": "Stamp",
+  "start": 171.32,
+  "end": 173.32,
+  "dur": 2.0,
+  "startF": 5140,
+  "durF": 60,
+  "anchor": "Then the hospital closed"
+ },
+ {
+  "id": "b09_drivetime",
+  "engine": "DriveTime",
+  "start": 173.32,
+  "end": 214.74,
+  "dur": 41.42,
+  "startF": 5200,
+  "durF": 1243,
+  "anchor": "Celina had a twenty five bed"
+ },
+ {
+  "id": "b10_seattlequote",
+  "engine": "Quote",
+  "start": 214.74,
+  "end": 251.83,
+  "dur": 37.09,
+  "startF": 6442,
+  "durF": 1113,
+  "anchor": "One of the women who'd moved"
+ },
+ {
+  "id": "b11_17closures",
+  "engine": "Timeline",
+  "start": 251.83,
+  "end": 259.35,
+  "dur": 7.52,
+  "startF": 7555,
+  "durF": 226,
+  "anchor": "And Celina is not unique"
+ },
+ {
+  "id": "b12_txvstn",
+  "engine": "BarsVs",
+  "start": 259.35,
+  "end": 277.74,
+  "dur": 18.39,
+  "startF": 7781,
+  "durF": 552,
+  "anchor": "That's the second highest number"
+ },
+ {
+  "id": "b13_21counties",
+  "engine": "MapCount",
+  "start": 277.74,
+  "end": 290.45,
+  "dur": 12.71,
+  "startF": 8332,
+  "durF": 381,
+  "anchor": "As of the most recent data"
+ },
+ {
+  "id": "b14_emergency",
+  "engine": "AmbClock",
+  "start": 290.45,
+  "end": 314.51,
+  "dur": 24.06,
+  "startF": 8714,
+  "durF": 722,
+  "anchor": "If you live in one of those counties"
+ },
+ {
+  "id": "b15_meigs",
+  "engine": "Timer",
+  "start": 314.51,
+  "end": 332.34,
+  "dur": 17.83,
+  "startF": 9435,
+  "durF": 535,
+  "anchor": "There was a case in Meigs"
+ },
+ {
+  "id": "b16_overlap",
+  "engine": "Overlap",
+  "start": 332.34,
+  "end": 364.73,
+  "dur": 32.39,
+  "startF": 9970,
+  "durF": 972,
+  "anchor": "Now here's why this matters"
+ },
+ {
+  "id": "b17_causechain",
+  "engine": "CauseChain",
+  "start": 364.73,
+  "end": 386.39,
+  "dur": 21.66,
+  "startF": 10942,
+  "durF": 650,
+  "anchor": "Low reimbursement rates"
+ },
+ {
+  "id": "b18_risk",
+  "engine": "RiskBars",
+  "start": 386.39,
+  "end": 410.18,
+  "dur": 23.79,
+  "startF": 11592,
+  "durF": 714,
+  "anchor": "A twenty twenty six report found"
+ },
+ {
+  "id": "b19_200k",
+  "engine": "StatSlam",
+  "start": 410.18,
+  "end": 445.13,
+  "dur": 34.95,
+  "startF": 12305,
+  "durF": 1048,
+  "anchor": "And it goes deeper than hospitals"
+ },
+ {
+  "id": "b20_lifeexp",
+  "engine": "RankBar",
+  "start": 445.13,
+  "end": 455.72,
+  "dur": 10.59,
+  "startF": 13354,
+  "durF": 318,
+  "anchor": "Tennessee's overall state life expectancy"
+ },
+ {
+  "id": "b21_vs",
+  "engine": "HeadToHead",
+  "start": 455.72,
+  "end": 490.11,
+  "dur": 34.39,
+  "startF": 13672,
+  "durF": 1032,
+  "anchor": "Williamson County, which is south"
+ },
+ {
+  "id": "b22_access",
+  "engine": "AccessInfo",
+  "start": 490.11,
+  "end": 528.58,
+  "dur": 38.47,
+  "startF": 14703,
+  "durF": 1154,
+  "anchor": "And the driver of that gap"
+ },
+ {
+  "id": "b23_checklist",
+  "engine": "Checklist",
+  "start": 528.58,
+  "end": 704.43,
+  "dur": 175.85,
+  "startF": 15857,
+  "durF": 5275,
+  "anchor": "So what do you actually do"
+ },
+ {
+  "id": "b24_ledger",
+  "engine": "ProductCard",
+  "start": 704.43,
+  "end": 747.08,
+  "dur": 42.65,
+  "startF": 21133,
+  "durF": 1280,
+  "anchor": "This is exactly the kind of problem"
+ },
+ {
+  "id": "b25_fair",
+  "engine": "SceneryWarm",
+  "start": 747.08,
+  "end": 783.63,
+  "dur": 36.55,
+  "startF": 22412,
+  "durF": 1096,
+  "anchor": "Let me bring this back to the big"
+ },
+ {
+  "id": "b26_95places",
+  "engine": "Shimmer",
+  "start": 783.63,
+  "end": 816.0,
+  "dur": 32.37,
+  "startF": 23509,
+  "durF": 971,
+  "anchor": "But the key phrase is the right part"
+ },
+ {
+  "id": "b27_twocounty",
+  "engine": "SplitScreen",
+  "start": 816.0,
+  "end": 833.18,
+  "dur": 17.18,
+  "startF": 24480,
+  "durF": 515,
+  "anchor": "Both of those counties exist"
+ },
+ {
+  "id": "b28_averaged",
+  "engine": "Recap",
+  "start": 833.18,
+  "end": 861.3,
+  "dur": 28.12,
+  "startF": 24995,
+  "durF": 844,
+  "anchor": "That CNBC ranking that called"
+ },
+ {
+  "id": "b29_cta",
+  "engine": "CTA",
+  "start": 861.3,
+  "end": 947.07,
+  "dur": 85.77,
+  "startF": 25839,
+  "durF": 2573,
+  "anchor": "If this video showed you"
+ }
+]

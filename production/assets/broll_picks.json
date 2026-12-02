@@ -1,0 +1,702 @@
+{
+ "smokies1": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Smoky_Mountain_Vista_from_Andrews_Bald.JPG/1920px-Smoky_Mountain_Vista_from_Andrews_Bald.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3888,
+  "h": 2592,
+  "ratio": 1.5,
+  "lic": "CC BY-SA 3.0",
+  "artist": "Scott Basford",
+  "desc": "https://commons.wikimedia.org/wiki/File:Smoky_Mountain_Vista_from_Andrews_Bald.JPG",
+  "term": "Great Smoky Mountains National Park vista"
+ },
+ "smokies2": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/View_east_from_Clingman%27s_Dome_GSMNP_NC1.jpg/1920px-View_east_from_Clingman%27s_Dome_GSMNP_NC1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5472,
+  "h": 3456,
+  "ratio": 1.5833333333333333,
+  "lic": "CC BY-SA 4.0",
+  "artist": "Acroterion",
+  "desc": "https://commons.wikimedia.org/wiki/File:View_east_from_Clingman%27s_Dome_GSMNP_NC1.jpg",
+  "term": "Clingmans Dome"
+ },
+ "smokies3": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Blue_Ridge_%28Great_Smoky_Mountains%2C_Tennessee%2C_USA%29_1.jpg/1920px-Blue_Ridge_%28Great_Smoky_Mountains%2C_Tennessee%2C_USA%29_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3008,
+  "h": 1799,
+  "ratio": 1.6720400222345748,
+  "lic": "CC BY 2.0",
+  "artist": "James St. John",
+  "desc": "https://commons.wikimedia.org/wiki/File:Blue_Ridge_(Great_Smoky_Mountains,_Tennessee,_USA)_1.jpg",
+  "term": "Blue Ridge Mountains Tennessee"
+ },
+ "fallcolor1": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/On_a_fallen_tree_in_the_autumn_%28Unsplash%29.jpg/1920px-On_a_fallen_tree_in_the_autumn_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5688,
+  "h": 3792,
+  "ratio": 1.5,
+  "lic": "CC0",
+  "artist": "Andrew Neel andrewtneel",
+  "desc": "https://commons.wikimedia.org/wiki/File:On_a_fallen_tree_in_the_autumn_(Unsplash).jpg",
+  "term": "Cherokee National Forest autumn"
+ },
+ "fallcolor2": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Fall_Colors_in_the_Appalachian_Mountains_%28MODIS%29.jpg/1920px-Fall_Colors_in_the_Appalachian_Mountains_%28MODIS%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3580,
+  "h": 2463,
+  "ratio": 1.4535119772635,
+  "lic": "Public domain",
+  "artist": "MODIS Land Rapid Response Team, NASA GSFC",
+  "desc": "https://commons.wikimedia.org/wiki/File:Fall_Colors_in_the_Appalachian_Mountains_(MODIS).jpg",
+  "term": "Appalachian fall color"
+ },
+ "overlook1": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Entrance_to_Point_Park%2C_Lookout_Mountain%2C_Chattanooga%2C_Tennessee_%2865882%29.jpg/1920px-Entrance_to_Point_Park%2C_Lookout_Mountain%2C_Chattanooga%2C_Tennessee_%2865882%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3336,
+  "h": 2130,
+  "ratio": 1.5661971830985915,
+  "lic": "Public domain",
+  "artist": "Pub. by W. M. Cline Co., Chattanooga, Tennessee",
+  "desc": "https://commons.wikimedia.org/wiki/File:Entrance_to_Point_Park,_Lookout_Mountain,_Chattanooga,_Tennessee_(65882).jpg",
+  "term": "Tennessee mountain overlook"
+ },
+ "sunrise1": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Sunrise_as_seen_from_parking_area_at_Clingman%27s_Dome%2C_Great_Smoky_Mountains_National_Park_%2869941%29.jpg/1920px-Sunrise_as_seen_from_parking_area_at_Clingman%27s_Dome%2C_Great_Smoky_Mountains_National_Park_%2869941%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3325,
+  "h": 2142,
+  "ratio": 1.5522875816993464,
+  "lic": "Public domain",
+  "artist": "Pub. by Standard Souvenirs &amp; Novelties, Inc., Knoxville,",
+  "desc": "https://commons.wikimedia.org/wiki/File:Sunrise_as_seen_from_parking_area_at_Clingman%27s_Dome,_Great_Smoky_Mountains_National_Park_(69941).jpg",
+  "term": "Smoky Mountains sunrise"
+ },
+ "lake1": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/63/Norris-lake-marina-tn1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "w": 1868,
+  "h": 1229,
+  "ratio": 1.5199349064279903,
+  "lic": "CC BY 3.0",
+  "artist": "Brian Stansberry",
+  "desc": "https://commons.wikimedia.org/wiki/File:Norris-lake-marina-tn1.jpg",
+  "term": "Norris Lake Tennessee"
+ },
+ "lake2": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Centennial_Park%2C_Lake_Watauga_1.JPG/1920px-Centennial_Park%2C_Lake_Watauga_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4608,
+  "h": 3456,
+  "ratio": 1.3333333333333333,
+  "lic": "CC BY-SA 4.0",
+  "artist": "Michael Rivera",
+  "desc": "https://commons.wikimedia.org/wiki/File:Centennial_Park,_Lake_Watauga_1.JPG",
+  "term": "Watauga Lake"
+ },
+ "river1": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/87/Cumberland_River_watershed.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "w": 1483,
+  "h": 851,
+  "ratio": 1.7426556991774382,
+  "lic": "CC BY-SA 4.0",
+  "artist": "Mheberger",
+  "desc": "https://commons.wikimedia.org/wiki/File:Cumberland_River_watershed.jpg",
+  "term": "Cumberland River Tennessee"
+ },
+ "river2": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/f5/East_Fork_of_the_Pigeon_River.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "w": 1280,
+  "h": 800,
+  "ratio": 1.6,
+  "lic": "CC0",
+  "artist": "Bigfoot allgame",
+  "desc": "https://commons.wikimedia.org/wiki/File:East_Fork_of_the_Pigeon_River.png",
+  "term": "Pigeon River Tennessee"
+ },
+ "bluff1": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Fort_Nashborough_History_Center_2022.jpg/1920px-Fort_Nashborough_History_Center_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 6240,
+  "h": 4160,
+  "ratio": 1.5,
+  "lic": "CC BY-SA 4.0",
+  "artist": "Antony-22",
+  "desc": "https://commons.wikimedia.org/wiki/File:Fort_Nashborough_History_Center_2022.jpg",
+  "term": "Tennessee river bluff"
+ },
+ "waterfall1": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Fall_Creek_Falls_July_2021_-_4.png/1920px-Fall_Creek_Falls_July_2021_-_4.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4032,
+  "h": 3024,
+  "ratio": 1.3333333333333333,
+  "lic": "CC BY-SA 4.0",
+  "artist": "RL0919",
+  "desc": "https://commons.wikimedia.org/wiki/File:Fall_Creek_Falls_July_2021_-_4.png",
+  "term": "Fall Creek Falls Tennessee"
+ },
+ "farm1": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Prime_farmland_of_the_Loosahatchie_and_Wolf_Rivers_in_Tennessee_and_Mississippi_LOC_81692297.jpg/1920px-Prime_farmland_of_the_Loosahatchie_and_Wolf_Rivers_in_Tennessee_and_Mississippi_LOC_81692297.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 6579,
+  "h": 4682,
+  "ratio": 1.4051687313114054,
+  "lic": "Public domain",
+  "artist": "United States. Soil Conservation Service; United States. Eco",
+  "desc": "https://commons.wikimedia.org/wiki/File:Prime_farmland_of_the_Loosahatchie_and_Wolf_Rivers_in_Tennessee_and_Mississippi_LOC_81692297.jpg",
+  "term": "Tennessee farmland"
+ },
+ "farm2": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Cantilever_barn_%2872724%29.jpg/1920px-Cantilever_barn_%2872724%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4462,
+  "h": 3197,
+  "ratio": 1.39568345323741,
+  "lic": "CC BY-SA 4.0",
+  "artist": "Rhododendrites",
+  "desc": "https://commons.wikimedia.org/wiki/File:Cantilever_barn_(72724).jpg",
+  "term": "Tennessee barn"
+ },
+ "farm3": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Farm-powells-crossroads-tn1.jpg/1920px-Farm-powells-crossroads-tn1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4288,
+  "h": 2848,
+  "ratio": 1.5056179775280898,
+  "lic": "CC BY 3.0",
+  "artist": "Brian Stansberry",
+  "desc": "https://commons.wikimedia.org/wiki/File:Farm-powells-crossroads-tn1.jpg",
+  "term": "Tennessee pasture cattle"
+ },
+ "countryside1": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/%22Sevier_County%2C_Tennessee._This_view_reveals_the_rolling_landscape._Many_farms_have_a_little_level_land_and_much_of..._-_NARA_-_532632.jpg/1920px-%22Sevier_County%2C_Tennessee._This_view_reveals_the_rolling_landscape._Many_farms_have_a_little_level_land_and_much_of..._-_NARA_-_532632.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3000,
+  "h": 2214,
+  "ratio": 1.3550135501355014,
+  "lic": "Public domain",
+  "artist": "Lewis Hine",
+  "desc": "https://commons.wikimedia.org/wiki/File:%22Sevier_County,_Tennessee._This_view_reveals_the_rolling_landscape._Many_farms_have_a_little_level_land_and_much_of..._-_NARA_-_532632.jpg",
+  "term": "Tennessee rural landscape"
+ },
+ "franklin1": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/City_of_Franklin_2018.jpg/1920px-City_of_Franklin_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4032,
+  "h": 3024,
+  "ratio": 1.3333333333333333,
+  "lic": "CC BY-SA 4.0",
+  "artist": "FranklinCityWatcher",
+  "desc": "https://commons.wikimedia.org/wiki/File:City_of_Franklin_2018.jpg",
+  "term": "Franklin Tennessee Main Street"
+ },
+ "franklin2": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Adams_Street_Historic_District_04.jpg/1920px-Adams_Street_Historic_District_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5709,
+  "h": 3353,
+  "ratio": 1.7026543393975544,
+  "lic": "CC BY 4.0",
+  "artist": "Dclemens1971",
+  "desc": "https://commons.wikimedia.org/wiki/File:Adams_Street_Historic_District_04.jpg",
+  "term": "Franklin Tennessee historic district"
+ },
+ "downtown1": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Main_Street%2C_Jonesborough%2C_TN.jpg/1920px-Main_Street%2C_Jonesborough%2C_TN.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3264,
+  "h": 2448,
+  "ratio": 1.3333333333333333,
+  "lic": "CC BY-SA 4.0",
+  "artist": "Sodei8971",
+  "desc": "https://commons.wikimedia.org/wiki/File:Main_Street,_Jonesborough,_TN.jpg",
+  "term": "Jonesborough Tennessee"
+ },
+ "downtown2": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Depot_Street_-_Greeneville.jpg/1920px-Depot_Street_-_Greeneville.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4010,
+  "h": 2674,
+  "ratio": 1.49962602842184,
+  "lic": "CC BY-SA 4.0",
+  "artist": "AppalachianCentrist",
+  "desc": "https://commons.wikimedia.org/wiki/File:Depot_Street_-_Greeneville.jpg",
+  "term": "Greeneville Tennessee downtown"
+ },
+ "downtown3": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Wisconsin_State_Capitol%2C_Capitol_Square%2C_Madison%2C_WI_%2852734365438%29.jpg/1920px-Wisconsin_State_Capitol%2C_Capitol_Square%2C_Madison%2C_WI_%2852734365438%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3806,
+  "h": 2854,
+  "ratio": 1.3335669236159775,
+  "lic": "CC BY-SA 2.0",
+  "artist": "Warren LeMay from Covington, KY, United States",
+  "desc": "https://commons.wikimedia.org/wiki/File:Wisconsin_State_Capitol,_Capitol_Square,_Madison,_WI_(52734365438).jpg",
+  "term": "small town Main Street Tennessee"
+ },
+ "newport1": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Newport_Tennessee_City_Hall.jpg/1920px-Newport_Tennessee_City_Hall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4752,
+  "h": 3168,
+  "ratio": 1.5,
+  "lic": "CC BY 3.0",
+  "artist": "Dwight Burdette",
+  "desc": "https://commons.wikimedia.org/wiki/File:Newport_Tennessee_City_Hall.jpg",
+  "term": "Newport Tennessee"
+ },
+ "celina1": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Celina-City-Hall-tn1.jpg/1920px-Celina-City-Hall-tn1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3155,
+  "h": 2296,
+  "ratio": 1.3741289198606272,
+  "lic": "CC BY 4.0",
+  "artist": "Brian Stansberry",
+  "desc": "https://commons.wikimedia.org/wiki/File:Celina-City-Hall-tn1.jpg",
+  "term": "Celina Tennessee"
+ },
+ "courthouse1": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/TN-PE-County_Courthouse-IMG_1279.jpg/1920px-TN-PE-County_Courthouse-IMG_1279.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3551,
+  "h": 2228,
+  "ratio": 1.593806104129264,
+  "lic": "CC BY-SA 4.0",
+  "artist": "SBaker43",
+  "desc": "https://commons.wikimedia.org/wiki/File:TN-PE-County_Courthouse-IMG_1279.jpg",
+  "term": "Tennessee county courthouse"
+ },
+ "house1": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/The_Old_Mill_Farmhouse_Kitchen_-_January_2024_04.jpg/1920px-The_Old_Mill_Farmhouse_Kitchen_-_January_2024_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4032,
+  "h": 3024,
+  "ratio": 1.3333333333333333,
+  "lic": "CC BY 4.0",
+  "artist": "Missvain",
+  "desc": "https://commons.wikimedia.org/wiki/File:The_Old_Mill_Farmhouse_Kitchen_-_January_2024_04.jpg",
+  "term": "Tennessee farmhouse"
+ },
+ "house2": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Tom-cassidy-house-tn1.jpg/1920px-Tom-cassidy-house-tn1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2045,
+  "h": 1533,
+  "ratio": 1.3339856490541422,
+  "lic": "CC BY 3.0",
+  "artist": "Brian Stansberry",
+  "desc": "https://commons.wikimedia.org/wiki/File:Tom-cassidy-house-tn1.jpg",
+  "term": "Appalachian house Tennessee"
+ },
+ "house3": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/2872_Port_Charlotte_Drive.jpg/1920px-2872_Port_Charlotte_Drive.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2742,
+  "h": 1911,
+  "ratio": 1.434850863422292,
+  "lic": "CC BY 4.0",
+  "artist": "Dclemens1971",
+  "desc": "https://commons.wikimedia.org/wiki/File:2872_Port_Charlotte_Drive.jpg",
+  "term": "suburban house Tennessee"
+ },
+ "forsale1": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Heart_%26_Home_Real_Estate_For_Sale_Sign.jpg/1920px-Heart_%26_Home_Real_Estate_For_Sale_Sign.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4752,
+  "h": 3168,
+  "ratio": 1.5,
+  "lic": "CC BY 2.0",
+  "artist": "Rick Obst",
+  "desc": "https://commons.wikimedia.org/wiki/File:Heart_%26_Home_Real_Estate_For_Sale_Sign.jpg",
+  "term": "real estate for sale sign"
+ },
+ "residential1": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/DFC_2169_Quiet_residential_street_in_a_small_town_lined_with_houses_potted_plants_and_overhead_utility_wires_on_a_cloudy_day.jpg/1920px-DFC_2169_Quiet_residential_street_in_a_small_town_lined_with_houses_potted_plants_and_overhead_utility_wires_on_a_cloudy_day.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5568,
+  "h": 3712,
+  "ratio": 1.5,
+  "lic": "CC BY-SA 4.0",
+  "artist": "PattayaPatrol",
+  "desc": "https://commons.wikimedia.org/wiki/File:DFC_2169_Quiet_residential_street_in_a_small_town_lined_with_houses_potted_plants_and_overhead_utility_wires_on_a_cloudy_day.jpg",
+  "term": "small town residential street"
+ },
+ "cabin1": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Ephraim_%26_Minerva_Bales_Log_Cabin_-_GSMNP_-_April_18%2C_2014.jpg/1920px-Ephraim_%26_Minerva_Bales_Log_Cabin_-_GSMNP_-_April_18%2C_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4907,
+  "h": 3264,
+  "ratio": 1.5033700980392157,
+  "lic": "CC BY 4.0",
+  "artist": "David Ratledge",
+  "desc": "https://commons.wikimedia.org/wiki/File:Ephraim_%26_Minerva_Bales_Log_Cabin_-_GSMNP_-_April_18,_2014.jpg",
+  "term": "log cabin Tennessee"
+ },
+ "road1": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Cherohala-skyway-fall-tn2.jpg/1920px-Cherohala-skyway-fall-tn2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4000,
+  "h": 2595,
+  "ratio": 1.5414258188824663,
+  "lic": "CC BY 3.0",
+  "artist": "Brian Stansberry",
+  "desc": "https://commons.wikimedia.org/wiki/File:Cherohala-skyway-fall-tn2.jpg",
+  "term": "Cherohala Skyway"
+ },
+ "road2": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/US_220_sb_approaching_Fairground_Road%2C_Mackeyville%2C_PA%2C_July_2023.jpg/1920px-US_220_sb_approaching_Fairground_Road%2C_Mackeyville%2C_PA%2C_July_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3005,
+  "h": 2254,
+  "ratio": 1.3331854480922805,
+  "lic": "CC BY-SA 4.0",
+  "artist": "Mr. Matt\u00e9 (if there is an issue with this image, contact me ",
+  "desc": "https://commons.wikimedia.org/wiki/File:US_220_sb_approaching_Fairground_Road,_Mackeyville,_PA,_July_2023.jpg",
+  "term": "Appalachian two lane road"
+ },
+ "road3": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/%22The_Pyles_homestead_on_the_Andersonville%2C_Tennessee%2C_road.%22_-_NARA_-_532653.jpg/1920px-%22The_Pyles_homestead_on_the_Andersonville%2C_Tennessee%2C_road.%22_-_NARA_-_532653.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3000,
+  "h": 2215,
+  "ratio": 1.3544018058690745,
+  "lic": "Public domain",
+  "artist": "Lewis Hine",
+  "desc": "https://commons.wikimedia.org/wiki/File:%22The_Pyles_homestead_on_the_Andersonville,_Tennessee,_road.%22_-_NARA_-_532653.jpg",
+  "term": "rural road Tennessee"
+ },
+ "road4": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Newfound_Gap_%2818886595%29.jpeg/1920px-Newfound_Gap_%2818886595%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2048,
+  "h": 1365,
+  "ratio": 1.5003663003663004,
+  "lic": "CC BY-SA 3.0",
+  "artist": "Joseph Teeter",
+  "desc": "https://commons.wikimedia.org/wiki/File:Newfound_Gap_(18886595).jpeg",
+  "term": "Newfound Gap Road"
+ },
+ "road5": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/London_Peak_%2834543685625%29.jpg/1920px-London_Peak_%2834543685625%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 5472,
+  "h": 3433,
+  "ratio": 1.593941159335858,
+  "lic": "Public domain",
+  "artist": "Bureau of Land Management Oregon and Washington from Portlan",
+  "desc": "https://commons.wikimedia.org/wiki/File:London_Peak_(34543685625).jpg",
+  "term": "two lane highway rural America"
+ },
+ "senior1": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Elderly_couple_%281527966%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "w": 1857,
+  "h": 1185,
+  "ratio": 1.5670886075949366,
+  "lic": "CC BY-SA 4.0",
+  "artist": "Geoff Charles",
+  "desc": "https://commons.wikimedia.org/wiki/File:Elderly_couple_(1527966).jpg",
+  "term": "elderly couple"
+ },
+ "senior2": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Retired_couple_walking_on_Onesmoor_Road_-_geograph.org.uk_-_6762827.jpg/1920px-Retired_couple_walking_on_Onesmoor_Road_-_geograph.org.uk_-_6762827.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4831,
+  "h": 3159,
+  "ratio": 1.5292814181703072,
+  "lic": "CC BY-SA 2.0",
+  "artist": "Neil Theasby",
+  "desc": "https://commons.wikimedia.org/wiki/File:Retired_couple_walking_on_Onesmoor_Road_-_geograph.org.uk_-_6762827.jpg",
+  "term": "retired couple walking"
+ },
+ "senior3": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Tabu%2C_Myanmar%2C_Senior_woman_smoking%2C_Village_life.jpg/1920px-Tabu%2C_Myanmar%2C_Senior_woman_smoking%2C_Village_life.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4000,
+  "h": 2667,
+  "ratio": 1.4998125234345707,
+  "lic": "CC BY 4.0",
+  "artist": "Vyacheslav Argenberg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Tabu,_Myanmar,_Senior_woman_smoking,_Village_life.jpg",
+  "term": "senior woman portrait"
+ },
+ "senior4": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/India_-_Delhi_portrait_of_a_man_-_4780.jpg/1920px-India_-_Delhi_portrait_of_a_man_-_4780.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3504,
+  "h": 2336,
+  "ratio": 1.5,
+  "lic": "CC BY-SA 3.0",
+  "artist": "Jorge Royan",
+  "desc": "https://commons.wikimedia.org/wiki/File:India_-_Delhi_portrait_of_a_man_-_4780.jpg",
+  "term": "senior man portrait"
+ },
+ "senior5": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Community_Center-Senior_Center%2C_Blooming_Prairie%2C_MN.jpg/1920px-Community_Center-Senior_Center%2C_Blooming_Prairie%2C_MN.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3604,
+  "h": 2383,
+  "ratio": 1.51237935375577,
+  "lic": "CC BY 4.0",
+  "artist": "Myotus",
+  "desc": "https://commons.wikimedia.org/wiki/File:Community_Center-Senior_Center,_Blooming_Prairie,_MN.jpg",
+  "term": "seniors community"
+ },
+ "senior6": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/A_woman_supporting_herself_with_a_walking_frame.jpg/1920px-A_woman_supporting_herself_with_a_walking_frame.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 7000,
+  "h": 4836,
+  "ratio": 1.4474772539288667,
+  "lic": "CC0",
+  "artist": "rawpixel.com",
+  "desc": "https://commons.wikimedia.org/wiki/File:A_woman_supporting_herself_with_a_walking_frame.jpg",
+  "term": "elderly person hands"
+ },
+ "hospital1": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/View_of_the_old_base_building_from_the_Maternity_Unit_in_the_Wagga_Wagga_Rural_Referral_Hospital_%281%29.jpg/1920px-View_of_the_old_base_building_from_the_Maternity_Unit_in_the_Wagga_Wagga_Rural_Referral_Hospital_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3264,
+  "h": 2448,
+  "ratio": 1.3333333333333333,
+  "lic": "CC BY-SA 3.0 au",
+  "artist": "bidgee",
+  "desc": "https://commons.wikimedia.org/wiki/File:View_of_the_old_base_building_from_the_Maternity_Unit_in_the_Wagga_Wagga_Rural_Referral_Hospital_(1).jpg",
+  "term": "rural hospital building"
+ },
+ "hospital2": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/32/Cook_County_Hospital%2C_Chicago_postcard_%28Front%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "w": 1650,
+  "h": 1062,
+  "ratio": 1.5536723163841808,
+  "lic": "Public domain",
+  "artist": "Edward Speakman's Sons, Chicago",
+  "desc": "https://commons.wikimedia.org/wiki/File:Cook_County_Hospital,_Chicago_postcard_(Front).png",
+  "term": "county hospital United States"
+ },
+ "hospital3": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Ellis_Island_hospital_window_mural_%2801897%29.jpg/1920px-Ellis_Island_hospital_window_mural_%2801897%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4358,
+  "h": 3116,
+  "ratio": 1.3985879332477535,
+  "lic": "CC BY-SA 4.0",
+  "artist": "Rhododendrites",
+  "desc": "https://commons.wikimedia.org/wiki/File:Ellis_Island_hospital_window_mural_(01897).jpg",
+  "term": "closed hospital"
+ },
+ "hospital4": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Entrance_to_VacaValley_Hospital_and_Emergency_Room.tif/lossy-page1-1920px-Entrance_to_VacaValley_Hospital_and_Emergency_Room.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4256,
+  "h": 2832,
+  "ratio": 1.502824858757062,
+  "lic": "CC BY-SA 4.0",
+  "artist": "RobinEMiller",
+  "desc": "https://commons.wikimedia.org/wiki/File:Entrance_to_VacaValley_Hospital_and_Emergency_Room.tif",
+  "term": "emergency room entrance"
+ },
+ "hospital5": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Corridor_on_the_second_level_-_N%C3%84L_hospital_1.jpg/1920px-Corridor_on_the_second_level_-_N%C3%84L_hospital_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4280,
+  "h": 3209,
+  "ratio": 1.3337488314116548,
+  "lic": "CC0",
+  "artist": "W.carter",
+  "desc": "https://commons.wikimedia.org/wiki/File:Corridor_on_the_second_level_-_N%C3%84L_hospital_1.jpg",
+  "term": "hospital corridor"
+ },
+ "er1": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Emergency_Department_Connolly_Hospital_Blanchardstown_%282022%29.jpg/1920px-Emergency_Department_Connolly_Hospital_Blanchardstown_%282022%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4128,
+  "h": 3096,
+  "ratio": 1.3333333333333333,
+  "lic": "CC BY-SA 4.0",
+  "artist": "Darren J. Prior",
+  "desc": "https://commons.wikimedia.org/wiki/File:Emergency_Department_Connolly_Hospital_Blanchardstown_(2022).jpg",
+  "term": "emergency department sign"
+ },
+ "ambulance1": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/09/American_Ambulance_-2%C3%A9me_bataille_de_la_Marne_-_Saint_Gengoulph_poste_secours_-_%28photo_VestPocket_Kodak_Marius_Vasse_1891-1987%29_%285163911324%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "w": 1506,
+  "h": 984,
+  "ratio": 1.5304878048780488,
+  "lic": "CC BY 2.0",
+  "artist": "vasse nicolas,antoine from Tarbes, FRANCE",
+  "desc": "https://commons.wikimedia.org/wiki/File:American_Ambulance_-2%C3%A9me_bataille_de_la_Marne_-_Saint_Gengoulph_poste_secours_-_(photo_VestPocket_Kodak_Marius_Vasse_1891-1987)_(5163911324).jpg",
+  "term": "ambulance United States"
+ },
+ "ambulance2": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Cleveland_Ohio_Emergency_Medical_Service_International_ambulance_-_14178270376.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "w": 1620,
+  "h": 1047,
+  "ratio": 1.5472779369627507,
+  "lic": "CC BY-SA 2.0",
+  "artist": "Raymond Wambsgans",
+  "desc": "https://commons.wikimedia.org/wiki/File:Cleveland_Ohio_Emergency_Medical_Service_International_ambulance_-_14178270376.jpg",
+  "term": "ambulance emergency"
+ },
+ "ambulance3": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/US_Navy_030724-M-7691C-006_Paramedics_from_Fairfax_County%2C_Va.%2C_Fire_and_Rescue_move_a_casualty_from_a_gurney_to_a_stretcher_for_transportation_to_a_local_hospital_during_Exercise_Gallant_Fox_outside_of_the_Pentagon.jpg/1920px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2100,
+  "h": 1378,
+  "ratio": 1.5239477503628447,
+  "lic": "Public domain",
+  "artist": "U.S. Marine Corps photo by Cpl. Eugene Clarke.",
+  "desc": "https://commons.wikimedia.org/wiki/File:US_Navy_030724-M-7691C-006_Paramedics_from_Fairfax_County,_Va.,_Fire_and_Rescue_move_a_casualty_from_a_gurney_to_a_stretcher_for_transportation_to_a_local_hospital_during_Exercise_Gallant_Fox_outside_of_the_Pentagon.jpg",
+  "term": "paramedic stretcher"
+ },
+ "ambulance4": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/9c/In_rural_Indonesia_USAID_convened_local_governments_and_businesses_to_develop_off-road_ambulances_that_get_women_to_the_hospital_in_time%2C_no_matter_how_tough_the_terrain_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "w": 1200,
+  "h": 800,
+  "ratio": 1.5,
+  "lic": "Public domain",
+  "artist": "en:United States Agency for International Development",
+  "desc": "https://commons.wikimedia.org/wiki/File:In_rural_Indonesia_USAID_convened_local_governments_and_businesses_to_develop_off-road_ambulances_that_get_women_to_the_hospital_in_time,_no_matter_how_tough_the_terrain_(3).jpg",
+  "term": "ambulance rural road"
+ },
+ "doctor1": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Doctor_Patient_%28NIH_BioArt_130%29.png/1920px-Doctor_Patient_%28NIH_BioArt_130%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2011,
+  "h": 1219,
+  "ratio": 1.6497128794093519,
+  "lic": "Public domain",
+  "artist": "Courtesy of NIAID\n\nRyan Kissinger",
+  "desc": "https://commons.wikimedia.org/wiki/File:Doctor_Patient_(NIH_BioArt_130).png",
+  "term": "doctor patient"
+ },
+ "doctor2": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Rural_dental_clinic_%286202557892%29.jpg/1920px-Rural_dental_clinic_%286202557892%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4288,
+  "h": 2848,
+  "ratio": 1.5056179775280898,
+  "lic": "CC BY 2.0",
+  "artist": "Jorge L\u00e1scar from Australia",
+  "desc": "https://commons.wikimedia.org/wiki/File:Rural_dental_clinic_(6202557892).jpg",
+  "term": "rural clinic"
+ },
+ "doctor3": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/The_Stethoscope%2C_Peru.jpg/1920px-The_Stethoscope%2C_Peru.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4113,
+  "h": 2742,
+  "ratio": 1.5,
+  "lic": "CC BY 2.0",
+  "artist": "Alex Proimos",
+  "desc": "https://commons.wikimedia.org/wiki/File:The_Stethoscope,_Peru.jpg",
+  "term": "stethoscope doctor"
+ },
+ "doctor4": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Chinese_drug_store_and_doctor%27s_office%2C_ca.1900_%28CHS-2529%29.jpg/1920px-Chinese_drug_store_and_doctor%27s_office%2C_ca.1900_%28CHS-2529%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3152,
+  "h": 1970,
+  "ratio": 1.6,
+  "lic": "Public domain",
+  "artist": "C. C. Pierce",
+  "desc": "https://commons.wikimedia.org/wiki/File:Chinese_drug_store_and_doctor%27s_office,_ca.1900_(CHS-2529).jpg",
+  "term": "empty doctor office"
+ },
+ "nurse1": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Capt._Della_H._Raney%2C_Army_Nurse_Corps%2C_who_now_heads_the_nursing_staff_at_the_station_hospital_at_Camp_Beale%2C_CA_-_NARA_-_535942.jpg/1920px-Capt._Della_H._Raney%2C_Army_Nurse_Corps%2C_who_now_heads_the_nursing_staff_at_the_station_hospital_at_Camp_Beale%2C_CA_-_NARA_-_535942.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 2952,
+  "h": 2000,
+  "ratio": 1.476,
+  "lic": "Public domain",
+  "artist": "Uncredited; Restored by Adam Cuerden",
+  "desc": "https://commons.wikimedia.org/wiki/File:Capt._Della_H._Raney,_Army_Nurse_Corps,_who_now_heads_the_nursing_staff_at_the_station_hospital_at_Camp_Beale,_CA_-_NARA_-_535942.jpg",
+  "term": "nurse hospital"
+ },
+ "moving1": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Men_in_Jerusalem_moving_truck.jpg/1920px-Men_in_Jerusalem_moving_truck.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3008,
+  "h": 2000,
+  "ratio": 1.504,
+  "lic": "CC BY 2.0",
+  "artist": "Picture taken by Justin McIntosh,",
+  "desc": "https://commons.wikimedia.org/wiki/File:Men_in_Jerusalem_moving_truck.jpg",
+  "term": "relocation moving truck"
+ },
+ "money1": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Hundred_dollar_bill_01.jpg/1920px-Hundred_dollar_bill_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3072,
+  "h": 2048,
+  "ratio": 1.5,
+  "lic": "Public domain",
+  "artist": "Revisorweb",
+  "desc": "https://commons.wikimedia.org/wiki/File:Hundred_dollar_bill_01.jpg",
+  "term": "hundred dollar bills"
+ },
+ "welcome1": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Tennessee_Welcome_Sign_%28I-65_Southbound%29.jpg/1920px-Tennessee_Welcome_Sign_%28I-65_Southbound%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4080,
+  "h": 2681,
+  "ratio": 1.5218202163371877,
+  "lic": "CC BY-SA 4.0",
+  "artist": "Sixflashphoto",
+  "desc": "https://commons.wikimedia.org/wiki/File:Tennessee_Welcome_Sign_(I-65_Southbound).jpg",
+  "term": "welcome to Tennessee sign"
+ },
+ "seattle1": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/SeattleI5Skyline.jpg/1920px-SeattleI5Skyline.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4013,
+  "h": 2405,
+  "ratio": 1.6686070686070686,
+  "lic": "CC BY-SA 3.0",
+  "artist": "Cacophony",
+  "desc": "https://commons.wikimedia.org/wiki/File:SeattleI5Skyline.jpg",
+  "term": "Seattle skyline"
+ },
+ "realestate_web1": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Baist%27s_real_estate_atlas_of_surveys_of_Denver%2C_Col._%28Index_Map%29_-_DPLA_-_0f43ff81694123bd6876fd1120930a49.jpg/1920px-Baist%27s_real_estate_atlas_of_surveys_of_Denver%2C_Col._%28Index_Map%29_-_DPLA_-_0f43ff81694123bd6876fd1120930a49.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 6792,
+  "h": 4784,
+  "ratio": 1.419732441471572,
+  "lic": "Public domain",
+  "artist": "Baist, G. Wm. (George William), 1859-1927",
+  "desc": "https://commons.wikimedia.org/wiki/File:Baist%27s_real_estate_atlas_of_surveys_of_Denver,_Col._(Index_Map)_-_DPLA_-_0f43ff81694123bd6876fd1120930a49.jpg",
+  "term": "real estate listing website"
+ },
+ "map_app1": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Olkhon_Island%2C_GPS_navigation%2C_Smartphone%2C_Lake_Baikal%2C_Russia.jpg/1920px-Olkhon_Island%2C_GPS_navigation%2C_Smartphone%2C_Lake_Baikal%2C_Russia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 4912,
+  "h": 3264,
+  "ratio": 1.5049019607843137,
+  "lic": "CC BY 4.0",
+  "artist": "Vyacheslav Argenberg",
+  "desc": "https://commons.wikimedia.org/wiki/File:Olkhon_Island,_GPS_navigation,_Smartphone,_Lake_Baikal,_Russia.jpg",
+  "term": "smartphone map navigation"
+ },
+ "snow_road1": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Road_and_snowy_mountains%2C_Road_1%2C_eastern_Iceland%2C_July_2019.jpg/1920px-Road_and_snowy_mountains%2C_Road_1%2C_eastern_Iceland%2C_July_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3257,
+  "h": 2163,
+  "ratio": 1.5057790106333795,
+  "lic": "CC BY 3.0",
+  "artist": "Alexander Grebenkov",
+  "desc": "https://commons.wikimedia.org/wiki/File:Road_and_snowy_mountains,_Road_1,_eastern_Iceland,_July_2019.jpg",
+  "term": "snowy mountain road"
+ },
+ "fog1": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Sk%C3%BAtu%C3%A1_valley_seen_from_Siglufj%C3%B6r%C3%B0ur_%282024%29.jpg/1920px-Sk%C3%BAtu%C3%A1_valley_seen_from_Siglufj%C3%B6r%C3%B0ur_%282024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 7980,
+  "h": 5320,
+  "ratio": 1.5,
+  "lic": "CC BY-SA 4.0",
+  "artist": "ThibautRe",
+  "desc": "https://commons.wikimedia.org/wiki/File:Sk%C3%BAtu%C3%A1_valley_seen_from_Siglufj%C3%B6r%C3%B0ur_(2024).jpg",
+  "term": "mountain fog valley"
+ },
+ "plateau1": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/US-41A-Cumberland-Plateau-tn1.jpg/1920px-US-41A-Cumberland-Plateau-tn1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3718,
+  "h": 2462,
+  "ratio": 1.5101543460601137,
+  "lic": "CC BY 3.0",
+  "artist": "Brian Stansberry",
+  "desc": "https://commons.wikimedia.org/wiki/File:US-41A-Cumberland-Plateau-tn1.jpg",
+  "term": "Cumberland Plateau Tennessee"
+ },
+ "forest1": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Fallen_wood_on_a_hardwood_forest_floor_under_green_canopy%2C_Potawatomi_State_Park%2C_Wisconsin.jpg/1920px-Fallen_wood_on_a_hardwood_forest_floor_under_green_canopy%2C_Potawatomi_State_Park%2C_Wisconsin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 8064,
+  "h": 6048,
+  "ratio": 1.3333333333333333,
+  "lic": "CC0",
+  "artist": "Z3lvs",
+  "desc": "https://commons.wikimedia.org/wiki/File:Fallen_wood_on_a_hardwood_forest_floor_under_green_canopy,_Potawatomi_State_Park,_Wisconsin.jpg",
+  "term": "hardwood forest autumn"
+ },
+ "porch1": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Crossfold_-_ruined_farmhouse_with_porch_-_geograph.org.uk_-_3016688.jpg/1920px-Crossfold_-_ruined_farmhouse_with_porch_-_geograph.org.uk_-_3016688.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3648,
+  "h": 2736,
+  "ratio": 1.3333333333333333,
+  "lic": "CC BY-SA 2.0",
+  "artist": "Stanley Howe",
+  "desc": "https://commons.wikimedia.org/wiki/File:Crossfold_-_ruined_farmhouse_with_porch_-_geograph.org.uk_-_3016688.jpg",
+  "term": "farmhouse porch"
+ },
+ "churches1": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Beth-Salem-Presbyterian-Church-tn1.jpg/1920px-Beth-Salem-Presbyterian-Church-tn1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3720,
+  "h": 2347,
+  "ratio": 1.5850021303792075,
+  "lic": "CC BY 3.0",
+  "artist": "Brian Stansberry",
+  "desc": "https://commons.wikimedia.org/wiki/File:Beth-Salem-Presbyterian-Church-tn1.jpg",
+  "term": "rural church Tennessee"
+ },
+ "town_aerial1": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/VIEW_SOUTHEAST_TOWARD_DELTA_JUNCTION._THIS_SMALL_TOWN_LIES_AT_THE_MAIN_HIGHWAY_INTERSECTION_OF_THE_ALASKA_HIGHWAY..._-_NARA_-_550582.jpg/1920px-VIEW_SOUTHEAST_TOWARD_DELTA_JUNCTION._THIS_SMALL_TOWN_LIES_AT_THE_MAIN_HIGHWAY_INTERSECTION_OF_THE_ALASKA_HIGHWAY..._-_NARA_-_550582.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3000,
+  "h": 2016,
+  "ratio": 1.4880952380952381,
+  "lic": "Public domain",
+  "artist": "Dennis Cowals",
+  "desc": "https://commons.wikimedia.org/wiki/File:VIEW_SOUTHEAST_TOWARD_DELTA_JUNCTION._THIS_SMALL_TOWN_LIES_AT_THE_MAIN_HIGHWAY_INTERSECTION_OF_THE_ALASKA_HIGHWAY..._-_NARA_-_550582.jpg",
+  "term": "small town aerial America"
+ }
+}
