@@ -335,7 +335,7 @@ export const Root: React.FC = () => {
         } as EndTagProps}
       />
       <TNBeatCompositions />
-      <Composition id="Film" component={Film} width={1920} height={1080} fps={30} durationInFrames={TOTAL} />
+      <Composition id="Film" component={Film} width={1920} height={1080} fps={30} durationInFrames={TOTAL} defaultProps={{ placeholder: false }} />
     </>
   );
 };

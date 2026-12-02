@@ -1,0 +1,1066 @@
+[
+ {
+  "i": 0,
+  "t": "US",
+  "startF": 0,
+  "durF": 360,
+  "anchor": "A few months ago"
+ },
+ {
+  "i": 1,
+  "t": "PHOTO",
+  "startF": 360,
+  "durF": 233,
+  "anchor": "Tennessee came in dead last",
+  "src": "smokies1",
+  "kick": "CNBC \u00b7 AMERICA'S TOP STATES 2026",
+  "cap": "The worst state in America to live in.",
+  "hiAtF": 110,
+  "hi": "worst state"
+ },
+ {
+  "i": 2,
+  "t": "HEADLINES",
+  "startF": 593,
+  "durF": 455,
+  "anchor": "That headline traveled fast"
+ },
+ {
+  "i": 3,
+  "t": "KINETIC",
+  "startF": 1048,
+  "durF": 76,
+  "anchor": "Most of them missed the point",
+  "eye": "EVERYONE HAD A TAKE",
+  "l1": "Angry. Smug.",
+  "l2": "Most missed the point entirely.",
+  "hiAtF": 20,
+  "hi": "missed the point"
+ },
+ {
+  "i": 4,
+  "t": "ANALOGY",
+  "startF": 1124,
+  "durF": 412,
+  "anchor": "Here's why I'm bringing it up"
+ },
+ {
+  "i": 5,
+  "t": "TN95",
+  "startF": 1536,
+  "durF": 67,
+  "anchor": "Tennessee has ninety five counties"
+ },
+ {
+  "i": 6,
+  "t": "PHOTO",
+  "startF": 1603,
+  "durF": 158,
+  "anchor": "Some of them are among the safest",
+  "src": "overlook1",
+  "kick": "AMONG THE SAFEST, HEALTHIEST PLACES",
+  "cap": "Some counties are the best in the Southeast.",
+  "hiAtF": 30,
+  "hi": "safest"
+ },
+ {
+  "i": 7,
+  "t": "PHOTO",
+  "startF": 1761,
+  "durF": 426,
+  "anchor": "Others are in serious trouble",
+  "src": "fog1",
+  "kick": "OTHERS ARE IN SERIOUS TROUBLE",
+  "cap": "The gap between best and worst is enormous.",
+  "hiAtF": 205,
+  "hi": "enormous"
+ },
+ {
+  "i": 8,
+  "t": "KINETIC",
+  "startF": 2187,
+  "durF": 113,
+  "anchor": "because the county you pick determines",
+  "l1": "The county you pick",
+  "l2": "determines the retirement you get.",
+  "size": 84,
+  "hiAtF": 45,
+  "hi": "determines the retirement"
+ },
+ {
+  "i": 9,
+  "t": "ICON",
+  "startF": 2300,
+  "durF": 331,
+  "anchor": "Today we're going to talk"
+ },
+ {
+  "i": 10,
+  "t": "KINETIC",
+  "startF": 2631,
+  "durF": 59,
+  "anchor": "It's healthcare",
+  "eye": "THE PIECE NOBODY TALKS ABOUT",
+  "l1": "It's healthcare.",
+  "size": 110,
+  "center": true,
+  "hiAtF": 6,
+  "hi": "healthcare"
+ },
+ {
+  "i": 11,
+  "t": "PHOTO",
+  "startF": 2690,
+  "durF": 275,
+  "anchor": "what happens when you retire",
+  "src": "house2",
+  "kick": "PERFECT ON PAPER",
+  "cap": "Cheap land. Low taxes. Gorgeous views.",
+  "hiAtF": 161,
+  "hi": "cheap"
+ },
+ {
+  "i": 12,
+  "t": "PHOTO",
+  "startF": 2965,
+  "durF": 95,
+  "anchor": "and then you have a medical emergency",
+  "src": "road2",
+  "cap": "Then a medical emergency.",
+  "hiAtF": 26,
+  "hi": "medical emergency"
+ },
+ {
+  "i": 13,
+  "t": "PHOTO",
+  "startF": 3060,
+  "durF": 174,
+  "anchor": "the nearest hospital is forty five minutes",
+  "src": "hospital1",
+  "kick": "FORTY-FIVE MINUTES AWAY",
+  "cap": "A two-lane road through the mountains.",
+  "hiAtF": 45,
+  "hi": "forty five minutes"
+ },
+ {
+  "i": 14,
+  "t": "KINETIC",
+  "startF": 3234,
+  "durF": 270,
+  "anchor": "That's not a hypothetical",
+  "l1": "That's not hypothetical.",
+  "l2": "It's happening right now \u2014 in dozens of counties.",
+  "hiAtF": 103,
+  "hi": "dozens"
+ },
+ {
+  "i": 15,
+  "t": "LOC",
+  "startF": 3504,
+  "durF": 253,
+  "anchor": "Let me tell you about a place"
+ },
+ {
+  "i": 16,
+  "t": "PHOTO",
+  "startF": 3757,
+  "durF": 84,
+  "anchor": "Beautiful area",
+  "src": "celina1",
+  "kick": "CELINA \u00b7 CLAY COUNTY",
+  "cap": "Cumberland Plateau country."
+ },
+ {
+  "i": 17,
+  "t": "PHOTO",
+  "startF": 3841,
+  "durF": 350,
+  "anchor": "The kind of scenery that stops you",
+  "src": "bluff1",
+  "cap": "River bluffs, hardwood forest, a quiet square.",
+  "hiAtF": 204,
+  "hi": "town square"
+ },
+ {
+  "i": 18,
+  "t": "PHOTO",
+  "startF": 4191,
+  "durF": 275,
+  "anchor": "If you pulled up Celina on a real estate",
+  "src": "house2",
+  "kick": "A FIXED-INCOME DREAM",
+  "cap": "Sort the listings by price \u2014 it looks perfect.",
+  "hiAtF": 192,
+  "hi": "dream"
+ },
+ {
+  "i": 19,
+  "t": "PHOTO",
+  "startF": 4466,
+  "durF": 191,
+  "anchor": "The local chamber of commerce",
+  "src": "downtown3",
+  "kick": "THE CHAMBER OF COMMERCE",
+  "cap": "A committee built just to recruit retirees.",
+  "hiAtF": 160,
+  "hi": "retirees"
+ },
+ {
+  "i": 20,
+  "t": "PHOTO",
+  "startF": 4657,
+  "durF": 165,
+  "anchor": "They organized weekend getaways",
+  "src": "senior5",
+  "cap": "Weekend getaways. \u201cImagine yourself here.\u201d"
+ },
+ {
+  "i": 21,
+  "t": "PHOTO",
+  "startF": 4822,
+  "durF": 318,
+  "anchor": "And it was working",
+  "src": "moving1",
+  "kick": "IT WAS WORKING",
+  "cap": "People were moving in.",
+  "hiAtF": 44,
+  "hi": "moving in"
+ },
+ {
+  "i": 22,
+  "t": "STAMP",
+  "startF": 5140,
+  "durF": 60,
+  "anchor": "Then the hospital closed"
+ },
+ {
+  "i": 23,
+  "t": "PHOTO",
+  "startF": 5200,
+  "durF": 153,
+  "anchor": "Celina had a twenty five bed hospital",
+  "src": "hospital3",
+  "kick": "CUMBERLAND RIVER HOSPITAL",
+  "cap": "Twenty-five beds. An emergency room."
+ },
+ {
+  "i": 24,
+  "t": "KINETIC",
+  "startF": 5353,
+  "durF": 454,
+  "anchor": "It wasn't a trauma center",
+  "l1": "Not a trauma center.",
+  "l2": "But it was there \u2014 it could stabilize you.",
+  "hiAtF": 50,
+  "hi": "it was there"
+ },
+ {
+  "i": 25,
+  "t": "KINETIC",
+  "startF": 5807,
+  "durF": 274,
+  "anchor": "The hospital had been struggling",
+  "eye": "YEARS OF LOSSES",
+  "l1": "The medical center that ran it",
+  "l2": "finally shut it down.",
+  "hiAtF": 214,
+  "hi": "shut it down"
+ },
+ {
+  "i": 26,
+  "t": "DRIVE",
+  "startF": 6081,
+  "durF": 127,
+  "anchor": "the nearest hospital was now eighteen miles"
+ },
+ {
+  "i": 27,
+  "t": "PHOTO",
+  "startF": 6208,
+  "durF": 164,
+  "anchor": "a thirty minute drive at minimum",
+  "src": "road4",
+  "kick": "THIRTY MINUTES \u2014 AT MINIMUM",
+  "cap": "Through mountain roads. If the weather's clear.",
+  "hiAtF": 68,
+  "hi": "mountain roads"
+ },
+ {
+  "i": 28,
+  "t": "PHOTO",
+  "startF": 6372,
+  "durF": 70,
+  "anchor": "you're not in the back of an ambulance",
+  "src": "ambulance4",
+  "cap": "\u2026and you're not in the back of an ambulance.",
+  "hiAtF": 31,
+  "hi": "ambulance"
+ },
+ {
+  "i": 29,
+  "t": "PHOTO",
+  "startF": 6442,
+  "durF": 377,
+  "anchor": "One of the women who'd moved",
+  "src": "senior3",
+  "kick": "A RETIREE FROM SEATTLE",
+  "cap": "She relocated here \u2014 then recruited others."
+ },
+ {
+  "i": 30,
+  "t": "QUOTE",
+  "startF": 6819,
+  "durF": 375,
+  "anchor": "a reporter asked her if she'd still recommend"
+ },
+ {
+  "i": 31,
+  "t": "PHOTO",
+  "startF": 7194,
+  "durF": 361,
+  "anchor": "That's a person who moved to Tennessee",
+  "src": "porch1",
+  "cap": "She watched the one thing that made it work disappear.",
+  "hiAtF": 308,
+  "hi": "disappear"
+ },
+ {
+  "i": 32,
+  "t": "TIMELINE",
+  "startF": 7555,
+  "durF": 226,
+  "anchor": "And Celina is not unique"
+ },
+ {
+  "i": 33,
+  "t": "BARSVS",
+  "startF": 7781,
+  "durF": 551,
+  "anchor": "That's the second highest number"
+ },
+ {
+  "i": 34,
+  "t": "COUNT",
+  "startF": 8332,
+  "durF": 382,
+  "anchor": "As of the most recent data"
+ },
+ {
+  "i": 35,
+  "t": "AMBCLOCK",
+  "startF": 8714,
+  "durF": 320,
+  "anchor": "If you live in one of those counties"
+ },
+ {
+  "i": 36,
+  "t": "PHOTO",
+  "startF": 9034,
+  "durF": 401,
+  "anchor": "another thirty to forty minutes",
+  "src": "er1",
+  "kick": "NO ER \u00b7 NO BEDS",
+  "cap": "A stroke. A heart attack. A fall that breaks a hip."
+ },
+ {
+  "i": 37,
+  "t": "TIMER",
+  "startF": 9435,
+  "durF": 378,
+  "anchor": "There was a case in Meigs"
+ },
+ {
+  "i": 38,
+  "t": "PHOTO",
+  "startF": 9813,
+  "durF": 157,
+  "anchor": "That's not a one time failure",
+  "src": "ambulance1",
+  "kick": "NINETY-SEVEN MINUTES",
+  "cap": "That's what happens when the infrastructure isn't there.",
+  "hiAtF": 102,
+  "hi": "infrastructure"
+ },
+ {
+  "i": 39,
+  "t": "OVERLAP",
+  "startF": 9970,
+  "durF": 273,
+  "anchor": "Now here's why this matters"
+ },
+ {
+  "i": 40,
+  "t": "PHOTO",
+  "startF": 10243,
+  "durF": 352,
+  "anchor": "the counties that look cheapest",
+  "src": "forsale1",
+  "kick": "CHEAPEST ON THE SEARCH",
+  "cap": "\u2026are often where the hospital already closed.",
+  "hiAtF": 195,
+  "hi": "already closed"
+ },
+ {
+  "i": 41,
+  "t": "KINETIC",
+  "startF": 10595,
+  "durF": 347,
+  "anchor": "The same economic forces",
+  "l1": "The forces that make land cheap",
+  "l2": "are the forces that close the hospital.",
+  "hiAtF": 104,
+  "hi": "close the hospital"
+ },
+ {
+  "i": 42,
+  "t": "CAUSE",
+  "startF": 10942,
+  "durF": 184,
+  "anchor": "Low reimbursement rates"
+ },
+ {
+  "i": 43,
+  "t": "PHOTO",
+  "startF": 11126,
+  "durF": 142,
+  "anchor": "inability to recruit doctors",
+  "src": "doctor4",
+  "kick": "CAN'T RECRUIT \u00b7 CAN'T STAY OPEN",
+  "cap": "Empty exam rooms, county after county."
+ },
+ {
+  "i": 44,
+  "t": "KINETIC",
+  "startF": 11268,
+  "durF": 324,
+  "anchor": "The affordable county and the healthcare desert",
+  "eye": "THE TRAP",
+  "l1": "The affordable county",
+  "l2": "and the healthcare desert",
+  "l3": "are the same place.",
+  "hiAtF": 97,
+  "hi": "same place"
+ },
+ {
+  "i": 45,
+  "t": "RISK",
+  "startF": 11592,
+  "durF": 346,
+  "anchor": "A twenty twenty six report found"
+ },
+ {
+  "i": 46,
+  "t": "PHOTO",
+  "startF": 11938,
+  "durF": 367,
+  "anchor": "When you add those to the ones",
+  "src": "hospital3",
+  "kick": "ALREADY IN THE PIPELINE",
+  "cap": "Much of rural Tennessee is losing its hospital.",
+  "hiAtF": 110,
+  "hi": "losing"
+ },
+ {
+  "i": 47,
+  "t": "PHOTO",
+  "startF": 12305,
+  "durF": 212,
+  "anchor": "And it goes deeper than hospitals",
+  "src": "doctor1",
+  "kick": "IT GOES DEEPER THAN HOSPITALS",
+  "cap": "Tennessee can't even recruit family doctors.",
+  "hiAtF": 136,
+  "hi": "family doctors"
+ },
+ {
+  "i": 48,
+  "t": "STAT",
+  "startF": 12517,
+  "durF": 341,
+  "anchor": "The state is trying to offer two hundred thousand",
+  "eye": "THE INCENTIVE ON THE TABLE",
+  "val": "$200,000",
+  "unit": "JUST TO GET ONE TO SET UP SHOP",
+  "sub": "If it takes that much, the shortage isn't theoretical."
+ },
+ {
+  "i": 49,
+  "t": "PHOTO",
+  "startF": 12858,
+  "durF": 201,
+  "anchor": "If the state has to put that kind of money",
+  "src": "doctor3",
+  "cap": "One family doctor. In one rural county."
+ },
+ {
+  "i": 50,
+  "t": "KINETIC",
+  "startF": 13059,
+  "durF": 295,
+  "anchor": "the shortage is not theoretical",
+  "l1": "The shortage isn't theoretical.",
+  "l2": "It's happening in the counties you're looking at.",
+  "hiAtF": 74,
+  "hi": "happening"
+ },
+ {
+  "i": 51,
+  "t": "RANK",
+  "startF": 13354,
+  "durF": 318,
+  "anchor": "Tennessee's overall state life expectancy"
+ },
+ {
+  "i": 52,
+  "t": "PHOTO",
+  "startF": 13672,
+  "durF": 188,
+  "anchor": "Williamson County which is south",
+  "src": "franklin1",
+  "kick": "WILLIAMSON COUNTY \u00b7 SOUTH OF NASHVILLE",
+  "cap": "Wealthy. Suburban. Excellent medical infrastructure."
+ },
+ {
+  "i": 53,
+  "t": "STAT",
+  "startF": 13860,
+  "durF": 283,
+  "anchor": "has a life expectancy of about eighty one",
+  "eye": "WILLIAMSON COUNTY",
+  "val": "81.5",
+  "unit": "YEARS \u00b7 ABOVE THE U.S. AVERAGE",
+  "color": "#2F6B4F"
+ },
+ {
+  "i": 54,
+  "t": "PHOTO",
+  "startF": 14143,
+  "durF": 262,
+  "anchor": "Now go to Cocke County",
+  "src": "newport1",
+  "kick": "COCKE COUNTY \u00b7 HIGH 60s",
+  "cap": "Eastern mountains. Limited access to care."
+ },
+ {
+  "i": 55,
+  "t": "HEAD2HEAD",
+  "startF": 14405,
+  "durF": 39,
+  "anchor": "That's a gap of more than twelve years"
+ },
+ {
+  "i": 56,
+  "t": "KINETIC",
+  "startF": 14444,
+  "durF": 259,
+  "anchor": "Twelve years",
+  "l1": "Twelve years.",
+  "l2": "Not a rounding error. A different life.",
+  "center": true,
+  "hiAtF": 222,
+  "hi": "different life"
+ },
+ {
+  "i": 57,
+  "t": "ACCESS",
+  "startF": 14703,
+  "durF": 369,
+  "anchor": "And the driver of that gap is not genetics"
+ },
+ {
+  "i": 58,
+  "t": "PHOTO",
+  "startF": 15072,
+  "durF": 238,
+  "anchor": "Whether your county has enough primary care",
+  "src": "doctor2",
+  "cap": "Enough primary-care doctors? A cardiologist within reach?"
+ },
+ {
+  "i": 59,
+  "t": "PHOTO",
+  "startF": 15310,
+  "durF": 120,
+  "anchor": "Whether the ambulance can get to you",
+  "src": "ambulance2",
+  "kick": "EIGHT MINUTES \u2014 OR FORTY-FIVE",
+  "cap": "The biggest predictor is access to care.",
+  "hiAtF": 36,
+  "hi": "access to care"
+ },
+ {
+  "i": 60,
+  "t": "KINETIC",
+  "startF": 15430,
+  "durF": 344,
+  "anchor": "If you're sixty two years old",
+  "l1": "The county you choose",
+  "l2": "can decide how many of those years you get.",
+  "hiAtF": 286,
+  "hi": "how many"
+ },
+ {
+  "i": 61,
+  "t": "KINETIC",
+  "startF": 15774,
+  "durF": 83,
+  "anchor": "That's not drama",
+  "l1": "That's not drama.",
+  "l2": "That's arithmetic.",
+  "size": 92,
+  "center": true,
+  "hiAtF": 45,
+  "hi": "arithmetic"
+ },
+ {
+  "i": 62,
+  "t": "KINETIC",
+  "startF": 15857,
+  "durF": 279,
+  "anchor": "So what do you actually do",
+  "eye": "EVALUATE ANY TENNESSEE COUNTY",
+  "l1": "The check most people",
+  "l2": "never do.",
+  "size": 84,
+  "hiAtF": 84,
+  "hi": "never do"
+ },
+ {
+  "i": 63,
+  "t": "CHECK",
+  "startF": 16136,
+  "durF": 158,
+  "anchor": "First check whether the county",
+  "n": 1,
+  "title": "Does the county have a hospital at all?",
+  "src": "hospital1",
+  "source": "TN Department of Health \u2014 published list"
+ },
+ {
+  "i": 64,
+  "t": "PHOTO",
+  "startF": 16294,
+  "durF": 149,
+  "anchor": "They look at the house",
+  "src": "map_app1",
+  "cap": "Most people check the house and the taxes \u2014 not this."
+ },
+ {
+  "i": 65,
+  "t": "PHOTO",
+  "startF": 16443,
+  "durF": 444,
+  "anchor": "They don't pull up a list of Tennessee hospitals",
+  "src": "hospital1",
+  "cap": "They never cross-reference the hospital list."
+ },
+ {
+  "i": 66,
+  "t": "CHECK",
+  "startF": 16887,
+  "durF": 427,
+  "anchor": "Second if the county does have a hospital",
+  "n": 2,
+  "title": "Is that hospital on the at-risk list?",
+  "src": "hospital4",
+  "source": "Center for Healthcare Quality & Payment Reform"
+ },
+ {
+  "i": 67,
+  "t": "KINETIC",
+  "startF": 17314,
+  "durF": 152,
+  "anchor": "you need to treat that differently",
+  "l1": "Treat it differently",
+  "l2": "than a stable, well-funded hospital.",
+  "hiAtF": 32,
+  "hi": "differently"
+ },
+ {
+  "i": 68,
+  "t": "PHOTO",
+  "startF": 17466,
+  "durF": 160,
+  "anchor": "A hospital that might not exist",
+  "src": "hospital3",
+  "cap": "A hospital that may not exist in three years isn't the same bet.",
+  "hiAtF": 48,
+  "hi": "isn't the same"
+ },
+ {
+  "i": 69,
+  "t": "CHECK",
+  "startF": 17626,
+  "durF": 275,
+  "anchor": "Third look at drive time",
+  "n": 3,
+  "title": "Check drive time \u2014 not distance.",
+  "src": "road2",
+  "source": "Any maps app \u00b7 25\u201330 min is the line"
+ },
+ {
+  "i": 70,
+  "t": "PHOTO",
+  "startF": 17901,
+  "durF": 314,
+  "anchor": "Pull up the nearest hospital on a map",
+  "src": "map_app1",
+  "cap": "Check the real driving time \u2014 not the distance."
+ },
+ {
+  "i": 71,
+  "t": "PHOTO",
+  "startF": 18215,
+  "durF": 262,
+  "anchor": "Snow ice fog a downed tree",
+  "src": "snow_road1",
+  "kick": "SNOW \u00b7 ICE \u00b7 FOG \u00b7 A DOWNED TREE",
+  "cap": "Not unusual in the eastern mountains."
+ },
+ {
+  "i": 72,
+  "t": "CHECK",
+  "startF": 18477,
+  "durF": 431,
+  "anchor": "Fourth check primary care access",
+  "n": 4,
+  "title": "Check primary-care access.",
+  "src": "doctor2",
+  "source": "County Health Rankings \u00b7 Univ. of Wisconsin"
+ },
+ {
+  "i": 73,
+  "t": "RATIO",
+  "startF": 18908,
+  "durF": 255,
+  "anchor": "Some rural Tennessee counties have one doctor"
+ },
+ {
+  "i": 74,
+  "t": "PHOTO",
+  "startF": 19163,
+  "durF": 342,
+  "anchor": "If you're managing a chronic condition",
+  "src": "senior6",
+  "cap": "Diabetes, heart disease \u2014 you need a doctor who isn't 40 minutes away."
+ },
+ {
+  "i": 75,
+  "t": "CHECK",
+  "startF": 19505,
+  "durF": 231,
+  "anchor": "Fifth and this is the one",
+  "n": 5,
+  "title": "Check the ambulance service.",
+  "src": "ambulance3",
+  "source": "TACIR ambulance report \u00b7 2026"
+ },
+ {
+  "i": 76,
+  "t": "KINETIC",
+  "startF": 19736,
+  "durF": 296,
+  "anchor": "but there's no statewide standard",
+  "l1": "Every county must provide ambulances.",
+  "l2": "But there's no standard for response times.",
+  "hiAtF": 89,
+  "hi": "no standard"
+ },
+ {
+  "i": 77,
+  "t": "PHOTO",
+  "startF": 20032,
+  "durF": 367,
+  "anchor": "The quality staffing and response times",
+  "src": "ambulance4",
+  "cap": "Two trucks over a huge rural area is a different world."
+ },
+ {
+  "i": 78,
+  "t": "PHOTO",
+  "startF": 20399,
+  "durF": 274,
+  "anchor": "Tennessee published a major report",
+  "src": "courthouse1",
+  "cap": "The data is there if you want it \u2014 TACIR, 2026."
+ },
+ {
+  "i": 79,
+  "t": "KINETIC",
+  "startF": 20673,
+  "durF": 460,
+  "anchor": "If you're watching this and you've already narrowed",
+  "eye": "LESS THAN AN AFTERNOON",
+  "l1": "Narrowed it to two or three counties?",
+  "l2": "This whole check is one afternoon.",
+  "size": 60,
+  "hiAtF": 138,
+  "hi": "one afternoon"
+ },
+ {
+  "i": 80,
+  "t": "PRODUCT",
+  "startF": 21133,
+  "durF": 406,
+  "anchor": "This is exactly the kind of problem"
+ },
+ {
+  "i": 81,
+  "t": "KINETIC",
+  "startF": 21539,
+  "durF": 272,
+  "anchor": "The others cover population trends",
+  "eye": "A SIX-VARIABLE SCORECARD",
+  "l1": "Healthcare is one of six.",
+  "l2": "Population \u00b7 Employers \u00b7 Aging-in-place \u00b7 Hazards \u00b7 Taxes",
+  "size": 48,
+  "hiAtF": 82,
+  "hi": "one of six"
+ },
+ {
+  "i": 82,
+  "t": "PHOTO",
+  "startF": 21811,
+  "durF": 151,
+  "anchor": "It has four fully worked county examples",
+  "src": "realestate_web1",
+  "kick": "WORKED EXAMPLES + BLANK WORKSHEET",
+  "cap": "Four counties, scored start to finish."
+ },
+ {
+  "i": 83,
+  "t": "PHOTO",
+  "startF": 21962,
+  "durF": 336,
+  "anchor": "including two counties that look great on paper",
+  "src": "house3",
+  "cap": "Two that look great \u2014 until you dig in.",
+  "hiAtF": 44,
+  "hi": "look great"
+ },
+ {
+  "i": 84,
+  "t": "KINETIC",
+  "startF": 22298,
+  "durF": 114,
+  "anchor": "The link is in the description",
+  "eye": "LINK IN THE DESCRIPTION",
+  "l1": "tennesseebound.it.com",
+  "size": 80,
+  "center": true,
+  "hiAtF": 34,
+  "hi": "tennesseebound"
+ },
+ {
+  "i": 85,
+  "t": "PHOTO",
+  "startF": 22412,
+  "durF": 293,
+  "anchor": "Let me bring this back to the big picture",
+  "src": "smokies2",
+  "kick": "TO BE FAIR TO TENNESSEE",
+  "cap": "Some of the best retirement counties in the South.",
+  "hiAtF": 194,
+  "hi": "best"
+ },
+ {
+  "i": 86,
+  "t": "PHOTO",
+  "startF": 22705,
+  "durF": 369,
+  "anchor": "If you land in the right part",
+  "src": "farm1",
+  "cap": "Stable care. Reasonable taxes. Real beauty."
+ },
+ {
+  "i": 87,
+  "t": "PHOTO",
+  "startF": 23074,
+  "durF": 158,
+  "anchor": "your retirement dollars will go further",
+  "src": "downtown1",
+  "kick": "YOUR DOLLARS GO FURTHER",
+  "cap": "Further than almost any state in the country.",
+  "hiAtF": 84,
+  "hi": "almost any"
+ },
+ {
+  "i": 88,
+  "t": "PHOTO",
+  "startF": 23232,
+  "durF": 277,
+  "anchor": "That combination of no income tax",
+  "src": "fallcolor1",
+  "cap": "No income tax. Four real seasons. Hard to beat.",
+  "hiAtF": 248,
+  "hi": "hard to beat"
+ },
+ {
+  "i": 89,
+  "t": "SHIMMER",
+  "startF": 23509,
+  "durF": 75,
+  "anchor": "But the key phrase is the right part"
+ },
+ {
+  "i": 90,
+  "t": "KINETIC",
+  "startF": 23584,
+  "durF": 185,
+  "anchor": "Tennessee is not one place",
+  "eye": "NINETY-FIVE PLACES",
+  "l1": "Not one place.",
+  "l2": "Ninety-five places.",
+  "size": 78,
+  "hiAtF": 69,
+  "hi": "Ninety five"
+ },
+ {
+  "i": 91,
+  "t": "PHOTO",
+  "startF": 23769,
+  "durF": 377,
+  "anchor": "A county where the nearest hospital is eight minutes",
+  "src": "cabin1",
+  "cap": "Eight-minute ER, a tax freeze, a fast ambulance."
+ },
+ {
+  "i": 92,
+  "t": "PHOTO",
+  "startF": 24146,
+  "durF": 334,
+  "anchor": "from a county where the hospital closed four years ago",
+  "src": "fog1",
+  "cap": "\u2026or a closed hospital across a mountain pass.",
+  "hiAtF": 155,
+  "hi": "mountain pass"
+ },
+ {
+  "i": 93,
+  "t": "SPLIT",
+  "startF": 24480,
+  "durF": 515,
+  "anchor": "Both of those counties exist"
+ },
+ {
+  "i": 94,
+  "t": "RECAP",
+  "startF": 24995,
+  "durF": 491,
+  "anchor": "That CNBC ranking that called Tennessee"
+ },
+ {
+  "i": 95,
+  "t": "PHOTO",
+  "startF": 25486,
+  "durF": 353,
+  "anchor": "Your decision isn't about Tennessee",
+  "src": "welcome1",
+  "kick": "NOT ABOUT TENNESSEE",
+  "cap": "It's about which part.",
+  "hiAtF": 103,
+  "hi": "which part"
+ },
+ {
+  "i": 96,
+  "t": "CTA",
+  "startF": 25839,
+  "durF": 178,
+  "anchor": "If this video showed you something",
+  "kick": "LIKE",
+  "icon": "\ud83d\udc4d",
+  "title": "Hit like \u2014 it takes one second."
+ },
+ {
+  "i": 97,
+  "t": "PHOTO",
+  "startF": 26017,
+  "durF": 338,
+  "anchor": "it pushes this into the feed",
+  "src": "town_aerial1",
+  "cap": "It pushes this into the feed of others running their numbers."
+ },
+ {
+  "i": 98,
+  "t": "PHOTO",
+  "startF": 26355,
+  "durF": 85,
+  "anchor": "a like from you is what gets it",
+  "src": "countryside1",
+  "cap": "A like is what gets it in front of them."
+ },
+ {
+  "i": 99,
+  "t": "CTA",
+  "startF": 26440,
+  "durF": 439,
+  "anchor": "Subscribe if you haven't yet",
+  "kick": "SUBSCRIBE",
+  "icon": "\ud83d\udd14",
+  "title": "Next: the full six-variable county scorecard \u2014 free, in ~90 minutes."
+ },
+ {
+  "i": 100,
+  "t": "PHOTO",
+  "startF": 26879,
+  "durF": 90,
+  "anchor": "That video is linked at the end",
+  "src": "farm2",
+  "cap": "It just takes the willingness to do the homework."
+ },
+ {
+  "i": 101,
+  "t": "CTA",
+  "startF": 26969,
+  "durF": 243,
+  "anchor": "And if you're already deep in the research",
+  "kick": "THE TOWN LEDGER",
+  "icon": "\ud83d\udcd8",
+  "title": "Counties on your short list? See how they really score.",
+  "sub": "tennesseebound.it.com"
+ },
+ {
+  "i": 102,
+  "t": "PHOTO",
+  "startF": 27212,
+  "durF": 336,
+  "anchor": "the Town Ledger has the full framework",
+  "src": "realestate_web1",
+  "cap": "The full framework, worked examples, a blank worksheet."
+ },
+ {
+  "i": 103,
+  "t": "KINETIC",
+  "startF": 27548,
+  "durF": 318,
+  "anchor": "The headlines about Tennessee will keep coming",
+  "l1": "Headlines are averages.",
+  "l2": "They don't describe any place you'd actually live."
+ },
+ {
+  "i": 104,
+  "t": "KINETIC",
+  "startF": 27866,
+  "durF": 410,
+  "anchor": "The job of a headline is to get attention",
+  "eye": "A HEADLINE'S JOB IS ATTENTION",
+  "l1": "Your job is to get",
+  "l2": "specific.",
+  "size": 92,
+  "center": true,
+  "hiAtF": 106,
+  "hi": "specific"
+ },
+ {
+  "i": 105,
+  "t": "PHOTO",
+  "startF": 28276,
+  "durF": 136,
+  "anchor": "You're doing it right now",
+  "src": "fallcolor2",
+  "kick": "YOU'RE DOING IT RIGHT NOW",
+  "cap": "Keep going. We'll see you in the next one.",
+  "hiAtF": 36,
+  "hi": "Keep going"
+ }
+]

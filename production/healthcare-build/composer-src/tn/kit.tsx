@@ -6,7 +6,10 @@ import { loadFont as loadOswald } from "@remotion/google-fonts/Oswald";
 
 export const F = loadOswald().fontFamily; // Oswald
 export const SERIF = "Georgia, 'Liberation Serif', 'Times New Roman', serif";
-export const PLACEHOLDER = process.env.REMOTION_TN_PLACEHOLDER === "1";
+
+// placeholder mode (storyboard previews before B-roll arrives) — threaded via context from inputProps
+export const PlaceholderContext = React.createContext(false);
+export const usePlaceholder = () => React.useContext(PlaceholderContext);
 
 export const BG = "#F4F1EA";
 export const LAND = "#E3DED3";
@@ -100,6 +103,7 @@ export const PhotoSlot: React.FC<{
   label: string; sub?: string; kb?: boolean; src?: string; pan?: "in" | "l" | "r";
 }> = ({ x, y, w, h, at = 0, label, sub, kb = true, src, pan = "in" }) => {
   const f = useCurrentFrame();
+  const PLACEHOLDER = usePlaceholder();
   const op = interpolate(f, [at, at + 14], [0, 1], cl);
   const z = kb ? interpolate(f, [at, at + 260], pan === "in" ? [1.06, 1.14] : [1.1, 1.1], cl) : 1;
   const tx = pan === "l" ? interpolate(f, [at, at + 260], [2, -2], cl) : pan === "r" ? interpolate(f, [at, at + 260], [-2, 2], cl) : 0;

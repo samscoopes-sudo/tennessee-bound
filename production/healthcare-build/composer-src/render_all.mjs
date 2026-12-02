@@ -20,11 +20,11 @@ for (let i = 0; i < beats.length; i++) {
   const t0 = Date.now();
   const comp = await selectComposition({ serveUrl, id: b.id, inputProps: {}, browserExecutable: CHROME });
   await renderMedia({
-    composition: comp, serveUrl, codec: "h264", output: out,
+    composition: comp, serveUrl, codec: "h264", outputLocation: out,
     browserExecutable: CHROME, concurrency: 2,
-    chromiumOptions: {}, crf: 18,
-    onProgress: () => {},
+    crf: 18, onProgress: () => {},
   });
+  if (!fs.existsSync(out)) { console.error("NO OUTPUT WRITTEN for", b.id); process.exit(1); }
   console.log(`done ${b.id}  ${b.durF}f  ${((Date.now() - t0) / 1000).toFixed(0)}s`);
 }
 console.log("ALL DONE", new Date().toISOString());
