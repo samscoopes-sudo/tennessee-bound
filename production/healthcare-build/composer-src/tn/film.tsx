@@ -1,7 +1,7 @@
 // The full film — data-driven Series of ~106 word-anchored scenes, synced to the VO.
 import React from "react";
-import { AbsoluteFill, Series } from "remotion";
-import { PlaceholderContext } from "./kit";
+import { AbsoluteFill, Series, Img, staticFile, useCurrentFrame, interpolate } from "remotion";
+import { PlaceholderContext, F, INK, STROKE, MUTE, cl } from "./kit";
 import scenesData from "../tn-beats/scenes.json";
 import { Photo, Kinetic, Stat, CheckItem, CTAcard, Ratio } from "./shots";
 import { MapUSA } from "../tn-maps/MapUSA";
@@ -27,6 +27,26 @@ const REG: Record<string, React.FC<any>> = {
 
 const PANS = ["in", "l", "r", "out"] as const;
 
+// scene windows where a standing corner QR would clash (dramatic beat + scenes that already show a big QR)
+const HIDE_QR = SCENES.filter((s) => s.t === "STAMP" || s.qr || (s.t === "PRODUCT") || (s.t === "CTA" && s.sub))
+  .map((s) => [s.startF, s.startF + s.durF] as [number, number]);
+
+const StandingQR: React.FC = () => {
+  const f = useCurrentFrame();
+  const inOp = interpolate(f, [40, 70], [0, 1], cl);
+  const hidden = HIDE_QR.some(([a, b]) => f >= a - 12 && f <= b + 2);
+  const op = hidden ? 0 : inOp * 0.95;
+  return (
+    <div style={{ position: "absolute", top: 150, right: 70, opacity: op, textAlign: "center", pointerEvents: "none" }}>
+      <div style={{ padding: 9, background: "#F7F4EC", border: `1px solid ${STROKE}`, boxShadow: "0 8px 20px rgba(60,45,25,0.22)" }}>
+        <Img src={staticFile("tn/qr_ledger.png")} style={{ width: 104, height: 104, display: "block" }} />
+      </div>
+      <div style={{ marginTop: 6, fontFamily: F, fontWeight: 700, letterSpacing: "0.12em", fontSize: 14, color: "#F7F4EC",
+        background: INK, padding: "3px 8px", display: "inline-block" }}>SCAN</div>
+    </div>
+  );
+};
+
 export const Film: React.FC<{ placeholder?: boolean }> = ({ placeholder = false }) => (
   <PlaceholderContext.Provider value={placeholder}>
     <AbsoluteFill style={{ background: "#F4F1EA" }}>
@@ -42,6 +62,7 @@ export const Film: React.FC<{ placeholder?: boolean }> = ({ placeholder = false 
           );
         })}
       </Series>
+      <StandingQR />
     </AbsoluteFill>
   </PlaceholderContext.Provider>
 );

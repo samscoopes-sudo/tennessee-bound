@@ -1,7 +1,7 @@
 // Fast-cut shot components (data-driven, string props). Highlights sweep at the spoken-word frame.
 import React from "react";
 import { AbsoluteFill, interpolate, spring, useCurrentFrame, useVideoConfig, Img, staticFile } from "remotion";
-import { BG, LAND, STROKE, INK, MUTE, ALARM, ALARMSTROKE, ACCENT, YELLOW, GOOD, F, SERIF, W, H, cl, ease, Frame, useBeatFade, usePlaceholder } from "./kit";
+import { BG, LAND, STROKE, INK, MUTE, ALARM, ALARMSTROKE, ACCENT, YELLOW, GOOD, F, SERIF, W, H, cl, ease, Frame, useBeatFade, usePlaceholder, QRTag } from "./kit";
 
 // render a string with an optional highlighted substring, swept at frame `at`
 const Hilite: React.FC<{ text: string; hi?: string; at?: number; dur?: number; bold?: boolean }> = ({ text, hi, at = 10, dur = 12, bold = true }) => {
@@ -33,10 +33,7 @@ export const Photo: React.FC<{ src: string; kick?: string; cap?: string; sub?: s
       <AbsoluteFill style={{ background: INK, opacity: fade }}>
         {PLACEHOLDER ? (
           <div style={{ position: "absolute", inset: 0, transform: `scale(${z}) translateX(${tx}%)`,
-            background: "repeating-linear-gradient(135deg,#2a2722 0 26px,#231f1a 26px 52px)",
-            display: "flex", alignItems: "center", justifyContent: "center" }}>
-            <div style={{ fontFamily: F, fontWeight: 600, letterSpacing: "0.14em", fontSize: 26, color: "#6f685c" }}>▣ {src.replace("tn/", "").replace(".jpg", "")}</div>
-          </div>
+            background: "radial-gradient(130% 100% at 50% 0%, #332f28 0%, #241f1a 60%, #1c1813 100%)" }} />
         ) : (
           <Img src={staticFile(src)} style={{ position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover", transform: `scale(${z}) translateX(${tx}%)` }} />
         )}
@@ -53,8 +50,8 @@ export const Photo: React.FC<{ src: string; kick?: string; cap?: string; sub?: s
   };
 
 // ---- kinetic type statement ----
-export const Kinetic: React.FC<{ eye?: string; l1?: string; l2?: string; l3?: string; hi?: string; hiAtF?: number; size?: number; center?: boolean }> =
-  ({ eye, l1, l2, l3, hi, hiAtF = 14, size = 78, center }) => {
+export const Kinetic: React.FC<{ eye?: string; l1?: string; l2?: string; l3?: string; hi?: string; hiAtF?: number; size?: number; center?: boolean; qr?: boolean }> =
+  ({ eye, l1, l2, l3, hi, hiAtF = 14, size = 78, center, qr }) => {
     const f = useCurrentFrame(); const fade = useBeatFade();
     const lines = [l1, l2, l3].filter(Boolean) as string[];
     return (
@@ -69,6 +66,7 @@ export const Kinetic: React.FC<{ eye?: string; l1?: string; l2?: string; l3?: st
             opacity: op, transform: `translateY(${y}px)`, textAlign: center ? "center" : "left" }}>
             <Hilite text={ln} hi={hi} at={hiAtF} /></div>;
         })}
+        {qr && <div style={{ marginTop: 40 }}><QRTag size={200} at={24} /></div>}
         <Frame />
       </AbsoluteFill>
     );
@@ -107,7 +105,7 @@ export const CheckItem: React.FC<{ n: number; title: string; src?: string; sourc
         </div>
       </div>
       {src && <div style={{ position: "absolute", right: 110, top: 300, width: 680, height: 470, overflow: "hidden", border: `1px solid ${STROKE}`, opacity: interpolate(f, [12, 28], [0, 1], cl) }}>
-        {PLACEHOLDER ? <div style={{ width: "100%", height: "100%", background: "repeating-linear-gradient(135deg,#E7E1D2 0 22px,#E2DBCB 22px 44px)", display: "flex", alignItems: "center", justifyContent: "center", fontFamily: F, fontSize: 22, color: MUTE }}>▣ {src}</div>
+        {PLACEHOLDER ? <div style={{ width: "100%", height: "100%", background: "repeating-linear-gradient(135deg,#E7E1D2 0 22px,#E2DBCB 22px 44px)" }} />
           : <Img src={staticFile(src)} style={{ width: "100%", height: "100%", objectFit: "cover", transform: `scale(${1.05 + (f / 300) * 0.08})` }} />}
       </div>}
       <Frame />
@@ -124,8 +122,9 @@ export const CTAcard: React.FC<{ kick: string; title: string; icon?: string; sub
       {icon && <div style={{ fontSize: 120, transform: `scale(${s})` }}>{icon}</div>}
       <div style={{ fontFamily: F, fontWeight: 700, letterSpacing: "0.14em", fontSize: 36, color: ACCENT, marginTop: 10, opacity: interpolate(f, [6, 20], [0, 1], cl) }}>{kick}</div>
       <div style={{ fontFamily: SERIF, fontSize: 56, color: INK, textAlign: "center", marginTop: 18, maxWidth: 1400, lineHeight: 1.2, opacity: interpolate(f, [12, 28], [0, 1], cl) }}>{title}</div>
-      {sub && <div style={{ marginTop: 26, opacity: interpolate(f, [26, 42], [0, 1], cl) }}>
-        <span style={{ display: "inline-block", background: INK, color: BG, padding: "12px 26px", fontFamily: F, fontWeight: 700, letterSpacing: "0.06em", fontSize: 32 }}>{sub}</span></div>}
+      {sub && <div style={{ marginTop: 26, display: "flex", flexDirection: "column", alignItems: "center", gap: 20, opacity: interpolate(f, [26, 42], [0, 1], cl) }}>
+        <span style={{ display: "inline-block", background: INK, color: BG, padding: "12px 26px", fontFamily: F, fontWeight: 700, letterSpacing: "0.06em", fontSize: 32 }}>{sub}</span>
+        <QRTag size={170} at={38} /></div>}
       <Frame />
     </AbsoluteFill>
   );

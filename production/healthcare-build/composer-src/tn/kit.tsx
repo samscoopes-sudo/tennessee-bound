@@ -39,6 +39,22 @@ export const Frame: React.FC = () => (
   <div style={{ position: "absolute", inset: 48, border: "1px solid rgba(35,32,27,0.14)", pointerEvents: "none" }} />
 );
 
+// QR code tag — scan to visit tennesseebound.it.com
+export const QRTag: React.FC<{ size?: number; at?: number; label?: string; dark?: boolean }> =
+  ({ size = 190, at = 20, label = "SCAN TO VISIT", dark }) => {
+    const f = useCurrentFrame();
+    const op = interpolate(f, [at, at + 16], [0, 1], cl);
+    const y = interpolate(f, [at, at + 20], [16, 0], ease);
+    return (
+      <div style={{ opacity: op, transform: `translateY(${y}px)`, textAlign: "center" }}>
+        <div style={{ padding: 12, background: "#F7F4EC", border: `1px solid ${STROKE}`, boxShadow: "0 10px 26px rgba(60,45,25,0.18)", display: "inline-block" }}>
+          <Img src={staticFile("tn/qr_ledger.png")} style={{ width: size, height: size, display: "block" }} />
+        </div>
+        <div style={{ marginTop: 8, fontFamily: F, fontWeight: 600, letterSpacing: "0.14em", fontSize: 18, color: dark ? "#F4F1EA" : MUTE }}>{label}</div>
+      </div>
+    );
+  };
+
 // soft paper gradient so left-side text stays legible over a full-bleed map
 export const LeftScrim: React.FC<{ w?: number; h?: number }> = ({ w = 900, h = H }) => (
   <div style={{ position: "absolute", left: 0, top: 0, width: w, height: h, pointerEvents: "none",

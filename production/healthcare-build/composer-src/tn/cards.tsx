@@ -1,7 +1,7 @@
 // Card / type beats — quote, closure stamp, scenery, checklist, product CTA, recap, end CTA.
 import React from "react";
 import { AbsoluteFill, interpolate, spring, useCurrentFrame, useVideoConfig } from "remotion";
-import { BG, LAND, STROKE, INK, MUTE, ALARM, ALARMSTROKE, ACCENT, YELLOW, GOOD, F, SERIF, W, H, cl, ease, Frame, Eyebrow, Title, HL, useBeatFade, PhotoSlot } from "./kit";
+import { BG, LAND, STROKE, INK, MUTE, ALARM, ALARMSTROKE, ACCENT, YELLOW, GOOD, F, SERIF, W, H, cl, ease, Frame, Eyebrow, Title, HL, useBeatFade, PhotoSlot, QRTag } from "./kit";
 
 const Base: React.FC<{ children?: React.ReactNode; border?: boolean }> = ({ children, border = true }) => (
   <AbsoluteFill style={{ background: BG, opacity: useBeatFade() }}>{children}{border && <Frame />}</AbsoluteFill>
@@ -147,10 +147,13 @@ export const ProductCard: React.FC = () => {
             <span style={{ color: ACCENT }}>→</span>{t}
           </div>
         ))}
-        <div style={{ marginTop: 40, opacity: interpolate(f, [160, 185], [0, 1], cl) }}>
-          <div style={{ display: "inline-block", background: INK, color: BG, padding: "16px 30px", fontFamily: F, fontWeight: 700,
-            letterSpacing: "0.06em", fontSize: 34 }}>tennesseebound.it.com</div>
-          <div style={{ fontFamily: F, fontWeight: 600, fontSize: 22, color: MUTE, marginTop: 12, letterSpacing: "0.08em" }}>LINK IN THE DESCRIPTION</div>
+        <div style={{ marginTop: 40, display: "flex", gap: 30, alignItems: "flex-end", opacity: interpolate(f, [160, 185], [0, 1], cl) }}>
+          <div>
+            <div style={{ display: "inline-block", background: INK, color: BG, padding: "16px 30px", fontFamily: F, fontWeight: 700,
+              letterSpacing: "0.06em", fontSize: 34 }}>tennesseebound.it.com</div>
+            <div style={{ fontFamily: F, fontWeight: 600, fontSize: 22, color: MUTE, marginTop: 12, letterSpacing: "0.08em" }}>LINK IN THE DESCRIPTION</div>
+          </div>
+          <QRTag size={150} at={170} />
         </div>
       </div>
     </Base>
