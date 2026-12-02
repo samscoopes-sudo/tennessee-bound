@@ -37,12 +37,12 @@ const StandingQR: React.FC = () => {
   const hidden = HIDE_QR.some(([a, b]) => f >= a - 12 && f <= b + 2);
   const op = hidden ? 0 : inOp * 0.95;
   return (
-    <div style={{ position: "absolute", top: 150, right: 70, opacity: op, textAlign: "center", pointerEvents: "none" }}>
-      <div style={{ padding: 9, background: "#F7F4EC", border: `1px solid ${STROKE}`, boxShadow: "0 8px 20px rgba(60,45,25,0.22)" }}>
-        <Img src={staticFile("tn/qr_ledger.png")} style={{ width: 104, height: 104, display: "block" }} />
+    <div style={{ position: "absolute", top: 140, right: 70, opacity: op, textAlign: "center", pointerEvents: "none" }}>
+      <div style={{ padding: 12, background: "#F7F4EC", border: `1px solid ${STROKE}`, boxShadow: "0 10px 26px rgba(60,45,25,0.26)" }}>
+        <Img src={staticFile("tn/qr_ledger.png")} style={{ width: 150, height: 150, display: "block" }} />
       </div>
-      <div style={{ marginTop: 6, fontFamily: F, fontWeight: 700, letterSpacing: "0.12em", fontSize: 14, color: "#F7F4EC",
-        background: INK, padding: "3px 8px", display: "inline-block" }}>SCAN</div>
+      <div style={{ marginTop: 7, fontFamily: F, fontWeight: 700, letterSpacing: "0.14em", fontSize: 16, color: "#F7F4EC",
+        background: INK, padding: "4px 12px", display: "inline-block" }}>SCAN</div>
     </div>
   );
 };
