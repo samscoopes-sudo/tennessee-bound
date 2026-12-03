@@ -35,7 +35,7 @@ for cue in "${CUES[@]}"; do
   FILTER+="[${idx}:a]adelay=${ms}|${ms},volume=${vol},aresample=48000[s${idx}];"
   MIX+="[s${idx}]"; idx=$((idx+1))
 done
-FILTER+="${MIX}amix=inputs=${idx}:normalize=0:dropout_transition=0[aout]"
+FILTER+="${MIX}amix=inputs=$((idx-1)):normalize=0:dropout_transition=0[aout]"
 echo "muxing VO + ${#CUES[@]} SFX"
 ffmpeg -y "${INPUTS[@]}" -filter_complex "$FILTER" -map 0:v -map "[aout]" \
   -c:v copy -c:a aac -b:a 192k -shortest "$OUT" 2>/dev/null
