@@ -1,0 +1,166 @@
+{
+ "slots": [
+  {
+   "slot": "cookeville_downtown",
+   "cap": "Cookeville, Tennessee",
+   "at": 0.0,
+   "sec": "intro"
+  },
+  {
+   "slot": "tennessee_state_capitol",
+   "cap": "State Capitol \u2014 Nashville",
+   "at": 112.72,
+   "sec": "intro"
+  },
+  {
+   "slot": "memphis_skyline",
+   "cap": "Memphis",
+   "at": 126.56,
+   "sec": "1. Memphis"
+  },
+  {
+   "slot": "beale_street",
+   "cap": "Beale Street",
+   "at": 175.42,
+   "sec": "1. Memphis"
+  },
+  {
+   "slot": "mississippi_river_memphis",
+   "cap": "Mississippi River \u2014 Memphis",
+   "at": 251.53,
+   "sec": "1. Memphis"
+  },
+  {
+   "slot": "jellico_i75",
+   "cap": "Jellico \u2014 Interstate 75",
+   "at": 277.67,
+   "sec": "2. Jellico"
+  },
+  {
+   "slot": "cumberland_mountains",
+   "cap": "Campbell County highlands",
+   "at": 348.4,
+   "sec": "2. Jellico"
+  },
+  {
+   "slot": "gatlinburg_parkway",
+   "cap": "Gatlinburg",
+   "at": 372.79,
+   "sec": "3. Gatlinburg / Pigeon Forge"
+  },
+  {
+   "slot": "smoky_mountains",
+   "cap": "Great Smoky Mountains",
+   "at": 415.75,
+   "sec": "3. Gatlinburg / Pigeon Forge"
+  },
+  {
+   "slot": "pigeon_forge",
+   "cap": "Pigeon Forge",
+   "at": 449.37,
+   "sec": "3. Gatlinburg / Pigeon Forge"
+  },
+  {
+   "slot": "clarksville_downtown",
+   "cap": "Clarksville",
+   "at": 503.32,
+   "sec": "4. Clarksville"
+  },
+  {
+   "slot": "fort_campbell_gate",
+   "cap": "Fort Campbell",
+   "at": 508.63,
+   "sec": "4. Clarksville"
+  },
+  {
+   "slot": "tennessee_river_linden",
+   "cap": "Perry County",
+   "at": 612.44,
+   "sec": "5. Linden"
+  },
+  {
+   "slot": "perry_county_courthouse",
+   "cap": "Linden, Tennessee",
+   "at": 671.49,
+   "sec": "5. Linden"
+  },
+  {
+   "slot": "nashville_skyline",
+   "cap": "Nashville",
+   "at": 682.78,
+   "sec": "6. Nashville"
+  },
+  {
+   "slot": "nashville_broadway",
+   "cap": "Broadway, Nashville",
+   "at": 686.92,
+   "sec": "6. Nashville"
+  },
+  {
+   "slot": "nashville_homes",
+   "cap": "Davidson County neighborhoods",
+   "at": 725.44,
+   "sec": "6. Nashville"
+  },
+  {
+   "slot": "unicoi_mountains",
+   "cap": "Unicoi County",
+   "at": 801.67,
+   "sec": "7. Erwin"
+  },
+  {
+   "slot": "nolichucky_river",
+   "cap": "Nolichucky River \u2014 Erwin",
+   "at": 894.75,
+   "sec": "7. Erwin"
+  },
+  {
+   "slot": "cookeville_depot",
+   "cap": "Cookeville",
+   "at": 917.67,
+   "sec": "8. Cookeville"
+  },
+  {
+   "slot": "tennessee_tech",
+   "cap": "Tennessee Tech \u2014 Cookeville",
+   "at": 921.84,
+   "sec": "8. Cookeville"
+  },
+  {
+   "slot": "crossville_cumberland_plateau",
+   "cap": "Cumberland Plateau",
+   "at": 1045.86,
+   "sec": "9. Crossville"
+  },
+  {
+   "slot": "cumberland_mountain_state_park",
+   "cap": "Cumberland Mountain State Park",
+   "at": 1055.23,
+   "sec": "9. Crossville"
+  },
+  {
+   "slot": "morristown_downtown",
+   "cap": "Morristown",
+   "at": 1165.48,
+   "sec": "10. Morristown"
+  },
+  {
+   "slot": "cherokee_lake",
+   "cap": "Cherokee Lake \u2014 Hamblen County",
+   "at": 1176.34,
+   "sec": "10. Morristown"
+  },
+  {
+   "slot": "smoky_foothills",
+   "cap": "East Tennessee foothills",
+   "at": 1212.09,
+   "sec": "10. Morristown"
+  },
+  {
+   "slot": "hamblen_countryside",
+   "cap": "Hamblen County",
+   "at": 1279.63,
+   "sec": "10. Morristown"
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+node_modules/
+out/
+production/render_film/
+production/stills/
+production/narration_hc/*.wav
+production/narration_hc/*.out
+production/narration_hc/*.err
+public/tn/vo.wav
+*.mp4
+*.mp3
+*.log
