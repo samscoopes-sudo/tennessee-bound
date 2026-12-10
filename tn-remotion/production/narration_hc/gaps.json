@@ -1,0 +1,182 @@
+[
+ {
+  "slot": "memphis_neighborhood",
+  "search": "Memphis Tennessee residential neighborhood"
+ },
+ {
+  "slot": "campbell_county",
+  "search": "Campbell County Tennessee"
+ },
+ {
+  "slot": "rural_hospital_tn",
+  "search": "rural hospital Tennessee building"
+ },
+ {
+  "slot": "gatlinburg_cabins",
+  "search": "Gatlinburg Tennessee cabins forest"
+ },
+ {
+  "slot": "gatlinburg_crowd",
+  "search": "Gatlinburg Tennessee crowd street"
+ },
+ {
+  "slot": "clarksville_riverfront",
+  "search": "Clarksville Tennessee Cumberland River"
+ },
+ {
+  "slot": "fort_campbell",
+  "search": "Fort Campbell Kentucky Tennessee gate"
+ },
+ {
+  "slot": "clarksville_traffic",
+  "search": "Clarksville Tennessee road traffic"
+ },
+ {
+  "slot": "perry_county_tn",
+  "search": "Perry County Tennessee"
+ },
+ {
+  "slot": "tennessee_mountain_creek",
+  "search": "Tennessee mountain creek stream"
+ },
+ {
+  "slot": "unicoi_mountains_fog",
+  "search": "Unicoi County Tennessee fog mountains"
+ },
+ {
+  "slot": "erwin_railroad",
+  "search": "Erwin Tennessee railroad depot"
+ },
+ {
+  "slot": "cookeville_square",
+  "search": "Cookeville Tennessee downtown square"
+ },
+ {
+  "slot": "tennessee_grocery",
+  "search": "Tennessee grocery store small town"
+ },
+ {
+  "slot": "cookeville_neighborhood",
+  "search": "Cookeville Tennessee residential neighborhood"
+ },
+ {
+  "slot": "cumberland_plateau_cookeville",
+  "search": "Upper Cumberland Tennessee landscape"
+ },
+ {
+  "slot": "plateau_winter",
+  "search": "Cumberland Plateau Tennessee winter fog"
+ },
+ {
+  "slot": "knoxville_tn",
+  "search": "Knoxville Tennessee skyline"
+ },
+ {
+  "slot": "crossville_golf",
+  "search": "Crossville Tennessee golf course"
+ },
+ {
+  "slot": "plateau_overlook",
+  "search": "Cumberland Plateau overlook Tennessee"
+ },
+ {
+  "slot": "morristown_tn",
+  "search": "Morristown Tennessee downtown"
+ },
+ {
+  "slot": "morristown_skymart",
+  "search": "Morristown Tennessee overhead sidewalks"
+ },
+ {
+  "slot": "tennessee_factory",
+  "search": "Tennessee closed factory industrial"
+ },
+ {
+  "slot": "hamblen_county",
+  "search": "Hamblen County Tennessee foothills"
+ },
+ {
+  "slot": "smoky_foothills",
+  "search": "Great Smoky Mountains foothills Tennessee"
+ },
+ {
+  "slot": "tennessee_community",
+  "search": "Tennessee community gathering small town"
+ },
+ {
+  "slot": "cherokee_lake_sunset",
+  "search": "Cherokee Lake Tennessee sunset"
+ },
+ {
+  "slot": "hamblen_countryside",
+  "search": "Hamblen County Tennessee countryside"
+ },
+ {
+  "slot": "tennessee_porch",
+  "search": "Tennessee farmhouse porch"
+ },
+ {
+  "slot": "tennessee_happy_retirees",
+  "search": "Tennessee senior couple outdoors"
+ },
+ {
+  "slot": "tennessee_for_sale",
+  "search": "Tennessee house for sale sign yard"
+ },
+ {
+  "slot": "tennessee_mountains_wide",
+  "search": "Tennessee Great Smoky Mountains panorama"
+ },
+ {
+  "slot": "tennessee_road_trip",
+  "search": "Tennessee highway scenic drive"
+ },
+ {
+  "slot": "tennessee_welcome_sign",
+  "search": "Welcome to Tennessee state sign"
+ },
+ {
+  "slot": "intro_road",
+  "search": "Tennessee highway rural road"
+ },
+ {
+  "slot": "memphis_trees",
+  "search": "Memphis Tennessee trees spring"
+ },
+ {
+  "slot": "tn_ambulance",
+  "search": "Tennessee ambulance rural road"
+ },
+ {
+  "slot": "gatlinburg_traffic",
+  "search": "Gatlinburg Tennessee traffic cars"
+ },
+ {
+  "slot": "tn_construction",
+  "search": "Tennessee housing construction site"
+ },
+ {
+  "slot": "clarksville_historic",
+  "search": "Clarksville Tennessee historic district"
+ },
+ {
+  "slot": "tn_closed_store",
+  "search": "Tennessee closed storefront small town"
+ },
+ {
+  "slot": "nashville_condos",
+  "search": "Nashville Tennessee condos apartments"
+ },
+ {
+  "slot": "tn_flood_road",
+  "search": "Tennessee flooded road water"
+ },
+ {
+  "slot": "tn_gas_station",
+  "search": "Tennessee gas station small town"
+ },
+ {
+  "slot": "tn_open_road",
+  "search": "Tennessee open highway drive"
+ }
+]

@@ -2,165 +2,753 @@
  "slots": [
   {
    "slot": "cookeville_downtown",
-   "cap": "Cookeville, Tennessee",
-   "at": 0.0,
-   "sec": "intro"
+   "search": "Cookeville Tennessee downtown",
+   "cap": "Cookeville, Tennessee"
   },
   {
-   "slot": "tennessee_state_capitol",
-   "cap": "State Capitol \u2014 Nashville",
-   "at": 112.72,
-   "sec": "intro"
+   "slot": "cookeville_courthouse",
+   "search": "Putnam County courthouse Cookeville Tennessee",
+   "cap": null
+  },
+  {
+   "slot": "tennessee_countryside",
+   "search": "Tennessee countryside rural",
+   "cap": "Middle Tennessee"
+  },
+  {
+   "slot": "tennessee_small_town",
+   "search": "Tennessee small town main street",
+   "cap": "Hundreds of replies. Same story."
+  },
+  {
+   "slot": "tennessee_mountains_fall",
+   "search": "Tennessee mountains autumn foliage",
+   "cap": "Some are beautiful"
+  },
+  {
+   "slot": "tennessee_farm",
+   "search": "Tennessee farm barn",
+   "cap": "Some are genuinely affordable"
+  },
+  {
+   "slot": "tennessee_capitol",
+   "search": "Tennessee State Capitol Nashville",
+   "cap": "First \u2014 to be fair"
   },
   {
    "slot": "memphis_skyline",
-   "cap": "Memphis",
-   "at": 126.56,
-   "sec": "1. Memphis"
+   "search": "Memphis Tennessee skyline",
+   "cap": "Memphis"
+  },
+  {
+   "slot": "memphis_downtown",
+   "search": "Memphis Tennessee downtown street",
+   "cap": null
+  },
+  {
+   "slot": "memphis_bridge",
+   "search": "Memphis Hernando de Soto Bridge Mississippi",
+   "cap": null
+  },
+  {
+   "slot": "memphis_neighborhood",
+   "search": "Memphis Tennessee residential neighborhood",
+   "cap": "Low home prices \u2014 hidden costs"
   },
   {
    "slot": "beale_street",
-   "cap": "Beale Street",
-   "at": 175.42,
-   "sec": "1. Memphis"
+   "search": "Beale Street Memphis Tennessee",
+   "cap": "Beale Street"
   },
   {
    "slot": "mississippi_river_memphis",
-   "cap": "Mississippi River \u2014 Memphis",
-   "at": 251.53,
-   "sec": "1. Memphis"
+   "search": "Mississippi River Memphis Tennessee",
+   "cap": "The Mississippi valley traps pollen"
+  },
+  {
+   "slot": "memphis_park",
+   "search": "Memphis Tennessee park trees",
+   "cap": null
   },
   {
    "slot": "jellico_i75",
-   "cap": "Jellico \u2014 Interstate 75",
-   "at": 277.67,
-   "sec": "2. Jellico"
+   "search": "Interstate 75 Tennessee Kentucky border",
+   "cap": "Jellico \u2014 on I-75"
+  },
+  {
+   "slot": "campbell_county",
+   "search": "Campbell County Tennessee",
+   "cap": "Campbell County"
+  },
+  {
+   "slot": "rural_hospital_tn",
+   "search": "rural hospital Tennessee building",
+   "cap": "ER, inpatient beds, the basics"
+  },
+  {
+   "slot": "lafollette_tn",
+   "search": "LaFollette Tennessee town",
+   "cap": "Nearest hospital: 30 min south"
   },
   {
    "slot": "cumberland_mountains",
-   "cap": "Campbell County highlands",
-   "at": 348.4,
-   "sec": "2. Jellico"
+   "search": "Cumberland Mountains Tennessee",
+   "cap": "Cheap land, gorgeous mountains"
   },
   {
    "slot": "gatlinburg_parkway",
-   "cap": "Gatlinburg",
-   "at": 372.79,
-   "sec": "3. Gatlinburg / Pigeon Forge"
+   "search": "Gatlinburg Tennessee Parkway",
+   "cap": "Gatlinburg"
+  },
+  {
+   "slot": "gatlinburg_overlook",
+   "search": "Gatlinburg Tennessee mountain overlook",
+   "cap": null
   },
   {
    "slot": "smoky_mountains",
-   "cap": "Great Smoky Mountains",
-   "at": 415.75,
-   "sec": "3. Gatlinburg / Pigeon Forge"
+   "search": "Great Smoky Mountains National Park",
+   "cap": "Calibrated for tourism, not residents"
+  },
+  {
+   "slot": "gatlinburg_cabins",
+   "search": "Gatlinburg Tennessee cabins forest",
+   "cap": "A wildfire premium on every policy"
   },
   {
    "slot": "pigeon_forge",
-   "cap": "Pigeon Forge",
-   "at": 449.37,
-   "sec": "3. Gatlinburg / Pigeon Forge"
+   "search": "Pigeon Forge Tennessee",
+   "cap": "Pigeon Forge \u2014 same problem, bigger"
+  },
+  {
+   "slot": "sevierville_tn",
+   "search": "Sevierville Tennessee",
+   "cap": "Nearest hospital: 20 winding minutes"
+  },
+  {
+   "slot": "gatlinburg_crowd",
+   "search": "Gatlinburg Tennessee crowd street",
+   "cap": "Living there \u2260 visiting"
+  },
+  {
+   "slot": "smoky_mountains_road",
+   "search": "Great Smoky Mountains road Tennessee",
+   "cap": null
   },
   {
    "slot": "clarksville_downtown",
-   "cap": "Clarksville",
-   "at": 503.32,
-   "sec": "4. Clarksville"
+   "search": "Clarksville Tennessee downtown",
+   "cap": "Clarksville"
   },
   {
-   "slot": "fort_campbell_gate",
-   "cap": "Fort Campbell",
-   "at": 508.63,
-   "sec": "4. Clarksville"
+   "slot": "clarksville_riverfront",
+   "search": "Clarksville Tennessee Cumberland River",
+   "cap": "Affordable. Growing."
   },
   {
-   "slot": "tennessee_river_linden",
-   "cap": "Perry County",
-   "at": 612.44,
-   "sec": "5. Linden"
+   "slot": "fort_campbell",
+   "search": "Fort Campbell Kentucky Tennessee gate",
+   "cap": "Fort Campbell next door"
   },
   {
-   "slot": "perry_county_courthouse",
-   "cap": "Linden, Tennessee",
-   "at": 671.49,
-   "sec": "5. Linden"
+   "slot": "clarksville_traffic",
+   "search": "Clarksville Tennessee road traffic",
+   "cap": "Traffic locals compare to Nashville"
+  },
+  {
+   "slot": "cumberland_river_flood",
+   "search": "Cumberland River Tennessee flooding",
+   "cap": null
+  },
+  {
+   "slot": "perry_county_tn",
+   "search": "Perry County Tennessee",
+   "cap": "Perry County"
+  },
+  {
+   "slot": "tennessee_river_perry",
+   "search": "Tennessee River Perry County",
+   "cap": "Beautiful \u2014 and bare-boned"
+  },
+  {
+   "slot": "linden_courthouse",
+   "search": "Perry County courthouse Linden Tennessee",
+   "cap": "Linden, Tennessee"
+  },
+  {
+   "slot": "tennessee_cheap_house",
+   "search": "Tennessee rural house",
+   "cap": "Cheap for a reason"
+  },
+  {
+   "slot": "perry_county_road",
+   "search": "Perry County Tennessee rural road",
+   "cap": null
   },
   {
    "slot": "nashville_skyline",
-   "cap": "Nashville",
-   "at": 682.78,
-   "sec": "6. Nashville"
+   "search": "Nashville Tennessee skyline",
+   "cap": "Nashville"
   },
   {
    "slot": "nashville_broadway",
-   "cap": "Broadway, Nashville",
-   "at": 686.92,
-   "sec": "6. Nashville"
+   "search": "Lower Broadway Nashville Tennessee",
+   "cap": "Broadway"
   },
   {
    "slot": "nashville_homes",
-   "cap": "Davidson County neighborhoods",
-   "at": 725.44,
-   "sec": "6. Nashville"
+   "search": "Nashville Tennessee houses neighborhood",
+   "cap": "9% above the state average \u2014 rising"
   },
   {
-   "slot": "unicoi_mountains",
-   "cap": "Unicoi County",
-   "at": 801.67,
-   "sec": "7. Erwin"
+   "slot": "nashville_construction",
+   "search": "Nashville Tennessee construction cranes",
+   "cap": "Top-dollar housing, near-max tax"
+  },
+  {
+   "slot": "nashville_east",
+   "search": "East Nashville Tennessee homes",
+   "cap": "Redeveloped out of reach"
+  },
+  {
+   "slot": "nashville_street",
+   "search": "Nashville Tennessee street scene",
+   "cap": null
+  },
+  {
+   "slot": "nashville_park",
+   "search": "Nashville Tennessee park riverfront",
+   "cap": null
+  },
+  {
+   "slot": "nashville_bridge",
+   "search": "Nashville Tennessee pedestrian bridge Cumberland",
+   "cap": "Beautiful city \u2014 brutal math"
+  },
+  {
+   "slot": "nashville_capitol",
+   "search": "Tennessee State Capitol building Nashville",
+   "cap": null
+  },
+  {
+   "slot": "nashville_night",
+   "search": "Nashville Tennessee skyline night",
+   "cap": null
+  },
+  {
+   "slot": "unicoi_county",
+   "search": "Unicoi County Tennessee mountains",
+   "cap": "Unicoi County"
+  },
+  {
+   "slot": "erwin_tn",
+   "search": "Erwin Tennessee town",
+   "cap": null
   },
   {
    "slot": "nolichucky_river",
-   "cap": "Nolichucky River \u2014 Erwin",
-   "at": 894.75,
-   "sec": "7. Erwin"
+   "search": "Nolichucky River Tennessee",
+   "cap": "The Nolichucky, over its banks"
+  },
+  {
+   "slot": "east_tennessee_valley",
+   "search": "East Tennessee mountain valley creek",
+   "cap": "Narrow valleys fill fast"
+  },
+  {
+   "slot": "tennessee_mountain_creek",
+   "search": "Tennessee mountain creek stream",
+   "cap": null
+  },
+  {
+   "slot": "appalachian_tennessee",
+   "search": "Appalachian Mountains Tennessee scenery",
+   "cap": "Stunning \u2014 and exposed"
+  },
+  {
+   "slot": "unicoi_mountains_fog",
+   "search": "Unicoi County Tennessee fog mountains",
+   "cap": null
+  },
+  {
+   "slot": "erwin_railroad",
+   "search": "Erwin Tennessee railroad depot",
+   "cap": null
   },
   {
    "slot": "cookeville_depot",
-   "cap": "Cookeville",
-   "at": 917.67,
-   "sec": "8. Cookeville"
+   "search": "Cookeville Depot Museum Tennessee",
+   "cap": "Cookeville"
   },
   {
    "slot": "tennessee_tech",
-   "cap": "Tennessee Tech \u2014 Cookeville",
-   "at": 921.84,
-   "sec": "8. Cookeville"
+   "search": "Tennessee Tech University Cookeville",
+   "cap": "A university, a decent downtown"
   },
   {
-   "slot": "crossville_cumberland_plateau",
-   "cap": "Cumberland Plateau",
-   "at": 1045.86,
-   "sec": "9. Crossville"
+   "slot": "cookeville_square",
+   "search": "Cookeville Tennessee downtown square",
+   "cap": "On I-40, between two cities"
+  },
+  {
+   "slot": "tennessee_grocery",
+   "search": "Tennessee grocery store small town",
+   "cap": "It hits every single purchase"
+  },
+  {
+   "slot": "cookeville_neighborhood",
+   "search": "Cookeville Tennessee residential neighborhood",
+   "cap": "Assessments keep climbing"
+  },
+  {
+   "slot": "falling_water_falls",
+   "search": "Falling Water Falls Putnam County Tennessee",
+   "cap": "A lovely place with a slow leak"
+  },
+  {
+   "slot": "cumberland_plateau_cookeville",
+   "search": "Upper Cumberland Tennessee landscape",
+   "cap": null
+  },
+  {
+   "slot": "crossville_tn",
+   "search": "Crossville Tennessee town",
+   "cap": "Crossville"
+  },
+  {
+   "slot": "cumberland_plateau",
+   "search": "Cumberland Plateau Tennessee",
+   "cap": "Golf, mild summers, cheap homes"
   },
   {
    "slot": "cumberland_mountain_state_park",
-   "cap": "Cumberland Mountain State Park",
-   "at": 1055.23,
-   "sec": "9. Crossville"
+   "search": "Cumberland Mountain State Park Tennessee",
+   "cap": "Actively recruited retirees"
   },
   {
-   "slot": "morristown_downtown",
-   "cap": "Morristown",
-   "at": 1165.48,
-   "sec": "10. Morristown"
+   "slot": "plateau_winter",
+   "search": "Cumberland Plateau Tennessee winter fog",
+   "cap": "Ice and fog the valley never sees"
+  },
+  {
+   "slot": "knoxville_tn",
+   "search": "Knoxville Tennessee skyline",
+   "cap": "The valley hospitals are down the mountain"
+  },
+  {
+   "slot": "smoky_wildflowers",
+   "search": "Great Smoky Mountains wildflowers",
+   "cap": "1,600+ flowering species"
+  },
+  {
+   "slot": "crossville_golf",
+   "search": "Crossville Tennessee golf course",
+   "cap": "The golf-community dream"
+  },
+  {
+   "slot": "plateau_overlook",
+   "search": "Cumberland Plateau overlook Tennessee",
+   "cap": null
+  },
+  {
+   "slot": "morristown_tn",
+   "search": "Morristown Tennessee downtown",
+   "cap": "Morristown"
+  },
+  {
+   "slot": "morristown_skymart",
+   "search": "Morristown Tennessee overhead sidewalks",
+   "cap": null
   },
   {
    "slot": "cherokee_lake",
-   "cap": "Cherokee Lake \u2014 Hamblen County",
-   "at": 1176.34,
-   "sec": "10. Morristown"
+   "search": "Cherokee Lake Tennessee",
+   "cap": "Lower cost than Knoxville"
+  },
+  {
+   "slot": "tennessee_factory",
+   "search": "Tennessee closed factory industrial",
+   "cap": "A weakening economic base"
+  },
+  {
+   "slot": "hamblen_county",
+   "search": "Hamblen County Tennessee foothills",
+   "cap": "Tight-knit, generations deep"
+  },
+  {
+   "slot": "east_tennessee_town",
+   "search": "East Tennessee small town",
+   "cap": "Known each other since grade school"
   },
   {
    "slot": "smoky_foothills",
-   "cap": "East Tennessee foothills",
-   "at": 1212.09,
-   "sec": "10. Morristown"
+   "search": "Great Smoky Mountains foothills Tennessee",
+   "cap": "The one thing no spreadsheet shows"
+  },
+  {
+   "slot": "tennessee_community",
+   "search": "Tennessee community gathering small town",
+   "cap": "Belonging takes a plan"
+  },
+  {
+   "slot": "cherokee_lake_sunset",
+   "search": "Cherokee Lake Tennessee sunset",
+   "cap": null
   },
   {
    "slot": "hamblen_countryside",
-   "cap": "Hamblen County",
-   "at": 1279.63,
-   "sec": "10. Morristown"
+   "search": "Hamblen County Tennessee countryside",
+   "cap": null
+  },
+  {
+   "slot": "tennessee_sunrise",
+   "search": "Tennessee mountains sunrise",
+   "cap": "None is about whether TN is good"
+  },
+  {
+   "slot": "tennessee_overlook",
+   "search": "Tennessee scenic overlook mountains",
+   "cap": "The gap is not small"
+  },
+  {
+   "slot": "tennessee_porch",
+   "search": "Tennessee farmhouse porch",
+   "cap": "Not a bad decision"
+  },
+  {
+   "slot": "tennessee_happy_retirees",
+   "search": "Tennessee senior couple outdoors",
+   "cap": "Every town has happy retirees"
+  },
+  {
+   "slot": "tennessee_for_sale",
+   "search": "Tennessee house for sale sign yard",
+   "cap": "The temptation is to move fast"
+  },
+  {
+   "slot": "tennessee_mountains_wide",
+   "search": "Tennessee Great Smoky Mountains panorama",
+   "cap": "They matter when you live there"
+  },
+  {
+   "slot": "tennessee_road_trip",
+   "search": "Tennessee highway scenic drive",
+   "cap": "New research regularly"
+  },
+  {
+   "slot": "tennessee_welcome_sign",
+   "search": "Welcome to Tennessee state sign",
+   "cap": "tennesseebound.it.com"
+  },
+  {
+   "slot": "tennessee_sunset_farm",
+   "search": "Tennessee farm sunset field",
+   "cap": "We'll see you in the next one"
+  },
+  {
+   "slot": "intro_suburb",
+   "search": "Tennessee suburban neighborhood homes",
+   "cap": null
+  },
+  {
+   "slot": "intro_road",
+   "search": "Tennessee highway rural road",
+   "cap": null
+  },
+  {
+   "slot": "memphis_street_night",
+   "search": "Memphis Tennessee street night",
+   "cap": null
+  },
+  {
+   "slot": "memphis_trees",
+   "search": "Memphis Tennessee trees spring",
+   "cap": null
+  },
+  {
+   "slot": "tn_spring_bloom",
+   "search": "Tennessee spring trees blooming",
+   "cap": null
+  },
+  {
+   "slot": "tn_ambulance",
+   "search": "Tennessee ambulance rural road",
+   "cap": null
+  },
+  {
+   "slot": "gatlinburg_traffic",
+   "search": "Gatlinburg Tennessee traffic cars",
+   "cap": null
+  },
+  {
+   "slot": "tn_construction",
+   "search": "Tennessee housing construction site",
+   "cap": null
+  },
+  {
+   "slot": "clarksville_historic",
+   "search": "Clarksville Tennessee historic district",
+   "cap": null
+  },
+  {
+   "slot": "tn_closed_store",
+   "search": "Tennessee closed storefront small town",
+   "cap": null
+  },
+  {
+   "slot": "nashville_condos",
+   "search": "Nashville Tennessee condos apartments",
+   "cap": null
+  },
+  {
+   "slot": "tn_suburb_street",
+   "search": "Tennessee suburban street",
+   "cap": null
+  },
+  {
+   "slot": "nashville_downtown2",
+   "search": "downtown Nashville Tennessee buildings",
+   "cap": null
+  },
+  {
+   "slot": "tn_flood_road",
+   "search": "Tennessee flooded road water",
+   "cap": null
+  },
+  {
+   "slot": "cookeville_street2",
+   "search": "Cookeville Tennessee street",
+   "cap": null
+  },
+  {
+   "slot": "tn_gas_station",
+   "search": "Tennessee gas station small town",
+   "cap": null
+  },
+  {
+   "slot": "tn_open_road",
+   "search": "Tennessee open highway drive",
+   "cap": null
+  },
+  {
+   "slot": "tn_library",
+   "search": "Tennessee public library building",
+   "cap": null
+  },
+  {
+   "slot": "broll_00",
+   "search": "Tennessee landscape scenery",
+   "cap": null
+  },
+  {
+   "slot": "broll_01",
+   "search": "Tennessee rural road",
+   "cap": null
+  },
+  {
+   "slot": "broll_02",
+   "search": "Tennessee small town street",
+   "cap": null
+  },
+  {
+   "slot": "broll_03",
+   "search": "Tennessee mountains",
+   "cap": null
+  },
+  {
+   "slot": "broll_04",
+   "search": "Tennessee river water",
+   "cap": null
+  },
+  {
+   "slot": "broll_05",
+   "search": "Tennessee farm field",
+   "cap": null
+  },
+  {
+   "slot": "broll_06",
+   "search": "Tennessee forest trees",
+   "cap": null
+  },
+  {
+   "slot": "broll_07",
+   "search": "Tennessee autumn foliage",
+   "cap": null
+  },
+  {
+   "slot": "broll_08",
+   "search": "Tennessee barn countryside",
+   "cap": null
+  },
+  {
+   "slot": "broll_09",
+   "search": "Tennessee main street downtown",
+   "cap": null
+  },
+  {
+   "slot": "broll_10",
+   "search": "Tennessee historic building",
+   "cap": null
+  },
+  {
+   "slot": "broll_11",
+   "search": "Tennessee lake",
+   "cap": null
+  },
+  {
+   "slot": "broll_12",
+   "search": "Tennessee sunset sky",
+   "cap": null
+  },
+  {
+   "slot": "broll_13",
+   "search": "Tennessee rolling hills",
+   "cap": null
+  },
+  {
+   "slot": "broll_14",
+   "search": "Tennessee county courthouse",
+   "cap": null
+  },
+  {
+   "slot": "broll_15",
+   "search": "Tennessee highway interstate",
+   "cap": null
+  },
+  {
+   "slot": "broll_16",
+   "search": "Tennessee creek stream",
+   "cap": null
+  },
+  {
+   "slot": "broll_17",
+   "search": "Tennessee state park",
+   "cap": null
+  },
+  {
+   "slot": "broll_18",
+   "search": "Tennessee valley",
+   "cap": null
+  },
+  {
+   "slot": "broll_19",
+   "search": "Tennessee town square",
+   "cap": null
+  },
+  {
+   "slot": "broll_20",
+   "search": "Tennessee landscape scenery",
+   "cap": null
+  },
+  {
+   "slot": "broll_21",
+   "search": "Tennessee rural road",
+   "cap": null
+  },
+  {
+   "slot": "broll_22",
+   "search": "Tennessee small town street",
+   "cap": null
+  },
+  {
+   "slot": "broll_23",
+   "search": "Tennessee mountains",
+   "cap": null
+  },
+  {
+   "slot": "broll_24",
+   "search": "Tennessee river water",
+   "cap": null
+  },
+  {
+   "slot": "broll_25",
+   "search": "Tennessee farm field",
+   "cap": null
+  },
+  {
+   "slot": "broll_26",
+   "search": "Tennessee forest trees",
+   "cap": null
+  },
+  {
+   "slot": "broll_27",
+   "search": "Tennessee autumn foliage",
+   "cap": null
+  },
+  {
+   "slot": "broll_28",
+   "search": "Tennessee barn countryside",
+   "cap": null
+  },
+  {
+   "slot": "broll_29",
+   "search": "Tennessee main street downtown",
+   "cap": null
+  },
+  {
+   "slot": "broll_30",
+   "search": "Tennessee historic building",
+   "cap": null
+  },
+  {
+   "slot": "broll_31",
+   "search": "Tennessee lake",
+   "cap": null
+  },
+  {
+   "slot": "broll_32",
+   "search": "Tennessee sunset sky",
+   "cap": null
+  },
+  {
+   "slot": "broll_33",
+   "search": "Tennessee rolling hills",
+   "cap": null
+  },
+  {
+   "slot": "broll_34",
+   "search": "Tennessee county courthouse",
+   "cap": null
+  },
+  {
+   "slot": "broll_35",
+   "search": "Tennessee highway interstate",
+   "cap": null
+  },
+  {
+   "slot": "broll_36",
+   "search": "Tennessee creek stream",
+   "cap": null
+  },
+  {
+   "slot": "broll_37",
+   "search": "Tennessee state park",
+   "cap": null
+  },
+  {
+   "slot": "broll_38",
+   "search": "Tennessee valley",
+   "cap": null
+  },
+  {
+   "slot": "broll_39",
+   "search": "Tennessee town square",
+   "cap": null
+  },
+  {
+   "slot": "broll_40",
+   "search": "Tennessee landscape scenery",
+   "cap": null
+  },
+  {
+   "slot": "broll_41",
+   "search": "Tennessee rural road",
+   "cap": null
+  },
+  {
+   "slot": "broll_42",
+   "search": "Tennessee small town street",
+   "cap": null
   }
  ]
 }

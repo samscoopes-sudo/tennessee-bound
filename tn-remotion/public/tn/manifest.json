@@ -1,1 +1,312 @@
-{}
+{
+ "cookeville_downtown": {
+  "file": "cookeville_downtown.jpg",
+  "kind": "photo",
+  "credit": "Brian Stansberry / CC BY 3.0 \u2014 Wikimedia Commons"
+ },
+ "cookeville_courthouse": {
+  "file": "cookeville_courthouse.jpg",
+  "kind": "photo",
+  "credit": "Jerrye & Roy Klotz, MD / CC BY-SA 4.0 \u2014 Wikimedia Commons"
+ },
+ "tennessee_countryside": {
+  "file": "tennessee_countryside.jpg",
+  "kind": "photo",
+  "credit": "Smithsonian Institution from United States / No restrictions \u2014 Wikimedia Commons"
+ },
+ "tennessee_small_town": {
+  "file": "tennessee_small_town.jpg",
+  "kind": "photo",
+  "credit": "w_lemay / CC BY-SA 2.0 \u2014 Wikimedia Commons"
+ },
+ "tennessee_mountains_fall": {
+  "file": "tennessee_mountains_fall.jpg",
+  "kind": "photo",
+  "credit": "Brian Stansberry / CC BY 3.0 \u2014 Wikimedia Commons"
+ },
+ "tennessee_farm": {
+  "file": "tennessee_farm.jpg",
+  "kind": "photo",
+  "credit": "Brian Stansberry / CC BY 3.0 \u2014 Wikimedia Commons"
+ },
+ "tennessee_capitol": {
+  "file": "tennessee_capitol.jpg",
+  "kind": "photo",
+  "credit": "euthman / CC BY-SA 2.0 \u2014 Wikimedia Commons"
+ },
+ "memphis_skyline": {
+  "file": "memphis_skyline.jpg",
+  "kind": "photo",
+  "credit": "Quintin Soloviev / CC BY 4.0 \u2014 Wikimedia Commons"
+ },
+ "memphis_downtown": {
+  "file": "memphis_downtown.jpg",
+  "kind": "photo",
+  "credit": "Quintin Soloviev / CC BY 4.0 \u2014 Wikimedia Commons"
+ },
+ "memphis_bridge": {
+  "file": "memphis_bridge.jpg",
+  "kind": "photo",
+  "credit": "Quintin Soloviev / CC BY 4.0 \u2014 Wikimedia Commons"
+ },
+ "beale_street": {
+  "file": "beale_street.jpg",
+  "kind": "photo",
+  "credit": "Rhododendrites / CC BY-SA 4.0 \u2014 Wikimedia Commons"
+ },
+ "mississippi_river_memphis": {
+  "file": "mississippi_river_memphis.jpg",
+  "kind": "photo",
+  "credit": "Coasterlover1994 / CC BY-SA 4.0 \u2014 Wikimedia Commons"
+ },
+ "memphis_park": {
+  "file": "memphis_park.jpg",
+  "kind": "photo",
+  "credit": "Thomas R Machnitzki / CC BY 3.0 \u2014 Wikimedia Commons"
+ },
+ "jellico_i75": {
+  "file": "jellico_i75.jpg",
+  "kind": "photo",
+  "credit": "TheWxResearcher / CC0 \u2014 Wikimedia Commons"
+ },
+ "lafollette_tn": {
+  "file": "lafollette_tn.jpg",
+  "kind": "photo",
+  "credit": "Tennessee Valley Authority / Public domain \u2014 Wikimedia Commons"
+ },
+ "cumberland_mountains": {
+  "file": "cumberland_mountains.jpg",
+  "kind": "photo",
+  "credit": "Pub. by The Asheville Post Card Co., Asheville, N. C. / Public domain \u2014 Wikimedia Commons"
+ },
+ "gatlinburg_parkway": {
+  "file": "gatlinburg_parkway.jpg",
+  "kind": "photo",
+  "credit": "Bneu2013 / CC BY 4.0 \u2014 Wikimedia Commons"
+ },
+ "gatlinburg_overlook": {
+  "file": "gatlinburg_overlook.jpg",
+  "kind": "photo",
+  "credit": "Mountain Vacation Resorts / CC BY-SA 3.0 \u2014 Wikimedia Commons"
+ },
+ "smoky_mountains": {
+  "file": "smoky_mountains.jpg",
+  "kind": "photo",
+  "credit": "Roc0ast3r / CC0 \u2014 Wikimedia Commons"
+ },
+ "pigeon_forge": {
+  "file": "pigeon_forge.jpg",
+  "kind": "photo",
+  "credit": "Missvain / CC BY 4.0 \u2014 Wikimedia Commons"
+ },
+ "sevierville_tn": {
+  "file": "sevierville_tn.jpg",
+  "kind": "photo",
+  "credit": "Roc0ast3r / CC0 \u2014 Wikimedia Commons"
+ },
+ "smoky_mountains_road": {
+  "file": "smoky_mountains_road.jpg",
+  "kind": "photo",
+  "credit": "Northern-Virginia-Photographer / CC0 \u2014 Wikimedia Commons"
+ },
+ "clarksville_downtown": {
+  "file": "clarksville_downtown.jpg",
+  "kind": "photo",
+  "credit": "GatewayPolitics / CC BY-SA 4.0 \u2014 Wikimedia Commons"
+ },
+ "cumberland_river_flood": {
+  "file": "cumberland_river_flood.jpg",
+  "kind": "photo",
+  "credit": "United States. Army. Corps Of Engineers / Public domain \u2014 Wikimedia Commons"
+ },
+ "tennessee_river_perry": {
+  "file": "tennessee_river_perry.jpg",
+  "kind": "photo",
+  "credit": "cmh2315fl / CC BY-SA 2.0 \u2014 Wikimedia Commons"
+ },
+ "linden_courthouse": {
+  "file": "linden_courthouse.jpg",
+  "kind": "photo",
+  "credit": "Unknown authorUnknown author / Public domain \u2014 Wikimedia Commons"
+ },
+ "tennessee_cheap_house": {
+  "file": "tennessee_cheap_house.jpg",
+  "kind": "photo",
+  "credit": "rossograph / CC BY-SA 4.0 \u2014 Wikimedia Commons"
+ },
+ "perry_county_road": {
+  "file": "perry_county_road.jpg",
+  "kind": "photo",
+  "credit": "Nfutvol / CC BY-SA 4.0 \u2014 Wikimedia Commons"
+ },
+ "nashville_skyline": {
+  "file": "nashville_skyline.jpg",
+  "kind": "photo",
+  "credit": "dokaspar / CC BY-SA 3.0 \u2014 Wikimedia Commons"
+ },
+ "nashville_broadway": {
+  "file": "nashville_broadway.jpg",
+  "kind": "photo",
+  "credit": "RL0919 / CC BY-SA 4.0 \u2014 Wikimedia Commons"
+ },
+ "nashville_homes": {
+  "file": "nashville_homes.jpg",
+  "kind": "photo",
+  "credit": "Dclemens1971 / CC BY-SA 4.0 \u2014 Wikimedia Commons"
+ },
+ "nashville_construction": {
+  "file": "nashville_construction.jpg",
+  "kind": "photo",
+  "credit": "Fred Tucker via U.S. Army Corps of Engineers from USA / Public domain \u2014 Wikimedia Commons"
+ },
+ "nashville_east": {
+  "file": "nashville_east.jpg",
+  "kind": "photo",
+  "credit": "Warren LeMay from Chicago, IL, United States / CC BY-SA 2.0 \u2014 Wikimedia Commons"
+ },
+ "nashville_street": {
+  "file": "nashville_street.jpg",
+  "kind": "photo",
+  "credit": "Adam Jones from Kelowna, BC, Canada / CC BY-SA 2.0 \u2014 Wikimedia Commons"
+ },
+ "nashville_park": {
+  "file": "nashville_park.jpg",
+  "kind": "photo",
+  "credit": "Lance Cpl. Jack A. E. Rigsby / Public domain \u2014 Wikimedia Commons"
+ },
+ "nashville_bridge": {
+  "file": "nashville_bridge.jpg",
+  "kind": "photo",
+  "credit": "MaxKelley620 / CC BY 4.0 \u2014 Wikimedia Commons"
+ },
+ "nashville_capitol": {
+  "file": "nashville_capitol.jpg",
+  "kind": "photo",
+  "credit": "Harrison Keely / CC BY 4.0 \u2014 Wikimedia Commons"
+ },
+ "nashville_night": {
+  "file": "nashville_night.jpg",
+  "kind": "photo",
+  "credit": "Cessna86 / Public domain \u2014 Wikimedia Commons"
+ },
+ "unicoi_county": {
+  "file": "unicoi_county.jpg",
+  "kind": "photo",
+  "credit": "Jason Riedy from East Point, GA, USA / CC BY 2.0 \u2014 Wikimedia Commons"
+ },
+ "erwin_tn": {
+  "file": "erwin_tn.jpg",
+  "kind": "photo",
+  "credit": "Brian Stansberry / CC BY 3.0 \u2014 Wikimedia Commons"
+ },
+ "nolichucky_river": {
+  "file": "nolichucky_river.jpg",
+  "kind": "photo",
+  "credit": "Mark Fickett / CC BY 3.0 \u2014 Wikimedia Commons"
+ },
+ "east_tennessee_valley": {
+  "file": "east_tennessee_valley.jpg",
+  "kind": "photo",
+  "credit": "James St. John / CC BY 2.0 \u2014 Wikimedia Commons"
+ },
+ "appalachian_tennessee": {
+  "file": "appalachian_tennessee.jpg",
+  "kind": "photo",
+  "credit": "Internet Archive Book Images / No restrictions \u2014 Wikimedia Commons"
+ },
+ "cookeville_depot": {
+  "file": "cookeville_depot.jpg",
+  "kind": "photo",
+  "credit": "Brian Stansberry (photographer), Mink Butler Davenport (enhancements) / CC BY 3.0 \u2014 Wikimedia Commons"
+ },
+ "tennessee_tech": {
+  "file": "tennessee_tech.jpg",
+  "kind": "photo",
+  "credit": "Brian Stansberry / CC BY 4.0 \u2014 Wikimedia Commons"
+ },
+ "falling_water_falls": {
+  "file": "falling_water_falls.jpg",
+  "kind": "photo",
+  "credit": "Brian Stansberry / CC BY 3.0 \u2014 Wikimedia Commons"
+ },
+ "crossville_tn": {
+  "file": "crossville_tn.jpg",
+  "kind": "photo",
+  "credit": "Unknown authorUnknown author or not provided / Public domain \u2014 Wikimedia Commons"
+ },
+ "cumberland_plateau": {
+  "file": "cumberland_plateau.jpg",
+  "kind": "photo",
+  "credit": "Brian Stansberry / CC BY 3.0 \u2014 Wikimedia Commons"
+ },
+ "cumberland_mountain_state_park": {
+  "file": "cumberland_mountain_state_park.jpg",
+  "kind": "photo",
+  "credit": "David Ratledge / CC BY 4.0 \u2014 Wikimedia Commons"
+ },
+ "smoky_wildflowers": {
+  "file": "smoky_wildflowers.jpg",
+  "kind": "photo",
+  "credit": "Great Smoky Mountains National Park from Gatlinburg, TN / Public domain \u2014 Wikimedia Commons"
+ },
+ "cherokee_lake": {
+  "file": "cherokee_lake.jpg",
+  "kind": "photo",
+  "credit": "AppalachianCentrist / CC BY-SA 4.0 \u2014 Wikimedia Commons"
+ },
+ "east_tennessee_town": {
+  "file": "east_tennessee_town.jpg",
+  "kind": "photo",
+  "credit": "Internet Archive Book Images / No restrictions \u2014 Wikimedia Commons"
+ },
+ "tennessee_sunrise": {
+  "file": "tennessee_sunrise.jpg",
+  "kind": "photo",
+  "credit": "Pub. by Standard Souvenirs & Novelties, Inc., Knoxville, Tenn. / Public domain \u2014 Wikimedia Commons"
+ },
+ "tennessee_overlook": {
+  "file": "tennessee_overlook.jpg",
+  "kind": "photo",
+  "credit": "Famartin / CC BY-SA 4.0 \u2014 Wikimedia Commons"
+ },
+ "tennessee_sunset_farm": {
+  "file": "tennessee_sunset_farm.jpg",
+  "kind": "photo",
+  "credit": "Internet Archive Book Images / No restrictions \u2014 Wikimedia Commons"
+ },
+ "intro_suburb": {
+  "file": "intro_suburb.jpg",
+  "kind": "photo",
+  "credit": "Nathan Metcalf / CC BY-SA 4.0 \u2014 Wikimedia Commons"
+ },
+ "memphis_street_night": {
+  "file": "memphis_street_night.jpg",
+  "kind": "photo",
+  "credit": "Downspec / CC BY-SA 4.0 \u2014 Wikimedia Commons"
+ },
+ "tn_spring_bloom": {
+  "file": "tn_spring_bloom.jpg",
+  "kind": "photo",
+  "credit": "Storrs & Harrison Co;\n\nHenry G. Gilbert Nursery and Seed Trade Catalog Collection / No restrictions \u2014 Wikimedia Commons"
+ },
+ "tn_suburb_street": {
+  "file": "tn_suburb_street.jpg",
+  "kind": "photo",
+  "credit": "Nathan Metcalf / CC BY-SA 4.0 \u2014 Wikimedia Commons"
+ },
+ "nashville_downtown2": {
+  "file": "nashville_downtown2.jpg",
+  "kind": "photo",
+  "credit": "Mx. Granger / CC0 \u2014 Wikimedia Commons"
+ },
+ "cookeville_street2": {
+  "file": "cookeville_street2.jpg",
+  "kind": "photo",
+  "credit": "Brian Stansberry / CC BY 4.0 \u2014 Wikimedia Commons"
+ },
+ "tn_library": {
+  "file": "tn_library.jpg",
+  "kind": "photo",
+  "credit": "Rogerscas80 / CC BY-SA 4.0 \u2014 Wikimedia Commons"
+ }
+}
