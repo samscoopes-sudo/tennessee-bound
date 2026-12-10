@@ -3,9 +3,9 @@ import React from "react";
 import { AbsoluteFill, Audio, Series, staticFile } from "remotion";
 import { C, StandingQR, PlaceholderContext } from "./kit";
 import { Photo, Kinetic } from "./shots";
-import { BigStat, BarCompare, Ratio } from "./charts";
+import { BigStat, BarCompare, Ratio, Pictograph, Donut, Trend, Gauge } from "./charts";
 import { MGFX } from "./mgfx";
-import { TNMap } from "./maps";
+import { TNMap, Map3D } from "./maps";
 import { TitleCard, SectionCard, QuoteCard, CheckList, CTAcard } from "./cards";
 import scenesJson from "../tn-beats/scenes.json";
 
@@ -30,6 +30,11 @@ const REG: Record<string, (s: Scene) => React.ReactNode> = {
   BARS: (s) => <BarCompare title={s.title} unit={s.unit} bars={s.bars} />,
   RATIO: (s) => <Ratio title={s.title} left={s.left} right={s.right} />,
   MAP: (s) => <TNMap title={s.title} highlight={s.highlight} highlightColor={s.highlightColor} pins={s.pins} route={s.route} note={s.note} />,
+  MAP3D: (s) => <Map3D title={s.title} highlight={s.highlight} highlightColor={s.highlightColor} pins={s.pins} note={s.note} />,
+  PICTO: (s) => <Pictograph eye={s.eye} title={s.title} count={s.count} total={s.total} glyph={s.glyph} color={s.color} label={s.label} />,
+  DONUT: (s) => <Donut eye={s.eye} title={s.title} pct={s.pct} label={s.label} color={s.color} sub={s.sub} />,
+  TREND: (s) => <Trend eye={s.eye} title={s.title} points={s.points} color={s.color} unit={s.unit} prefix={s.prefix} note={s.note} />,
+  GAUGE: (s) => <Gauge eye={s.eye} title={s.title} value={s.value} min={s.min} max={s.max} unit={s.unit} label={s.label} color={s.color} />,
   MGFX: (s) => <MGFX motif={s.motif} title={s.title} sub={s.sub} accent={s.accent} data={s.data} />,
   QUOTE: (s) => <QuoteCard user={s.user} meta={s.meta} lines={s.lines} />,
   LIST: (s) => <CheckList title={s.title} items={s.items} accent={s.accent} cross={s.cross} />,

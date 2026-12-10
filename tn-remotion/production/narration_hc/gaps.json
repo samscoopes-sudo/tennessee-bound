@@ -1,7 +1,27 @@
 [
  {
+  "slot": "cookeville_downtown",
+  "search": "Cookeville Tennessee downtown"
+ },
+ {
+  "slot": "tennessee_countryside",
+  "search": "Tennessee countryside rural"
+ },
+ {
   "slot": "memphis_neighborhood",
   "search": "Memphis Tennessee residential neighborhood"
+ },
+ {
+  "slot": "beale_street",
+  "search": "Beale Street Memphis Tennessee"
+ },
+ {
+  "slot": "mississippi_river_memphis",
+  "search": "Mississippi River Memphis Tennessee"
+ },
+ {
+  "slot": "memphis_park",
+  "search": "Memphis Tennessee park trees"
  },
  {
   "slot": "campbell_county",
@@ -14,6 +34,10 @@
  {
   "slot": "gatlinburg_cabins",
   "search": "Gatlinburg Tennessee cabins forest"
+ },
+ {
+  "slot": "pigeon_forge",
+  "search": "Pigeon Forge Tennessee"
  },
  {
   "slot": "gatlinburg_crowd",
@@ -32,20 +56,24 @@
   "search": "Clarksville Tennessee road traffic"
  },
  {
-  "slot": "perry_county_tn",
-  "search": "Perry County Tennessee"
+  "slot": "cumberland_river_flood",
+  "search": "Cumberland River Tennessee flooding"
  },
  {
-  "slot": "tennessee_mountain_creek",
-  "search": "Tennessee mountain creek stream"
+  "slot": "nashville_capitol",
+  "search": "Tennessee State Capitol building Nashville"
  },
  {
-  "slot": "unicoi_mountains_fog",
-  "search": "Unicoi County Tennessee fog mountains"
+  "slot": "unicoi_county",
+  "search": "Unicoi County Tennessee mountains"
  },
  {
-  "slot": "erwin_railroad",
-  "search": "Erwin Tennessee railroad depot"
+  "slot": "erwin_tn",
+  "search": "Erwin Tennessee town"
+ },
+ {
+  "slot": "east_tennessee_valley",
+  "search": "East Tennessee mountain valley creek"
  },
  {
   "slot": "cookeville_square",
@@ -58,10 +86,6 @@
  {
   "slot": "cookeville_neighborhood",
   "search": "Cookeville Tennessee residential neighborhood"
- },
- {
-  "slot": "cumberland_plateau_cookeville",
-  "search": "Upper Cumberland Tennessee landscape"
  },
  {
   "slot": "plateau_winter",
@@ -80,12 +104,12 @@
   "search": "Cumberland Plateau overlook Tennessee"
  },
  {
-  "slot": "morristown_tn",
-  "search": "Morristown Tennessee downtown"
- },
- {
   "slot": "morristown_skymart",
   "search": "Morristown Tennessee overhead sidewalks"
+ },
+ {
+  "slot": "cherokee_lake",
+  "search": "Cherokee Lake Tennessee"
  },
  {
   "slot": "tennessee_factory",
@@ -94,10 +118,6 @@
  {
   "slot": "hamblen_county",
   "search": "Hamblen County Tennessee foothills"
- },
- {
-  "slot": "smoky_foothills",
-  "search": "Great Smoky Mountains foothills Tennessee"
  },
  {
   "slot": "tennessee_community",
@@ -124,14 +144,6 @@
   "search": "Tennessee house for sale sign yard"
  },
  {
-  "slot": "tennessee_mountains_wide",
-  "search": "Tennessee Great Smoky Mountains panorama"
- },
- {
-  "slot": "tennessee_road_trip",
-  "search": "Tennessee highway scenic drive"
- },
- {
   "slot": "tennessee_welcome_sign",
   "search": "Welcome to Tennessee state sign"
  },
@@ -144,20 +156,16 @@
   "search": "Memphis Tennessee trees spring"
  },
  {
+  "slot": "tn_spring_bloom",
+  "search": "Tennessee spring trees blooming"
+ },
+ {
   "slot": "tn_ambulance",
   "search": "Tennessee ambulance rural road"
  },
  {
   "slot": "gatlinburg_traffic",
   "search": "Gatlinburg Tennessee traffic cars"
- },
- {
-  "slot": "tn_construction",
-  "search": "Tennessee housing construction site"
- },
- {
-  "slot": "clarksville_historic",
-  "search": "Clarksville Tennessee historic district"
  },
  {
   "slot": "tn_closed_store",
@@ -168,8 +176,8 @@
   "search": "Nashville Tennessee condos apartments"
  },
  {
-  "slot": "tn_flood_road",
-  "search": "Tennessee flooded road water"
+  "slot": "nashville_downtown2",
+  "search": "downtown Nashville Tennessee buildings"
  },
  {
   "slot": "tn_gas_station",
@@ -178,5 +186,53 @@
  {
   "slot": "tn_open_road",
   "search": "Tennessee open highway drive"
+ },
+ {
+  "slot": "tn_library",
+  "search": "Tennessee public library building"
+ },
+ {
+  "slot": "broll_00",
+  "search": "Tennessee landscape scenery"
+ },
+ {
+  "slot": "broll_10",
+  "search": "Tennessee historic building"
+ },
+ {
+  "slot": "broll_12",
+  "search": "Tennessee sunset sky"
+ },
+ {
+  "slot": "broll_13",
+  "search": "Tennessee rolling hills"
+ },
+ {
+  "slot": "broll_20",
+  "search": "Tennessee landscape scenery"
+ },
+ {
+  "slot": "broll_28",
+  "search": "Tennessee barn countryside"
+ },
+ {
+  "slot": "broll_33",
+  "search": "Tennessee rolling hills"
+ },
+ {
+  "slot": "broll_34",
+  "search": "Tennessee county courthouse"
+ },
+ {
+  "slot": "broll_35",
+  "search": "Tennessee highway interstate"
+ },
+ {
+  "slot": "broll_40",
+  "search": "Tennessee landscape scenery"
+ },
+ {
+  "slot": "broll_42",
+  "search": "Tennessee small town street"
  }
 ]

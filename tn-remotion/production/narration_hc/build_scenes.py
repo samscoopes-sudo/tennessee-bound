@@ -48,6 +48,16 @@ def LIST(span, title, items, accent=GREEN, cross=False):
     return {"type":"LIST","span":span,"title":title,"items":items,"accent":accent,"cross":cross}
 def CTA(span, headline, ledgers, url="tennesseebound.it.com", note=None):
     return {"type":"CTA","span":span,"headline":headline,"ledgers":ledgers,"url":url,"note":note}
+def PICTO(span, count, eye=None, total=None, glyph="▮", color=RED, label=None):
+    return {"type":"PICTO","span":span,"count":count,"eye":eye,"total":total,"glyph":glyph,"color":color,"label":label}
+def DONUT(span, pct, eye=None, label=None, color=RED, sub=None):
+    return {"type":"DONUT","span":span,"pct":pct,"eye":eye,"label":label,"color":color,"sub":sub}
+def TREND(span, points, eye=None, color=RED, unit="", prefix="", note=None):
+    return {"type":"TREND","span":span,"points":points,"eye":eye,"color":color,"unit":unit,"prefix":prefix,"note":note}
+def GAUGE(span, value, mx, eye=None, mn=0, unit="", label=None, color=RED):
+    return {"type":"GAUGE","span":span,"value":value,"max":mx,"eye":eye,"min":mn,"unit":unit,"label":label,"color":color}
+def MAP3D(span, title=None, highlight=None, highlightColor=RED, pins=None, note=None):
+    return {"type":"MAP3D","span":span,"title":title,"highlight":highlight or [],"highlightColor":highlightColor,"pins":pins or [],"note":note}
 
 PLAN = {
 # ---------------- INTRO (31) ----------------
@@ -65,7 +75,7 @@ PLAN = {
     KIN(2,"Same pattern. Different town.", accent=RED),
     MGFX(1,"money", title="The spreadsheet looked great", data={"caption":"then reality hit"}),
     TITLE(1,"Tennessee Bound","10 Towns Retirees Regret","and the one crack in each good deal"),
-    MAP(1, title="Ten towns", pins=[{"town":t} for t in ["Memphis","Clarksville","Nashville","Linden","Cookeville","Crossville","Jellico","Morristown","Gatlinburg","Erwin"]]),
+    MAP3D(1, title="Ten towns", pins=[{"town":t} for t in ["Memphis","Clarksville","Nashville","Linden","Cookeville","Crossville","Jellico","Morristown","Gatlinburg","Erwin"]]),
     PH(1,"tennessee_mountains_fall","Tennessee mountains autumn foliage", cap="Some are beautiful"),
     PH(1,"tennessee_farm","Tennessee farm barn", cap="Some are genuinely affordable"),
     KIN(2,"But each has a crack that hits retirees hardest.", accent=RED),
@@ -110,9 +120,9 @@ PLAN = {
     MAP(1, title="Campbell County", highlight=["Campbell"], pins=[{"town":"Jellico","active":True},{"town":"LaFollette"}], note="90th of 95 counties in health"),
     PH(1,"lafollette_tn","LaFollette Tennessee town", cap="Nearest hospital: 30 min south"),
     KIN(2,"And Jellico isn't alone.", accent=RED),
-    STAT(1, 21, label="Tennessee counties", sub="with zero hospitals — not one", color=RED),
-    MAP(2, title="Hospital deserts", highlight=["Chester","Grundy","Meigs","Polk","Sequatchie"], highlightColor=RED, note="21 counties, no ER"),
-    STAT(1, 12, label="more rural hospitals", sub="at immediate risk of closing", color=RED),
+    PICTO(1, 21, eye="Counties with no hospital at all", label="Twenty-one Tennessee counties — not one hospital.", color=RED),
+    MAP3D(2, title="Hospital deserts", highlight=["Chester","Grundy","Meigs","Polk","Sequatchie"], highlightColor=RED, note="21 counties, no ER"),
+    PICTO(1, 12, eye="More closures in the pipeline", label="Twelve more rural hospitals at immediate risk.", color=RED),
     PH(1,"cumberland_mountains","Cumberland Mountains Tennessee", cap="Cheap land, gorgeous mountains"),
     KIN(2,"A medical emergency means a long, uncertain ride.", accent=RED),
 ],
@@ -129,7 +139,7 @@ PLAN = {
     MGFX(1,"road", title="45 minutes to go three miles", sub="peak-season Parkway traffic"),
     PH(1,"pigeon_forge","Pigeon Forge Tennessee", cap="Pigeon Forge — same problem, bigger"),
     PH(1,"sevierville_tn","Sevierville Tennessee", cap="Nearest hospital: 20 winding minutes"),
-    STAT(1, 9.75, decimals=2, suffix="%", label="Sevier County sales tax", sub="plus tourist-economy grocery prices", color=RED),
+    GAUGE(1, 9.75, 9.75, eye="Sevier County sales tax", unit="%", label="Already at Tennessee's ceiling — plus tourist prices.", color=RED),
     PH(1,"gatlinburg_crowd","Gatlinburg Tennessee crowd street", cap="Living there ≠ visiting"),
     KIN(2,"The charm wears off in the hardware-store traffic.", accent=RED),
     PH(2,"smoky_mountains_road","Great Smoky Mountains road Tennessee"),
@@ -145,7 +155,7 @@ PLAN = {
     MGFX(1,"growth", title="Growing faster than its roads", sub="new housing paused in some corridors"),
     PH(1,"clarksville_traffic","Clarksville Tennessee road traffic", cap="Traffic locals compare to Nashville"),
     MGFX(1,"growth", title="Sewers at capacity", sub="built for half this size"),
-    STAT(1, 9.75, decimals=2, suffix="%", label="Montgomery County sales tax", sub="the maximum, again", color=RED),
+    MGFX(1, "stamp", sub="Montgomery County sales tax", data={"word":"9.75%"}),
     MGFX(1,"flood", title="April 2025 flooding", sub="stormwater overwhelmed — state of emergency"),
     PH(1,"cumberland_river_flood","Cumberland River Tennessee flooding"),
     MAP(2, title="The I-24 squeeze", highlight=["Montgomery","Davidson"], route=["Clarksville","Nashville"], highlightColor=RED, note="one of the state's most dangerous corridors"),
@@ -178,7 +188,7 @@ PLAN = {
     BARS(1,"Combined sales tax — among the nation's highest", [{"label":"Davidson Co.","value":9.75,"color":RED},{"label":"U.S. average","value":7.5,"color":MUTE}], unit="%"),
     PH(1,"nashville_construction","Nashville Tennessee construction cranes", cap="Top-dollar housing, near-max tax"),
     KIN(1,"It eats through equity fast.", accent=RED),
-    STAT(1, 40, suffix="%", label="reappraisal jump", sub="some neighborhoods up 30–40%", color=RED),
+    DONUT(1, 40, eye="Reappraisal jump", label="peak rise", sub="Some neighborhoods reassessed 30–40% higher.", color=RED),
     PH(1,"nashville_east","East Nashville Tennessee homes", cap="Redeveloped out of reach"),
     KIN(1,"The ones stung could afford it in 2021.", accent=RED),
     MGFX(1,"money", title="A budget built on old numbers", data={"caption":"the math no longer works"}),
@@ -199,13 +209,13 @@ PLAN = {
     PH(1,"unicoi_county","Unicoi County Tennessee mountains", cap="Unicoi County", hi="Then the water came"),
     PH(1,"erwin_tn","Erwin Tennessee town"),
     MGFX(1,"headline", title="September 2024 — catastrophic flooding", data={"outlet":"NATIONAL WIRE","headline":"East Tennessee underwater","dateline":"Unicoi County","lines":3}),
-    STAT(1, 12, label="lives lost", sub="across Unicoi, Washington & Johnson counties", color=RED),
+    PICTO(1, 12, eye="Lives lost — September 2024", glyph="■", label="Twelve, across Unicoi, Washington & Johnson.", color=RED),
     MGFX(1,"flood", title="A FEMA major-disaster area", sub="homes destroyed, roads gone"),
     PH(1,"nolichucky_river","Nolichucky River Tennessee", cap="The Nolichucky, over its banks"),
     KIN(1,"And Erwin wasn't an isolated event.", accent=RED),
     MAP(1, title="Not isolated", highlight=["Unicoi","Humphreys"], pins=[{"town":"Erwin","active":True},{"town":"Waverly"}], highlightColor=RED, note="Waverly 2021 — 20 killed"),
-    STAT(1, 49, label="federal disaster declarations", sub="in Tennessee since 2000 — 38 major", color=RED),
-    STAT(1, 380000, label="properties at flood risk", sub="projected near 500,000 by 2050", color=RED),
+    PICTO(1, 49, eye="Federal disaster declarations since 2000", label="49 declarations — 38 of them major.", color=RED),
+    TREND(1, [{"x":"2020","y":380000},{"x":"2035","y":440000},{"x":"2050","y":500000}], eye="TN properties at substantial flood risk", color=RED, note="From 380,000 today toward 500,000 by 2050."),
     PH(1,"east_tennessee_valley","East Tennessee mountain valley creek", cap="Narrow valleys fill fast"),
     MGFX(1,"mountain", title="A creek becomes a wall of water in an hour", sub="the terrain funnels it"),
     PH(1,"tennessee_mountain_creek","Tennessee mountain creek stream"),
@@ -249,7 +259,7 @@ PLAN = {
     KIN(1,"Here's the catch.", accent=RED),
     STAT(1, 2000, label="feet of elevation", sub="temperate — but isolated", color=RED),
     MGFX(1,"hospital", title="Health outcomes in the bottom third", sub="specialists are far", data={"flatline":False}),
-    STAT(1, 97, suffix="%", label="of TN counties are primary-care shortage areas", color=RED),
+    DONUT(1, 97, eye="Primary-care shortage", label="of counties", sub="Nearly every TN county is a shortage area.", color=RED),
     PH(1,"plateau_winter","Cumberland Plateau Tennessee winter fog", cap="Ice and fog the valley never sees"),
     MGFX(1,"road", title="A 40-minute drive becomes two hours", sub="winter on the Plateau"),
     PH(1,"knoxville_tn","Knoxville Tennessee skyline", cap="The valley hospitals are down the mountain"),
@@ -375,7 +385,7 @@ BROLL = ["Tennessee landscape scenery","Tennessee rural road","Tennessee small t
  "Tennessee river water","Tennessee farm field","Tennessee forest trees","Tennessee autumn foliage","Tennessee barn countryside",
  "Tennessee main street downtown","Tennessee historic building","Tennessee lake","Tennessee sunset sky","Tennessee rolling hills",
  "Tennessee county courthouse","Tennessee highway interstate","Tennessee creek stream","Tennessee state park","Tennessee valley","Tennessee town square"]
-MOTIFS = ["mountain","road","money","growth","house","calendar","flood","hospital","pollen"]
+MOTIFS = ["quote","mountain","stamp","quote","arrow","road","quote","scale","money","quote","growth","house","quote","calendar"]
 def ctype(t): return sum(1 for s in scenes if s["type"]==t)
 # 1) convert most remaining KINETIC -> MGFX (statement over a motion graphic)
 mi = 0

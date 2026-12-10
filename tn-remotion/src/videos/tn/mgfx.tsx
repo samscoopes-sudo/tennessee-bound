@@ -20,37 +20,123 @@ const Shell: React.FC<{ children: React.ReactNode }> = ({ children }) => (
   <AbsoluteFill style={{ background: BG, opacity: useBeatFade() }}>{children}<Frame /></AbsoluteFill>
 );
 
-// ARTICLE / HEADLINE clipping
+// ARTICLE / HEADLINE — paper clipping scrolls up, headline types, key line highlighted, red stamp slams in
 const Headline: React.FC<any> = ({ title, sub, data = {}, accent = ACCENT }) => {
   const f = useCurrentFrame(); const { fps } = useVideoConfig();
   const s = spring({ frame: f, fps, config: { damping: 160 }, durationInFrames: 30 });
-  const rot = interpolate(s, [0, 1], [-3.5, -1.5]);
-  const rise = interpolate(s, [0, 1], [70, 0]);
+  const rot = interpolate(s, [0, 1], [-3.5, -1.6]);
+  const rise = interpolate(s, [0, 1], [90, 0]);
+  const scroll = interpolate(f, [40, 220], [0, -70], cl); // slow drift upward
   const head = data.headline ?? "BREAKING";
   const outlet = data.outlet ?? "THE TENNESSEE RECORD";
+  const stamp = spring({ frame: f - 46, fps, config: { damping: 8, stiffness: 120 }, durationInFrames: 26 });
+  const nLines = data.lines ?? 5;
+  const hiLine = Math.min(nLines - 1, 1);
   return (
     <Shell>
       <TitleBlock title={title} sub={sub} accent={accent} />
-      <AbsoluteFill style={{ alignItems: "center", justifyContent: "center" }}>
+      <AbsoluteFill style={{ alignItems: "center", justifyContent: "center", overflow: "hidden" }}>
         <div style={{ width: 1180, background: "#FBF9F3", color: INK, border: `1px solid ${STROKE}`, padding: "44px 54px",
-          transform: `rotate(${rot}deg) translateY(${rise}px)`, boxShadow: "0 30px 70px rgba(60,45,25,0.22)", marginTop: 120 }}>
+          transform: `rotate(${rot}deg) translateY(${rise + scroll}px)`, boxShadow: "0 30px 70px rgba(60,45,25,0.22)", marginTop: 150, position: "relative" }}>
           <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline", borderBottom: `3px solid ${INK}`, paddingBottom: 10 }}>
             <span style={{ fontFamily: F, fontWeight: 700, fontSize: 34, letterSpacing: "0.04em" }}>{outlet}</span>
             <span style={{ fontFamily: SERIF, fontStyle: "italic", fontSize: 22, color: MUTE }}>{data.dateline ?? ""}</span>
           </div>
-          <div style={{ fontFamily: SERIF, fontWeight: 700, fontSize: 70, lineHeight: 1.04, marginTop: 20 }}>
+          <div style={{ fontFamily: SERIF, fontWeight: 700, fontSize: 70, lineHeight: 1.04, marginTop: 20, minHeight: 80 }}>
             <TypeIn text={head} start={10} cps={0.7} /></div>
           <div style={{ marginTop: 24, display: "flex", gap: 30 }}>
             <div style={{ flex: 1 }}>
-              {Array.from({ length: data.lines ?? 5 }).map((_, i) => {
+              {Array.from({ length: nLines }).map((_, i) => {
                 const w = 100 - ((i * 37) % 30);
                 const op = interpolate(f, [26 + i * 4, 34 + i * 4], [0, 1], cl);
-                return <div key={i} style={{ height: 13, background: "#D8D2C3", margin: "14px 0", width: `${w}%`, opacity: op }} />;
+                const hw = i === hiLine ? interpolate(f, [60, 80], [0, 1], ease) : 0;
+                return <div key={i} style={{ position: "relative", height: 15, margin: "15px 0", width: `${w}%`, opacity: op }}>
+                  {i === hiLine && <div style={{ position: "absolute", inset: "-3px -4px", background: YELLOW, width: `${hw * 100}%` }} />}
+                  <div style={{ position: "absolute", inset: 0, background: "#C9C2B2" }} />
+                </div>;
               })}
             </div>
-            <div style={{ width: 300, height: 190, background: "#D8D2C3", border: `1px solid ${STROKE}`, opacity: interpolate(f, [20, 32], [0, 1], cl) }} />
+            <div style={{ width: 300, height: 190, background: "#CFC7B6", border: `1px solid ${STROKE}`, opacity: interpolate(f, [20, 32], [0, 1], cl) }} />
           </div>
+          {data.stamp && <div style={{ position: "absolute", right: 60, top: 150, transform: `rotate(-12deg) scale(${interpolate(Math.min(1, stamp), [0, 1], [2.4, 1])})`,
+            opacity: interpolate(f, [46, 54], [0, 1], cl), border: `6px solid ${ALARM}`, color: ALARM, fontFamily: F, fontWeight: 700, fontSize: 56, padding: "4px 20px", letterSpacing: "0.04em" }}>{data.stamp}</div>}
         </div>
+      </AbsoluteFill>
+    </Shell>
+  );
+};
+
+// STAMP — a single red rubber-stamp word slams onto paper
+const Stamp: React.FC<any> = ({ title, sub, data = {}, accent = ALARM }) => {
+  const f = useCurrentFrame(); const { fps } = useVideoConfig();
+  const s = spring({ frame: f - 10, fps, config: { damping: 8, stiffness: 130 }, durationInFrames: 26 });
+  const word = data.word ?? (title || "").toUpperCase();
+  return (
+    <Shell>
+      {sub && <div style={{ position: "absolute", left: 110, top: 86, fontFamily: F, fontWeight: 600, letterSpacing: "0.22em", fontSize: 24, color: accent, textTransform: "uppercase", opacity: interpolate(f, [2, 16], [0, 1], cl) }}>{sub}</div>}
+      <AbsoluteFill style={{ alignItems: "center", justifyContent: "center" }}>
+        <div style={{ transform: `rotate(-6deg) scale(${interpolate(Math.min(1, s), [0, 1], [2.6, 1])})`, opacity: Math.min(1, s),
+          border: `10px solid ${ALARM}`, color: ALARM, fontFamily: F, fontWeight: 700, fontSize: 130, padding: "14px 46px", textAlign: "center", lineHeight: 1 }}>{word}</div>
+      </AbsoluteFill>
+    </Shell>
+  );
+};
+
+// PULLQUOTE — big serif quote with a growing highlight and a kicker
+const PullQuote: React.FC<any> = ({ title, sub, accent = ACCENT }) => {
+  const f = useCurrentFrame();
+  const up = interpolate(f, [8, 28], [26, 0], ease), op = interpolate(f, [8, 28], [0, 1], cl);
+  return (
+    <Shell>
+      {sub && <div style={{ position: "absolute", left: 130, top: 150, fontFamily: F, fontWeight: 600, letterSpacing: "0.2em", fontSize: 24, color: accent, textTransform: "uppercase" }}>{sub}</div>}
+      <AbsoluteFill style={{ alignItems: "flex-start", justifyContent: "center", padding: "0 150px" }}>
+        <div style={{ fontFamily: SERIF, fontWeight: 700, fontSize: 120, color: accent, lineHeight: 0.6 }}>“</div>
+        <div style={{ fontFamily: SERIF, fontWeight: 700, fontSize: 68, color: INK, lineHeight: 1.3, maxWidth: 1400, opacity: op, transform: `translateY(${up}px)` }}>
+          {title}</div>
+      </AbsoluteFill>
+    </Shell>
+  );
+};
+
+// ARROW — a big directional arrow (decline / surge) with a label
+const Arrow: React.FC<any> = ({ title, sub, data = {}, accent = ALARM }) => {
+  const f = useCurrentFrame();
+  const up = (data.dir === "up");
+  const draw = interpolate(f, [12, 50], [0, 1], { ...cl, easing: Easing.out(Easing.cubic) });
+  const y1 = up ? 820 : 300, y2 = up ? 300 : 820;
+  const yEnd = y1 + (y2 - y1) * draw;
+  return (
+    <Shell>
+      <TitleBlock title={title} sub={sub} accent={accent} />
+      <AbsoluteFill style={{ alignItems: "center", justifyContent: "center" }}>
+        <svg viewBox="0 0 1920 1080" width="1920" height="1080">
+          <line x1={760} y1={y1} x2={760} y2={yEnd} stroke={accent} strokeWidth={26} strokeLinecap="round" />
+          {draw > 0.9 && <polygon points={up ? "760,250 710,360 810,360" : "760,870 710,760 810,760"} fill={accent} />}
+          <line x1={420} y1={820} x2={1180} y2={820} stroke={STROKE} strokeWidth={3} />
+        </svg>
+      </AbsoluteFill>
+    </Shell>
+  );
+};
+
+// SCALE — a tipping balance (a trade-off that doesn't balance)
+const Scale: React.FC<any> = ({ title, sub, data = {}, accent = ACCENT }) => {
+  const f = useCurrentFrame(); const { fps } = useVideoConfig();
+  const t = spring({ frame: f - 16, fps, config: { damping: 9 }, durationInFrames: 40 });
+  const tip = interpolate(Math.min(1, t), [0, 1], [0, data.tip ?? -12]);
+  const cx = 960, cy = 420, arm = 320;
+  return (
+    <Shell>
+      <TitleBlock title={title} sub={sub} accent={accent} />
+      <AbsoluteFill style={{ alignItems: "center", justifyContent: "center" }}>
+        <svg viewBox="0 0 1920 1080" width="1920" height="1080">
+          <line x1={cx} y1={cy} x2={cx} y2={cy + 320} stroke={INK} strokeWidth={10} />
+          <g transform={`rotate(${tip} ${cx} ${cy})`}>
+            <line x1={cx - arm} y1={cy} x2={cx + arm} y2={cy} stroke={INK} strokeWidth={10} strokeLinecap="round" />
+            <circle cx={cx - arm} cy={cy} r={60} fill={ALARM} /><circle cx={cx + arm} cy={cy} r={60} fill={LAND} stroke={INK} strokeWidth={4} />
+          </g>
+          <polygon points={`${cx - 40},${cy + 320} ${cx + 40},${cy + 320} ${cx},${cy + 250}`} fill={INK} />
+        </svg>
       </AbsoluteFill>
     </Shell>
   );
@@ -298,6 +384,10 @@ export const MGFX: React.FC<{ motif: string; title?: string; sub?: string; accen
     case "money": case "squeeze": return <Money {...p} />;
     case "growth": case "construction": return <Growth {...p} />;
     case "calendar": return <Calendar {...p} />;
+    case "stamp": return <Stamp {...p} />;
+    case "quote": case "pullquote": return <PullQuote {...p} />;
+    case "arrow": case "decline": case "surge": return <Arrow {...p} />;
+    case "scale": case "tradeoff": return <Scale {...p} />;
     default: return <Mountain {...p} />;
   }
 };

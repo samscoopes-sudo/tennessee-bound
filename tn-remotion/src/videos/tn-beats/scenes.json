@@ -124,7 +124,7 @@
   },
   {
    "type": "MGFX",
-   "motif": "mountain",
+   "motif": "quote",
    "title": "Same pattern. Different town.",
    "sub": null,
    "accent": "#C0282D",
@@ -159,7 +159,7 @@
    "_sec": "intro"
   },
   {
-   "type": "MAP",
+   "type": "MAP3D",
    "title": "Ten towns",
    "highlight": [],
    "highlightColor": "#C0282D",
@@ -195,7 +195,6 @@
      "town": "Erwin"
     }
    ],
-   "route": null,
    "note": null,
    "id": "s013",
    "durF": 51,
@@ -273,7 +272,7 @@
   },
   {
    "type": "MGFX",
-   "motif": "road",
+   "motif": "mountain",
    "title": "This is about the one crack in each.",
    "sub": null,
    "accent": "#C0282D",
@@ -294,7 +293,7 @@
   },
   {
    "type": "MGFX",
-   "motif": "money",
+   "motif": "stamp",
    "title": "Let's get into it.",
    "sub": null,
    "accent": "#C0282D",
@@ -713,7 +712,7 @@
   },
   {
    "type": "MGFX",
-   "motif": "growth",
+   "motif": "quote",
    "title": "And Jellico isn't alone.",
    "sub": null,
    "accent": "#C0282D",
@@ -733,21 +732,20 @@
    "_sec": "2. Jellico"
   },
   {
-   "type": "STAT",
-   "value": 21,
-   "label": "Tennessee counties",
-   "sub": "with zero hospitals \u2014 not one",
-   "prefix": "",
-   "suffix": "",
-   "decimals": 0,
+   "type": "PICTO",
+   "count": 21,
+   "eye": "Counties with no hospital at all",
+   "total": null,
+   "glyph": "\u25ae",
    "color": "#C0282D",
+   "label": "Twenty-one Tennessee counties \u2014 not one hospital.",
    "id": "s061",
    "durF": 58,
    "_t": 325.76,
    "_sec": "2. Jellico"
   },
   {
-   "type": "MAP",
+   "type": "MAP3D",
    "title": "Hospital deserts",
    "highlight": [
     "Chester",
@@ -758,7 +756,6 @@
    ],
    "highlightColor": "#C0282D",
    "pins": [],
-   "route": null,
    "note": "21 counties, no ER",
    "id": "s062",
    "durF": 143,
@@ -766,14 +763,13 @@
    "_sec": "2. Jellico"
   },
   {
-   "type": "STAT",
-   "value": 12,
-   "label": "more rural hospitals",
-   "sub": "at immediate risk of closing",
-   "prefix": "",
-   "suffix": "",
-   "decimals": 0,
+   "type": "PICTO",
+   "count": 12,
+   "eye": "More closures in the pipeline",
+   "total": null,
+   "glyph": "\u25ae",
    "color": "#C0282D",
+   "label": "Twelve more rural hospitals at immediate risk.",
    "id": "s063",
    "durF": 307,
    "_t": 332.48,
@@ -964,13 +960,13 @@
    "_sec": "3. Gatlinburg / Pigeon Forge"
   },
   {
-   "type": "STAT",
+   "type": "GAUGE",
    "value": 9.75,
-   "label": "Sevier County sales tax",
-   "sub": "plus tourist-economy grocery prices",
-   "prefix": "",
-   "suffix": "%",
-   "decimals": 2,
+   "max": 9.75,
+   "eye": "Sevier County sales tax",
+   "min": 0,
+   "unit": "%",
+   "label": "Already at Tennessee's ceiling \u2014 plus tourist prices.",
    "color": "#C0282D",
    "id": "s082",
    "durF": 87,
@@ -1080,7 +1076,7 @@
   },
   {
    "type": "MGFX",
-   "motif": "house",
+   "motif": "arrow",
    "title": "But it's growing faster than it can cope.",
    "sub": null,
    "accent": "#C0282D",
@@ -1138,14 +1134,14 @@
    "_sec": "4. Clarksville"
   },
   {
-   "type": "STAT",
-   "value": 9.75,
-   "label": "Montgomery County sales tax",
-   "sub": "the maximum, again",
-   "prefix": "",
-   "suffix": "%",
-   "decimals": 2,
-   "color": "#C0282D",
+   "type": "MGFX",
+   "motif": "stamp",
+   "title": null,
+   "sub": "Montgomery County sales tax",
+   "accent": "#C0282D",
+   "data": {
+    "word": "9.75%"
+   },
    "id": "s099",
    "durF": 114,
    "_t": 549.36,
@@ -1377,7 +1373,7 @@
   },
   {
    "type": "MGFX",
-   "motif": "calendar",
+   "motif": "road",
    "title": "A bet with long odds.",
    "sub": null,
    "accent": "#C0282D",
@@ -1489,14 +1485,12 @@
    "_sec": "6. Nashville"
   },
   {
-   "type": "STAT",
-   "value": 40,
-   "label": "reappraisal jump",
-   "sub": "some neighborhoods up 30\u201340%",
-   "prefix": "",
-   "suffix": "%",
-   "decimals": 0,
+   "type": "DONUT",
+   "pct": 40,
+   "eye": "Reappraisal jump",
+   "label": "peak rise",
    "color": "#C0282D",
+   "sub": "Some neighborhoods reassessed 30\u201340% higher.",
    "id": "s131",
    "durF": 220,
    "_t": 713.4,
@@ -1513,7 +1507,7 @@
   },
   {
    "type": "MGFX",
-   "motif": "flood",
+   "motif": "quote",
    "title": "The ones stung could afford it in 2021.",
    "sub": null,
    "accent": "#C0282D",
@@ -1625,7 +1619,7 @@
   },
   {
    "type": "MGFX",
-   "motif": "hospital",
+   "motif": "scale",
    "title": "Prices moved. Fast.",
    "sub": null,
    "accent": "#C0282D",
@@ -1699,14 +1693,13 @@
    "_sec": "7. Erwin"
   },
   {
-   "type": "STAT",
-   "value": 12,
-   "label": "lives lost",
-   "sub": "across Unicoi, Washington & Johnson counties",
-   "prefix": "",
-   "suffix": "",
-   "decimals": 0,
+   "type": "PICTO",
+   "count": 12,
+   "eye": "Lives lost \u2014 September 2024",
+   "total": null,
+   "glyph": "\u25a0",
    "color": "#C0282D",
+   "label": "Twelve, across Unicoi, Washington & Johnson.",
    "id": "s151",
    "durF": 171,
    "_t": 816.22,
@@ -1735,7 +1728,7 @@
   },
   {
    "type": "MGFX",
-   "motif": "pollen",
+   "motif": "money",
    "title": "And Erwin wasn't an isolated event.",
    "sub": null,
    "accent": "#C0282D",
@@ -1770,28 +1763,39 @@
    "_sec": "7. Erwin"
   },
   {
-   "type": "STAT",
-   "value": 49,
-   "label": "federal disaster declarations",
-   "sub": "in Tennessee since 2000 \u2014 38 major",
-   "prefix": "",
-   "suffix": "",
-   "decimals": 0,
+   "type": "PICTO",
+   "count": 49,
+   "eye": "Federal disaster declarations since 2000",
+   "total": null,
+   "glyph": "\u25ae",
    "color": "#C0282D",
+   "label": "49 declarations \u2014 38 of them major.",
    "id": "s156",
    "durF": 291,
    "_t": 833.18,
    "_sec": "7. Erwin"
   },
   {
-   "type": "STAT",
-   "value": 380000,
-   "label": "properties at flood risk",
-   "sub": "projected near 500,000 by 2050",
-   "prefix": "",
-   "suffix": "",
-   "decimals": 0,
+   "type": "TREND",
+   "points": [
+    {
+     "x": "2020",
+     "y": 380000
+    },
+    {
+     "x": "2035",
+     "y": 440000
+    },
+    {
+     "x": "2050",
+     "y": 500000
+    }
+   ],
+   "eye": "TN properties at substantial flood risk",
    "color": "#C0282D",
+   "unit": "",
+   "prefix": "",
+   "note": "From 380,000 today toward 500,000 by 2050.",
    "id": "s157",
    "durF": 182,
    "_t": 842.85,
@@ -1886,7 +1890,7 @@
   },
   {
    "type": "MGFX",
-   "motif": "mountain",
+   "motif": "quote",
    "title": "The first question you ask.",
    "sub": null,
    "accent": "#C0282D",
@@ -1915,7 +1919,7 @@
   },
   {
    "type": "MGFX",
-   "motif": "road",
+   "motif": "growth",
    "title": "Not the last.",
    "sub": null,
    "accent": "#C0282D",
@@ -1986,7 +1990,7 @@
   },
   {
    "type": "MGFX",
-   "motif": "money",
+   "motif": "house",
    "title": "The problem is specific to fixed incomes.",
    "sub": null,
    "accent": "#C0282D",
@@ -2210,7 +2214,7 @@
   },
   {
    "type": "MGFX",
-   "motif": "growth",
+   "motif": "quote",
    "title": "Here's the catch.",
    "sub": null,
    "accent": "#C0282D",
@@ -2249,14 +2253,12 @@
    "_sec": "9. Crossville"
   },
   {
-   "type": "STAT",
-   "value": 97,
-   "label": "of TN counties are primary-care shortage areas",
-   "sub": null,
-   "prefix": "",
-   "suffix": "%",
-   "decimals": 0,
+   "type": "DONUT",
+   "pct": 97,
+   "eye": "Primary-care shortage",
+   "label": "of counties",
    "color": "#C0282D",
+   "sub": "Nearly every TN county is a shortage area.",
    "id": "s200",
    "durF": 297,
    "_t": 1074.39,
@@ -2351,7 +2353,7 @@
   },
   {
    "type": "MGFX",
-   "motif": "house",
+   "motif": "calendar",
    "title": "The list of what the Plateau lacks only grows.",
    "sub": null,
    "accent": "#C0282D",
@@ -2436,7 +2438,7 @@
   },
   {
    "type": "MGFX",
-   "motif": "calendar",
+   "motif": "quote",
    "title": "The challenge is economic stagnation.",
    "sub": null,
    "accent": "#C0282D",
@@ -2539,7 +2541,7 @@
   },
   {
    "type": "MGFX",
-   "motif": "flood",
+   "motif": "mountain",
    "title": "Isolation is a documented health risk.",
    "sub": null,
    "accent": "#C0282D",
@@ -2560,7 +2562,7 @@
   },
   {
    "type": "MGFX",
-   "motif": "hospital",
+   "motif": "stamp",
    "title": "You can research taxes, weather, crime.",
    "sub": null,
    "accent": "#5B564C",
@@ -2572,7 +2574,7 @@
   },
   {
    "type": "MGFX",
-   "motif": "pollen",
+   "motif": "quote",
    "title": "Whether you'll belong? Different homework.",
    "sub": null,
    "accent": "#C0282D",
@@ -2663,7 +2665,7 @@
   },
   {
    "type": "MGFX",
-   "motif": "mountain",
+   "motif": "arrow",
    "title": "Ten towns. Ten problems.",
    "sub": null,
    "accent": "#C0282D",
@@ -2746,7 +2748,7 @@
   },
   {
    "type": "MGFX",
-   "motif": "money",
+   "motif": "quote",
    "title": "A retirement that works \u2014 or slowly falls apart.",
    "sub": null,
    "accent": "#C0282D",
@@ -2836,7 +2838,7 @@
   },
   {
    "type": "MGFX",
-   "motif": "growth",
+   "motif": "scale",
    "title": "Sales tax, hospital, social fabric \u2014 every day.",
    "sub": null,
    "accent": "#C0282D",
@@ -2857,7 +2859,7 @@
   },
   {
    "type": "MGFX",
-   "motif": "house",
+   "motif": "money",
    "title": "If this filled a gap \u2014 hit like.",
    "sub": null,
    "accent": "#2F6B4F",
@@ -2925,12 +2927,9 @@
    "_sec": "Close / CTA"
   },
   {
-   "type": "MGFX",
-   "motif": "calendar",
-   "title": "The link is in the description.",
-   "sub": null,
+   "type": "KINETIC",
+   "text": "The link is in the description.",
    "accent": "#C0282D",
-   "data": {},
    "id": "s263",
    "durF": 193,
    "_t": 1433.67,

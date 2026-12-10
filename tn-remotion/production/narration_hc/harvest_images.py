@@ -23,22 +23,34 @@ def api_search(term, limit=18):
         "prop": "imageinfo", "iiprop": "url|size|mime|extmetadata", "iiurlwidth": "1600",
     }
     url = API + "?" + urllib.parse.urlencode(params)
-    for attempt in range(3):
-        r = subprocess.run(["curl", "-s", "--max-time", "40", "-A", "TennesseeBoundResearchBot/1.0", url],
+    for attempt in range(6):
+        r = subprocess.run(["curl", "-s", "--max-time", "45", "-A", "TennesseeBoundResearchBot/1.0", url],
                            capture_output=True, text=True)
         try:
-            return json.loads(r.stdout)
+            j = json.loads(r.stdout)
+            if "query" in j or "batchcomplete" in j:
+                return j
         except Exception:
-            time.sleep(1.5 * (attempt + 1))
+            pass
+        time.sleep(2.0 * (attempt + 1))  # patient backoff for 429s
     return {}
+
+# MERGE mode: keep already-found slots, only query the missing ones.
+MERGE = os.environ.get("MERGE") == "1"
+_manpath = os.path.join(HERE, "..", "..", "public", "tn", "manifest.json")
+_credpath = os.path.join(HERE, "credits.json")
+prev_man = json.load(open(_manpath)) if (MERGE and os.path.exists(_manpath)) else {}
+prev_cred = json.load(open(_credpath)) if (MERGE and os.path.exists(_credpath)) else {}
 
 def strip(s):
     return html.unescape(re.sub("<[^>]+>", "", s or "")).strip()
 
-used = set()
-manifest = {}; credits = {}; gaps = []; dl = []
+manifest = dict(prev_man); credits = dict(prev_cred); gaps = []
+used = set(c.get("title") for c in credits.values() if c.get("title"))
 for i, s in enumerate(slots):
     slot, term = s["slot"], s["search"]
+    if slot in manifest:  # already found in a prior run
+        continue
     data = api_search(term)
     pages = (data.get("query") or {}).get("pages") or {}
     cands = sorted(pages.values(), key=lambda p: p.get("index", 999))
@@ -65,11 +77,18 @@ for i, s in enumerate(slots):
         manifest[slot] = {"file": fn, "kind": "photo",
                           "credit": f"{chosen['artist']} / {chosen['license']} — Wikimedia Commons"}
         credits[slot] = chosen
-        dl.append(f'curl -L --fail -A "Mozilla/5.0" -o "{fn}" "{chosen["url"]}"   # {term}')
     else:
         gaps.append({"slot": slot, "search": term})
     if i % 20 == 0: print(f"...{i}/{len(slots)}", file=sys.stderr)
-    time.sleep(0.2)
+    time.sleep(0.8)
+
+# rebuild the download block from the MERGED credits (all found slots, in plan order)
+term_by_slot = {s["slot"]: s["search"] for s in slots}
+dl = []
+for s in slots:
+    sl = s["slot"]
+    if sl in credits and credits[sl].get("url"):
+        dl.append(f'curl -L --fail -A "Mozilla/5.0" -o "{sl}.jpg" "{credits[sl]["url"]}"   # {term_by_slot.get(sl,"")}')
 
 # write outputs
 with open(os.path.join(HERE, "download_images.sh"), "w") as f:
