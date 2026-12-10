@@ -380,7 +380,7 @@ for label in secs.keys():
 assert gidx == n, f"{gidx} != {n}"
 
 # ---- DENSIFY: hit ~150 photos + ~55 MGFX, keep ~5s rhythm ----
-TARGET_PHOTO = 150; TARGET_MGFX = 55; MINF = 120
+TARGET_PHOTO = 180; TARGET_MGFX = 58; MINF = 112
 BROLL = ["Tennessee landscape scenery","Tennessee rural road","Tennessee small town street","Tennessee mountains",
  "Tennessee river water","Tennessee farm field","Tennessee forest trees","Tennessee autumn foliage","Tennessee barn countryside",
  "Tennessee main street downtown","Tennessee historic building","Tennessee lake","Tennessee sunset sky","Tennessee rolling hills",
