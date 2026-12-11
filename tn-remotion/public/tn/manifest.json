@@ -403,5 +403,15 @@
   "file": "mississippi_river_memphis.jpg",
   "kind": "photo",
   "credit": "Coasterlover1994 / CC BY-SA 4.0 \u2014 Wikimedia Commons"
+ },
+ "memphis_park": {
+  "file": "memphis_park.jpg",
+  "kind": "photo",
+  "credit": "Thomas R Machnitzki / CC BY 3.0 \u2014 Wikimedia Commons"
+ },
+ "campbell_county": {
+  "file": "campbell_county.jpg",
+  "kind": "photo",
+  "credit": "Brian Stansberry / CC BY 3.0 \u2014 Wikimedia Commons"
  }
 }

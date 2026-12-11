@@ -279,13 +279,6 @@
   "license": "Public domain",
   "descurl": "https://commons.wikimedia.org/wiki/File:Sparta.JPG"
  },
- "crossville_tn": {
-  "title": "File:1940 Census Enumeration District Descriptions - Tennessee - Cumberland County - ED 18-1, ED 18-2, ED 18-3, ED 18-4, ED 18-5, ED 18-6 - NARA - 5880839.jpg",
-  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/1940_Census_Enumeration_District_Descriptions_-_Tennessee_-_Cumberland_County_-_ED_18-1%2C_ED_18-2%2C_ED_18-3%2C_ED_18-4%2C_ED_18-5%2C_ED_18-6_-_NARA_-_5880839.jpg/1920px-1940_Census_Enumeration_District_Descriptions_-_Tennessee_-_Cumberland_County_-_ED_18-1%2C_ED_18-2%2C_ED_18-3%2C_ED_18-4%2C_ED_18-5%2C_ED_18-6_-_NARA_-_5880839.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "artist": "Unknown authorUnknown author or not provided",
-  "license": "Public domain",
-  "descurl": "https://commons.wikimedia.org/wiki/File:1940_Census_Enumeration_District_Descriptions_-_Tennessee_-_Cumberland_County_-_ED_18-1,_ED_18-2,_ED_18-3,_ED_18-4,_ED_18-5,_ED_18-6_-_NARA_-_5880839.jpg"
- },
  "cumberland_plateau": {
   "title": "File:Cumberland-plateau-i40-tn1.jpg",
   "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Cumberland-plateau-i40-tn1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -531,13 +524,6 @@
   "license": "Public domain",
   "descurl": "https://commons.wikimedia.org/wiki/File:%22%60Squatter%27s%27_home_on_Andersonville_Road,_Tennessee._The_house_is_a_made-over_houseboat.%22_-_NARA_-_532715.jpg"
  },
- "broll_22": {
-  "title": "File:Battles and sketches of the Army of Tennessee (1906) (14760510774).jpg",
-  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Battles_and_sketches_of_the_Army_of_Tennessee_%281906%29_%2814760510774%29.jpg/1920px-Battles_and_sketches_of_the_Army_of_Tennessee_%281906%29_%2814760510774%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "artist": "Internet Archive Book Images",
-  "license": "No restrictions",
-  "descurl": "https://commons.wikimedia.org/wiki/File:Battles_and_sketches_of_the_Army_of_Tennessee_(1906)_(14760510774).jpg"
- },
  "broll_23": {
   "title": "File:Meadow in the Smoky Mountains (41923p).jpg",
   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Meadow_in_the_Smoky_Mountains_%2841923p%29.jpg/1920px-Meadow_in_the_Smoky_Mountains_%2841923p%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -635,5 +621,47 @@
   "artist": "Lewis Hine",
   "license": "Public domain",
   "descurl": "https://commons.wikimedia.org/wiki/File:%22Home_of_Alfred_Bledsoe_on_Clear_Creek_Road_near_Loyston,_Tennessee._This_cabin_is_about_one_hundred_years_old.%22_-_NARA_-_532691.jpg"
+ },
+ "cookeville_downtown": {
+  "title": "File:Cookeville-tennessee-at-sunset-tn1.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Cookeville-tennessee-at-sunset-tn1.jpg/1920px-Cookeville-tennessee-at-sunset-tn1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "artist": "Brian Stansberry",
+  "license": "CC BY 3.0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:Cookeville-tennessee-at-sunset-tn1.jpg"
+ },
+ "tennessee_countryside": {
+  "title": "File:Rural countryside near Dayton, Tennessee (2898309573).jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Rural_countryside_near_Dayton%2C_Tennessee_%282898309573%29.jpg/1920px-Rural_countryside_near_Dayton%2C_Tennessee_%282898309573%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "artist": "Smithsonian Institution from United States",
+  "license": "No restrictions",
+  "descurl": "https://commons.wikimedia.org/wiki/File:Rural_countryside_near_Dayton,_Tennessee_(2898309573).jpg"
+ },
+ "beale_street": {
+  "title": "File:Beale Street (03076p).jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Beale_Street_%2803076p%29.jpg/1920px-Beale_Street_%2803076p%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "artist": "Rhododendrites",
+  "license": "CC BY-SA 4.0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:Beale_Street_(03076p).jpg"
+ },
+ "mississippi_river_memphis": {
+  "title": "File:Mississippi River from Harahan Bridge.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Mississippi_River_from_Harahan_Bridge.jpg/1920px-Mississippi_River_from_Harahan_Bridge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "artist": "Coasterlover1994",
+  "license": "CC BY-SA 4.0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:Mississippi_River_from_Harahan_Bridge.jpg"
+ },
+ "memphis_park": {
+  "title": "File:Flowering Tree Trail at E Parkway Memphis TN 02.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Flowering_Tree_Trail_at_E_Parkway_Memphis_TN_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "artist": "Thomas R Machnitzki",
+  "license": "CC BY 3.0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:Flowering_Tree_Trail_at_E_Parkway_Memphis_TN_02.jpg"
+ },
+ "campbell_county": {
+  "title": "File:Campbell-courthouse-tn1.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Campbell-courthouse-tn1.jpg/1920px-Campbell-courthouse-tn1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "artist": "Brian Stansberry",
+  "license": "CC BY 3.0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:Campbell-courthouse-tn1.jpg"
  }
 }
