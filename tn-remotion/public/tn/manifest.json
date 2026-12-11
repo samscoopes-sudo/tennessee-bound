@@ -418,5 +418,25 @@
   "file": "tennessee_tech.jpg",
   "kind": "photo",
   "credit": "Brian Stansberry / CC BY 4.0 \u2014 Wikimedia Commons"
+ },
+ "nashville_park": {
+  "file": "nashville_park.jpg",
+  "kind": "photo",
+  "credit": "Lance Cpl. Jack A. E. Rigsby / Public domain \u2014 Wikimedia Commons"
+ },
+ "memphis_trees": {
+  "file": "memphis_trees.jpg",
+  "kind": "photo",
+  "credit": "Internet Archive Book Images / No restrictions \u2014 Wikimedia Commons"
+ },
+ "nashville_downtown2": {
+  "file": "nashville_downtown2.jpg",
+  "kind": "photo",
+  "credit": "Mx. Granger / CC0 \u2014 Wikimedia Commons"
+ },
+ "tn_library": {
+  "file": "tn_library.jpg",
+  "kind": "photo",
+  "credit": "Rogerscas80 / CC BY-SA 4.0 \u2014 Wikimedia Commons"
  }
 }
