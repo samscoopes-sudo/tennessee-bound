@@ -13,6 +13,10 @@ for s in slots:
     seen_slot.add(s["slot"]); uslots.append(s)
 API = "https://commons.wikimedia.org/w/api.php"
 OK = ("public domain","cc0","cc by","cc-by","pdm","no restrictions","pd-")
+BAD = ("map","census","diagram","chart","seal","logo","coat of arms","flag of","document",
+       " page","plan of","sketch","drawing","poster","postcard","ballot","letter","newspaper",
+       "plaque","marker","schedule","enumeration","directory","atlas","survey","blueprint",
+       "engraving","lithograph","battles","1906","1890","1900","handbill","broadside","manuscript")
 UA = "TennesseeBoundImageFetcher/1.0 (research)"
 
 def curl_json(url):
@@ -65,6 +69,8 @@ for i, s in enumerate(uslots):
             if ii.get("width",0)<1000: continue
             t=p.get("title","")
             if t in used: continue
+            if any(b in t.lower() for b in BAD): continue
+            if ii.get("height",0) > ii.get("width",1)*1.35: continue  # skip tall document/page scans
             em=ii.get("extmetadata") or {}
             lic=(em.get("LicenseShortName",{}).get("value","")+" "+em.get("UsageTerms",{}).get("value","")).lower()
             if not any(k in lic for k in OK): continue

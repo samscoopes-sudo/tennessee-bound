@@ -174,11 +174,6 @@
   "kind": "photo",
   "credit": "Brian Stansberry / CC BY 3.0 \u2014 Wikimedia Commons"
  },
- "crossville_tn": {
-  "file": "crossville_tn.jpg",
-  "kind": "photo",
-  "credit": "Unknown authorUnknown author or not provided / Public domain \u2014 Wikimedia Commons"
- },
  "cumberland_mountain_state_park": {
   "file": "cumberland_mountain_state_park.jpg",
   "kind": "photo",
@@ -233,5 +228,180 @@
   "file": "clarksville_historic.jpg",
   "kind": "photo",
   "credit": "Sbugsyk / CC BY-SA 3.0 \u2014 Wikimedia Commons"
+ },
+ "gatlinburg_overlook": {
+  "file": "gatlinburg_overlook.jpg",
+  "kind": "photo",
+  "credit": "Mountain Vacation Resorts / CC BY-SA 3.0 \u2014 Wikimedia Commons"
+ },
+ "tn_flood_road": {
+  "file": "tn_flood_road.jpg",
+  "kind": "photo",
+  "credit": "Brian Stansberry / CC BY 3.0 \u2014 Wikimedia Commons"
+ },
+ "cookeville_street2": {
+  "file": "cookeville_street2.jpg",
+  "kind": "photo",
+  "credit": "Brian Stansberry / CC BY 4.0 \u2014 Wikimedia Commons"
+ },
+ "broll_01": {
+  "file": "broll_01.jpg",
+  "kind": "photo",
+  "credit": "Lewis Hine / Public domain \u2014 Wikimedia Commons"
+ },
+ "broll_02": {
+  "file": "broll_02.jpg",
+  "kind": "photo",
+  "credit": "Thomson200 / CC0 \u2014 Wikimedia Commons"
+ },
+ "broll_03": {
+  "file": "broll_03.jpg",
+  "kind": "photo",
+  "credit": "Rhododendrites / CC BY-SA 4.0 \u2014 Wikimedia Commons"
+ },
+ "broll_04": {
+  "file": "broll_04.jpg",
+  "kind": "photo",
+  "credit": "Brian Stansberry / CC BY 3.0 \u2014 Wikimedia Commons"
+ },
+ "broll_07": {
+  "file": "broll_07.jpg",
+  "kind": "photo",
+  "credit": "David Ratledge / CC BY 4.0 \u2014 Wikimedia Commons"
+ },
+ "broll_08": {
+  "file": "broll_08.jpg",
+  "kind": "photo",
+  "credit": "Robles, Ernesto, creator / Public domain \u2014 Wikimedia Commons"
+ },
+ "broll_09": {
+  "file": "broll_09.jpg",
+  "kind": "photo",
+  "credit": "Adam Jones, Ph.D. / CC BY-SA 3.0 \u2014 Wikimedia Commons"
+ },
+ "broll_11": {
+  "file": "broll_11.jpg",
+  "kind": "photo",
+  "credit": "Flickr user chiacomo / CC BY 2.0 \u2014 Wikimedia Commons"
+ },
+ "broll_14": {
+  "file": "broll_14.jpg",
+  "kind": "photo",
+  "credit": "Ichabod / CC BY-SA 3.0 \u2014 Wikimedia Commons"
+ },
+ "broll_15": {
+  "file": "broll_15.jpg",
+  "kind": "photo",
+  "credit": "Dougtone / CC BY-SA 2.0 \u2014 Wikimedia Commons"
+ },
+ "broll_16": {
+  "file": "broll_16.jpg",
+  "kind": "photo",
+  "credit": "Jeffrey Beall / CC BY 3.0 \u2014 Wikimedia Commons"
+ },
+ "broll_17": {
+  "file": "broll_17.jpg",
+  "kind": "photo",
+  "credit": "David Ratledge / CC BY 4.0 \u2014 Wikimedia Commons"
+ },
+ "broll_18": {
+  "file": "broll_18.jpg",
+  "kind": "photo",
+  "credit": "Jmatazzoni / CC BY-SA 4.0 \u2014 Wikimedia Commons"
+ },
+ "broll_19": {
+  "file": "broll_19.jpg",
+  "kind": "photo",
+  "credit": "Ichabod / CC BY-SA 3.0 \u2014 Wikimedia Commons"
+ },
+ "broll_21": {
+  "file": "broll_21.jpg",
+  "kind": "photo",
+  "credit": "Lewis Hine / Public domain \u2014 Wikimedia Commons"
+ },
+ "broll_23": {
+  "file": "broll_23.jpg",
+  "kind": "photo",
+  "credit": "Rhododendrites / CC BY-SA 4.0 \u2014 Wikimedia Commons"
+ },
+ "broll_24": {
+  "file": "broll_24.jpg",
+  "kind": "photo",
+  "credit": "Brian Stansberry / CC BY 3.0 \u2014 Wikimedia Commons"
+ },
+ "broll_25": {
+  "file": "broll_25.jpg",
+  "kind": "photo",
+  "credit": "Lewis Hine / Public domain \u2014 Wikimedia Commons"
+ },
+ "broll_26": {
+  "file": "broll_26.jpg",
+  "kind": "photo",
+  "credit": "National Trails Office (US National Park Service) / Public domain \u2014 Wikimedia Commons"
+ },
+ "broll_27": {
+  "file": "broll_27.jpg",
+  "kind": "photo",
+  "credit": "Brian Stansberry / CC BY 3.0 \u2014 Wikimedia Commons"
+ },
+ "broll_29": {
+  "file": "broll_29.jpg",
+  "kind": "photo",
+  "credit": "Brian Stansberry / CC BY 3.0 \u2014 Wikimedia Commons"
+ },
+ "broll_30": {
+  "file": "broll_30.jpg",
+  "kind": "photo",
+  "credit": "James F Keck / CC BY-SA 3.0 \u2014 Wikimedia Commons"
+ },
+ "broll_31": {
+  "file": "broll_31.jpg",
+  "kind": "photo",
+  "credit": "United States. Soil Conservation Service / Public domain \u2014 Wikimedia Commons"
+ },
+ "broll_36": {
+  "file": "broll_36.jpg",
+  "kind": "photo",
+  "credit": "Rebekah Ewing; United States Fish and Wildlife Service source page states \"Media Usage Rights/License\n\nPublic Domain.\" / Public domain \u2014 Wikimedia Commons"
+ },
+ "broll_37": {
+  "file": "broll_37.jpg",
+  "kind": "photo",
+  "credit": "Bneu2013 / CC BY 4.0 \u2014 Wikimedia Commons"
+ },
+ "broll_38": {
+  "file": "broll_38.jpg",
+  "kind": "photo",
+  "credit": "Jmatazzoni / CC BY-SA 4.0 \u2014 Wikimedia Commons"
+ },
+ "broll_39": {
+  "file": "broll_39.jpg",
+  "kind": "photo",
+  "credit": "Ichabod / CC BY-SA 3.0 \u2014 Wikimedia Commons"
+ },
+ "broll_41": {
+  "file": "broll_41.jpg",
+  "kind": "photo",
+  "credit": "Lewis Hine / Public domain \u2014 Wikimedia Commons"
+ },
+ "cookeville_downtown": {
+  "file": "cookeville_downtown.jpg",
+  "kind": "photo",
+  "credit": "Brian Stansberry / CC BY 3.0 \u2014 Wikimedia Commons"
+ },
+ "tennessee_countryside": {
+  "file": "tennessee_countryside.jpg",
+  "kind": "photo",
+  "credit": "Smithsonian Institution from United States / No restrictions \u2014 Wikimedia Commons"
+ },
+ "beale_street": {
+  "file": "beale_street.jpg",
+  "kind": "photo",
+  "credit": "Rhododendrites / CC BY-SA 4.0 \u2014 Wikimedia Commons"
+ },
+ "mississippi_river_memphis": {
+  "file": "mississippi_river_memphis.jpg",
+  "kind": "photo",
+  "credit": "Coasterlover1994 / CC BY-SA 4.0 \u2014 Wikimedia Commons"
  }
 }
