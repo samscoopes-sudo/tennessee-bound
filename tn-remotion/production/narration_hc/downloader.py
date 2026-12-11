@@ -35,7 +35,10 @@ def curl_dl(url, path):
         r = subprocess.run(["curl","-s","-L","--max-time","90","-A",UA,"-o",path,
                             "-w","%{http_code}",url], capture_output=True, text=True)
         if r.stdout.strip().startswith("200") and os.path.exists(path) and os.path.getsize(path) > 5000:
-            return True
+            with open(path,"rb") as _fh:
+                if _fh.read(2) == b"\xff\xd8":
+                    return True
+            os.remove(path)
         time.sleep(5 + a*4)
     if os.path.exists(path) and os.path.getsize(path) <= 5000:
         os.remove(path)
@@ -88,7 +91,7 @@ for i, s in enumerate(uslots):
         gaps.append(slot); print(f"[{i+1}/{len(uslots)}] gap {slot} ({term})", flush=True)
     json.dump(man, open(os.path.join(PUB,"manifest.json"),"w"), indent=1)
     json.dump(cred, open(credpath,"w"), indent=1)
-    time.sleep(6)
+    time.sleep(18)
 json.dump([g for g in gaps if g not in man], open(os.path.join(HERE,"gaps.json"),"w"), indent=1)
 have = len([1 for s in uslots if os.path.exists(os.path.join(PUB,s["slot"]+".jpg"))])
 print(f"\nDONE have={have}/{len(uslots)} remaining_gaps={len(uslots)-have}", flush=True)
