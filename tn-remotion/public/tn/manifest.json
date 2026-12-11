@@ -153,5 +153,85 @@
   "file": "appalachian_tennessee.jpg",
   "kind": "photo",
   "credit": "Internet Archive Book Images / No restrictions \u2014 Wikimedia Commons"
+ },
+ "erwin_railroad": {
+  "file": "erwin_railroad.jpg",
+  "kind": "photo",
+  "credit": "Brian Stansberry / CC BY 3.0 \u2014 Wikimedia Commons"
+ },
+ "cookeville_depot": {
+  "file": "cookeville_depot.jpg",
+  "kind": "photo",
+  "credit": "Brian Stansberry (photographer), Mink Butler Davenport (enhancements) / CC BY 3.0 \u2014 Wikimedia Commons"
+ },
+ "tennessee_tech": {
+  "file": "tennessee_tech.jpg",
+  "kind": "photo",
+  "credit": "Brian Stansberry / CC BY 4.0 \u2014 Wikimedia Commons"
+ },
+ "falling_water_falls": {
+  "file": "falling_water_falls.jpg",
+  "kind": "photo",
+  "credit": "Brian Stansberry / CC BY 3.0 \u2014 Wikimedia Commons"
+ },
+ "crossville_tn": {
+  "file": "crossville_tn.jpg",
+  "kind": "photo",
+  "credit": "Unknown authorUnknown author or not provided / Public domain \u2014 Wikimedia Commons"
+ },
+ "cumberland_mountain_state_park": {
+  "file": "cumberland_mountain_state_park.jpg",
+  "kind": "photo",
+  "credit": "David Ratledge / CC BY 4.0 \u2014 Wikimedia Commons"
+ },
+ "smoky_wildflowers": {
+  "file": "smoky_wildflowers.jpg",
+  "kind": "photo",
+  "credit": "Great Smoky Mountains National Park from Gatlinburg, TN / Public domain \u2014 Wikimedia Commons"
+ },
+ "morristown_tn": {
+  "file": "morristown_tn.jpg",
+  "kind": "photo",
+  "credit": "Home4tnindustry / CC BY-SA 4.0 \u2014 Wikimedia Commons"
+ },
+ "smoky_foothills": {
+  "file": "smoky_foothills.jpg",
+  "kind": "photo",
+  "credit": "Federal Highway Administration (FHWA) / Public domain \u2014 Wikimedia Commons"
+ },
+ "tennessee_sunrise": {
+  "file": "tennessee_sunrise.jpg",
+  "kind": "photo",
+  "credit": "Pub. by Standard Souvenirs & Novelties, Inc., Knoxville, Tenn. / Public domain \u2014 Wikimedia Commons"
+ },
+ "tennessee_overlook": {
+  "file": "tennessee_overlook.jpg",
+  "kind": "photo",
+  "credit": "Famartin / CC BY-SA 4.0 \u2014 Wikimedia Commons"
+ },
+ "tennessee_mountains_wide": {
+  "file": "tennessee_mountains_wide.jpg",
+  "kind": "photo",
+  "credit": "Rhododendrites / CC BY-SA 4.0 \u2014 Wikimedia Commons"
+ },
+ "tennessee_road_trip": {
+  "file": "tennessee_road_trip.jpg",
+  "kind": "photo",
+  "credit": "Federal Highway Administration (FHWA) / Public domain \u2014 Wikimedia Commons"
+ },
+ "memphis_street_night": {
+  "file": "memphis_street_night.jpg",
+  "kind": "photo",
+  "credit": "Downspec / CC BY-SA 4.0 \u2014 Wikimedia Commons"
+ },
+ "tn_construction": {
+  "file": "tn_construction.jpg",
+  "kind": "photo",
+  "credit": "doe-oakridge / Public domain \u2014 Wikimedia Commons"
+ },
+ "clarksville_historic": {
+  "file": "clarksville_historic.jpg",
+  "kind": "photo",
+  "credit": "Sbugsyk / CC BY-SA 3.0 \u2014 Wikimedia Commons"
  }
 }
