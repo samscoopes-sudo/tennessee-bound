@@ -88,7 +88,7 @@ for i, s in enumerate(uslots):
         gaps.append(slot); print(f"[{i+1}/{len(uslots)}] gap {slot} ({term})", flush=True)
     json.dump(man, open(os.path.join(PUB,"manifest.json"),"w"), indent=1)
     json.dump(cred, open(credpath,"w"), indent=1)
-    time.sleep(4)
+    time.sleep(9)
 json.dump([g for g in gaps if g not in man], open(os.path.join(HERE,"gaps.json"),"w"), indent=1)
 have = len([1 for s in uslots if os.path.exists(os.path.join(PUB,s["slot"]+".jpg"))])
 print(f"\nDONE have={have}/{len(uslots)} remaining_gaps={len(uslots)-have}", flush=True)

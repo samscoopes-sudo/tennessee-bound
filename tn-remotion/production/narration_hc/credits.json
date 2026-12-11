@@ -698,5 +698,26 @@
   "artist": "James St. John",
   "license": "CC BY 2.0",
   "descurl": "https://commons.wikimedia.org/wiki/File:Stony_Creek_Syncline_in_the_Appalachian_Mountains_(Cross_Mountain-Shady_Valley-Iron_Mountains,_Tennessee,_USA).jpg"
+ },
+ "crossville_tn": {
+  "title": "File:The Palace Theater.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/The_Palace_Theater.jpg/1920px-The_Palace_Theater.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "artist": "James F Keck",
+  "license": "CC BY-SA 3.0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:The_Palace_Theater.jpg"
+ },
+ "knoxville_tn": {
+  "title": "File:Knoxville skyline from Tennessee River.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Knoxville_skyline_from_Tennessee_River.jpg/1920px-Knoxville_skyline_from_Tennessee_River.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "artist": "AppalachianCentrist",
+  "license": "CC BY-SA 4.0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:Knoxville_skyline_from_Tennessee_River.jpg"
+ },
+ "cherokee_lake": {
+  "title": "File:Cherokee Lake view from Panther Creek State Park pano.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Cherokee_Lake_view_from_Panther_Creek_State_Park_pano.jpg/1920px-Cherokee_Lake_view_from_Panther_Creek_State_Park_pano.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "artist": "AppalachianCentrist",
+  "license": "CC BY-SA 4.0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:Cherokee_Lake_view_from_Panther_Creek_State_Park_pano.jpg"
  }
 }

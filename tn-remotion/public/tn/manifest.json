@@ -438,5 +438,20 @@
   "file": "east_tennessee_valley.jpg",
   "kind": "photo",
   "credit": "James St. John / CC BY 2.0 \u2014 Wikimedia Commons"
+ },
+ "crossville_tn": {
+  "file": "crossville_tn.jpg",
+  "kind": "photo",
+  "credit": "James F Keck / CC BY-SA 3.0 \u2014 Wikimedia Commons"
+ },
+ "knoxville_tn": {
+  "file": "knoxville_tn.jpg",
+  "kind": "photo",
+  "credit": "AppalachianCentrist / CC BY-SA 4.0 \u2014 Wikimedia Commons"
+ },
+ "cherokee_lake": {
+  "file": "cherokee_lake.jpg",
+  "kind": "photo",
+  "credit": "AppalachianCentrist / CC BY-SA 4.0 \u2014 Wikimedia Commons"
  }
 }
