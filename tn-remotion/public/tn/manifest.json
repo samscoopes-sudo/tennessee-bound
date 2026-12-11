@@ -383,5 +383,40 @@
   "file": "cookeville_depot.jpg",
   "kind": "photo",
   "credit": "Brian Stansberry (photographer), Mink Butler Davenport (enhancements) / CC BY 3.0 \u2014 Wikimedia Commons"
+ },
+ "tennessee_countryside": {
+  "file": "tennessee_countryside.jpg",
+  "kind": "photo",
+  "credit": "Smithsonian Institution from United States / No restrictions \u2014 Wikimedia Commons"
+ },
+ "cumberland_mountains": {
+  "file": "cumberland_mountains.jpg",
+  "kind": "photo",
+  "credit": "Pub. by The Asheville Post Card Co., Asheville, N. C. / Public domain \u2014 Wikimedia Commons"
+ },
+ "smoky_mountains": {
+  "file": "smoky_mountains.jpg",
+  "kind": "photo",
+  "credit": "Roc0ast3r / CC0 \u2014 Wikimedia Commons"
+ },
+ "cumberland_river_flood": {
+  "file": "cumberland_river_flood.jpg",
+  "kind": "photo",
+  "credit": "United States. Army. Corps Of Engineers / Public domain \u2014 Wikimedia Commons"
+ },
+ "perry_county_tn": {
+  "file": "perry_county_tn.jpg",
+  "kind": "photo",
+  "credit": "Unknown authorUnknown author / Public domain \u2014 Wikimedia Commons"
+ },
+ "tennessee_river_perry": {
+  "file": "tennessee_river_perry.jpg",
+  "kind": "photo",
+  "credit": "cmh2315fl / CC BY-SA 2.0 \u2014 Wikimedia Commons"
+ },
+ "tennessee_tech": {
+  "file": "tennessee_tech.jpg",
+  "kind": "photo",
+  "credit": "Brian Stansberry / CC BY 4.0 \u2014 Wikimedia Commons"
  }
 }
