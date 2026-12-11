@@ -453,5 +453,15 @@
   "file": "cherokee_lake.jpg",
   "kind": "photo",
   "credit": "AppalachianCentrist / CC BY-SA 4.0 \u2014 Wikimedia Commons"
+ },
+ "clarksville_riverfront": {
+  "file": "clarksville_riverfront.jpg",
+  "kind": "photo",
+  "credit": "NachoServant / CC BY-SA 4.0 \u2014 Wikimedia Commons"
+ },
+ "tennessee_welcome_sign": {
+  "file": "tennessee_welcome_sign.jpg",
+  "kind": "photo",
+  "credit": "Sixflashphoto / CC BY-SA 4.0 \u2014 Wikimedia Commons"
  }
 }
