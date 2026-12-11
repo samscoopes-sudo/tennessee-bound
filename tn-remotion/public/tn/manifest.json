@@ -413,5 +413,30 @@
   "file": "campbell_county.jpg",
   "kind": "photo",
   "credit": "Brian Stansberry / CC BY 3.0 \u2014 Wikimedia Commons"
+ },
+ "pigeon_forge": {
+  "file": "pigeon_forge.jpg",
+  "kind": "photo",
+  "credit": "Missvain / CC BY 4.0 \u2014 Wikimedia Commons"
+ },
+ "cumberland_river_flood": {
+  "file": "cumberland_river_flood.jpg",
+  "kind": "photo",
+  "credit": "United States. Army. Corps Of Engineers / Public domain \u2014 Wikimedia Commons"
+ },
+ "nashville_capitol": {
+  "file": "nashville_capitol.jpg",
+  "kind": "photo",
+  "credit": "Kaldari / Public domain \u2014 Wikimedia Commons"
+ },
+ "erwin_tn": {
+  "file": "erwin_tn.jpg",
+  "kind": "photo",
+  "credit": "Brian Stansberry / CC BY 3.0 \u2014 Wikimedia Commons"
+ },
+ "east_tennessee_valley": {
+  "file": "east_tennessee_valley.jpg",
+  "kind": "photo",
+  "credit": "James St. John / CC BY 2.0 \u2014 Wikimedia Commons"
  }
 }

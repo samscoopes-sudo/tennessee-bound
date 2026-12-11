@@ -57,9 +57,8 @@ export function useBeatFade(inF = 8, outF = 9) {
   const b = interpolate(f, [durationInFrames - outF, durationInFrames], [1, 0], cl);
   return Math.min(a, b);
 }
-export const Frame: React.FC = () => (
-  <div style={{ position: "absolute", inset: 48, border: "1px solid rgba(35,32,27,0.14)", pointerEvents: "none" }} />
-);
+// Full-bleed: no inset rectangle frame.
+export const Frame: React.FC = () => null;
 export function useCountUp(to: number, at: number, dur: number, decimals = 0) {
   const f = useCurrentFrame();
   const p = interpolate(f, [at, at + dur], [0, 1], ease);
@@ -124,17 +123,21 @@ export const QRTag: React.FC<{ size?: number; at?: number; label?: string }> = (
   );
 };
 
-// standing corner QR (persists throughout; light paper chip)
+// standing corner QR (persists throughout; card hugs the code — no white gap)
 export const StandingQR: React.FC = () => {
   const f = useCurrentFrame();
   const op = interpolate(f, [30, 60], [0, 1], cl) * 0.96;
   return (
-    <div style={{ position: "absolute", right: 56, bottom: 52, opacity: op, textAlign: "center", pointerEvents: "none" }}>
-      <div style={{ padding: 9, background: "#F7F4EC", border: `1px solid ${STROKE}`, boxShadow: "0 10px 26px rgba(60,45,25,0.22)" }}>
-        <Img src={staticFile("tn/qr.png")} style={{ width: 96, height: 96, display: "block" }} />
+    <div style={{ position: "absolute", right: 48, bottom: 44, opacity: op, textAlign: "right", pointerEvents: "none" }}>
+      <div>
+        <span style={{ display: "inline-block", padding: 8, background: "#F7F4EC", border: `1px solid ${STROKE}`, boxShadow: "0 8px 22px rgba(60,45,25,0.22)", lineHeight: 0 }}>
+          <Img src={staticFile("tn/qr.png")} style={{ width: 100, height: 100, display: "block" }} />
+        </span>
       </div>
-      <div style={{ marginTop: 6, fontFamily: F, fontWeight: 700, letterSpacing: "0.12em", fontSize: 13,
-        color: "#F7F4EC", background: INK, padding: "3px 10px", display: "inline-block" }}>tennesseebound.it.com</div>
+      <div style={{ marginTop: 5 }}>
+        <span style={{ display: "inline-block", fontFamily: F, fontWeight: 700, letterSpacing: "0.06em", fontSize: 13,
+          color: "#F7F4EC", background: INK, padding: "3px 9px" }}>tennesseebound.it.com</span>
+      </div>
     </div>
   );
 };
@@ -165,27 +168,30 @@ export const SlotImage: React.FC<{ slot: string; zoom?: number; pan?: "in" | "ou
       objectFit: "cover", transform: `scale(${z}) translateX(${tx}%)` }} />;
   };
 
-// ---- editorial lower-third for photo scenes (light text over dark scrim) ----
+// ---- editorial lower-third for photo scenes: red accent bar + caption, bottom-left ----
 export const LowerThird: React.FC<{ kick?: string; cap?: string; hi?: string; sub?: string; hiAtF?: number }> =
   ({ kick, cap, hi, sub, hiAtF = 12 }) => {
     const f = useCurrentFrame();
-    const up = interpolate(f, [6, 22], [26, 0], ease), op = interpolate(f, [6, 20], [0, 1], cl);
+    const up = interpolate(f, [6, 22], [24, 0], ease), op = interpolate(f, [6, 20], [0, 1], cl);
+    const barW = interpolate(f, [4, 20], [0, 1], ease);
     if (!cap && !kick && !sub) return null;
     return (
-      <div style={{ position: "absolute", left: 90, right: 90, bottom: 86, opacity: op, transform: `translateY(${up}px)` }}>
-        {kick && <div style={{ fontFamily: F, fontWeight: 600, letterSpacing: "0.18em", fontSize: 22, color: YELLOW, marginBottom: 12 }}>{kick}</div>}
-        {cap && <div style={{ fontFamily: SERIF, fontWeight: 700, fontSize: 56, color: "#F7F4EC", lineHeight: 1.12, maxWidth: 1480, textShadow: "0 2px 18px rgba(0,0,0,0.5)" }}>
-          <Hilite text={cap} hi={hi} at={hiAtF} bold={false} /></div>}
-        {sub && <div style={{ fontFamily: SERIF, fontStyle: "italic", fontSize: 28, color: "#D9D2C4", marginTop: 12 }}>{sub}</div>}
+      <div style={{ position: "absolute", left: 96, bottom: 110, maxWidth: 1180, opacity: op, transform: `translateY(${up}px)` }}>
+        {kick && <div style={{ display: "inline-block", fontFamily: F, fontWeight: 700, letterSpacing: "0.16em", fontSize: 20, color: INK, background: YELLOW, padding: "3px 10px", marginBottom: 14, textTransform: "uppercase" }}>{kick}</div>}
+        <div style={{ display: "flex", alignItems: "stretch", gap: 20 }}>
+          <div style={{ width: 7, background: ALARM, borderRadius: 1, transform: `scaleY(${barW})`, transformOrigin: "top" }} />
+          <div>
+            {cap && <div style={{ fontFamily: SERIF, fontWeight: 700, fontSize: 54, color: "#F7F4EC", lineHeight: 1.1, textShadow: "0 2px 16px rgba(0,0,0,0.6)" }}>
+              <Hilite text={cap} hi={hi} at={hiAtF} bold={false} /></div>}
+            {sub && <div style={{ fontFamily: SERIF, fontStyle: "italic", fontSize: 27, color: "#E4DED0", marginTop: 8, textShadow: "0 2px 12px rgba(0,0,0,0.6)" }}>{sub}</div>}
+          </div>
+        </div>
       </div>
     );
   };
 
-// photo scrim + inner border
+// photo scrim (no border — full bleed)
 export const PhotoScrim: React.FC = () => (
-  <>
-    <div style={{ position: "absolute", inset: 0, background: "linear-gradient(0deg, rgba(20,18,15,0.80) 0%, rgba(20,18,15,0.12) 42%, rgba(20,18,15,0) 70%)" }} />
-    <div style={{ position: "absolute", inset: 40, border: "1px solid rgba(247,244,236,0.16)", pointerEvents: "none" }} />
-  </>
+  <div style={{ position: "absolute", inset: 0, background: "linear-gradient(0deg, rgba(20,18,15,0.82) 0%, rgba(20,18,15,0.10) 46%, rgba(20,18,15,0) 72%)" }} />
 );
 export const Vign: React.FC = () => null;
