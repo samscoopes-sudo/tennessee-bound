@@ -513,5 +513,45 @@
   "file": "plateau_winter.jpg",
   "kind": "photo",
   "credit": "Unknown / Public domain \u2014 Wikimedia Commons"
+ },
+ "intro_suburb": {
+  "file": "intro_suburb.jpg",
+  "kind": "photo",
+  "credit": "Nathan Metcalf / CC BY-SA 4.0 \u2014 Wikimedia Commons"
+ },
+ "tn_suburb_street": {
+  "file": "tn_suburb_street.jpg",
+  "kind": "photo",
+  "credit": "Nathan Metcalf / CC BY-SA 4.0 \u2014 Wikimedia Commons"
+ },
+ "broll_05": {
+  "file": "broll_05.jpg",
+  "kind": "photo",
+  "credit": "Brian Stansberry / CC BY 4.0 \u2014 Wikimedia Commons"
+ },
+ "broll_32": {
+  "file": "broll_32.jpg",
+  "kind": "photo",
+  "credit": "JS Nature Photos / CC BY-SA 3.0 \u2014 Wikimedia Commons"
+ },
+ "broll_06": {
+  "file": "broll_06.jpg",
+  "kind": "photo",
+  "credit": "@True Capture Studios Courtesy the Open Space Institute; source page states \"Media Usage Rights/License: Public Domain\" / Public domain \u2014 Wikimedia Commons"
+ },
+ "broll_36": {
+  "file": "broll_36.jpg",
+  "kind": "photo",
+  "credit": "Rebekah Ewing; United States Fish and Wildlife Service source page states \"Media Usage Rights/License\n\nPublic Domain.\" / Public domain \u2014 Wikimedia Commons"
+ },
+ "rural_hospital_tn": {
+  "file": "rural_hospital_tn.jpg",
+  "kind": "photo",
+  "credit": "HabeshaKid / CC BY-SA 4.0 \u2014 Wikimedia Commons"
+ },
+ "clarksville_traffic": {
+  "file": "clarksville_traffic.jpg",
+  "kind": "photo",
+  "credit": "Lewis Hine / Public domain \u2014 Wikimedia Commons"
  }
 }

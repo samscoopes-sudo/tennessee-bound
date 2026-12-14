@@ -797,5 +797,17 @@
   "artist": "Unknown",
   "license": "Public domain",
   "descurl": "https://commons.wikimedia.org/wiki/File:Land_ocean_ice_cloud_hires.jpg"
+ },
+ "rural_hospital_tn": {
+  "title": "File:CCHS Sign.jpg",
+  "artist": "HabeshaKid",
+  "license": "CC BY-SA 4.0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:CCHS_Sign.jpg"
+ },
+ "clarksville_traffic": {
+  "title": "File:\"Water boy and two workers on the roadway to Norris Dam site.\" - NARA - 532704.jpg",
+  "artist": "Lewis Hine",
+  "license": "Public domain",
+  "descurl": "https://commons.wikimedia.org/wiki/File:%22Water_boy_and_two_workers_on_the_roadway_to_Norris_Dam_site.%22_-_NARA_-_532704.jpg"
  }
 }
