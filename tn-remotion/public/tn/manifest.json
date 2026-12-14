@@ -453,5 +453,65 @@
   "file": "broll_01.jpg",
   "kind": "photo",
   "credit": "Lewis Hine / Public domain \u2014 Wikimedia Commons"
+ },
+ "memphis_neighborhood": {
+  "file": "memphis_neighborhood.jpg",
+  "kind": "photo",
+  "credit": "Thomas R Machnitzki (http://nutbush.machnitzki.com) / Public domain \u2014 Wikimedia Commons"
+ },
+ "gatlinburg_cabins": {
+  "file": "gatlinburg_cabins.jpg",
+  "kind": "photo",
+  "credit": "No machine-readable author provided. Blinutne assumed (based on copyright claims). / CC BY-SA 3.0 \u2014 Wikimedia Commons"
+ },
+ "gatlinburg_crowd": {
+  "file": "gatlinburg_crowd.jpg",
+  "kind": "photo",
+  "credit": "APK / CC BY 4.0 \u2014 Wikimedia Commons"
+ },
+ "fort_campbell": {
+  "file": "fort_campbell.jpg",
+  "kind": "photo",
+  "credit": "David Dugan / CC BY-SA 3.0 \u2014 Wikimedia Commons"
+ },
+ "linden_courthouse": {
+  "file": "linden_courthouse.jpg",
+  "kind": "photo",
+  "credit": "Nfutvol / CC BY-SA 3.0 \u2014 Wikimedia Commons"
+ },
+ "perry_county_road": {
+  "file": "perry_county_road.jpg",
+  "kind": "photo",
+  "credit": "Nfutvol / CC BY-SA 4.0 \u2014 Wikimedia Commons"
+ },
+ "nashville_broadway": {
+  "file": "nashville_broadway.jpg",
+  "kind": "photo",
+  "credit": "RL0919 / CC BY-SA 4.0 \u2014 Wikimedia Commons"
+ },
+ "unicoi_county": {
+  "file": "unicoi_county.jpg",
+  "kind": "photo",
+  "credit": "Brian Stansberry / CC BY 3.0 \u2014 Wikimedia Commons"
+ },
+ "unicoi_mountains_fog": {
+  "file": "unicoi_mountains_fog.jpg",
+  "kind": "photo",
+  "credit": "Jason Riedy from East Point, GA, USA / CC BY 2.0 \u2014 Wikimedia Commons"
+ },
+ "cumberland_plateau_cookeville": {
+  "file": "cumberland_plateau_cookeville.jpg",
+  "kind": "photo",
+  "credit": "Ttuflyers / Public domain \u2014 Wikimedia Commons"
+ },
+ "cumberland_plateau": {
+  "file": "cumberland_plateau.jpg",
+  "kind": "photo",
+  "credit": "Brian Stansberry / CC BY 3.0 \u2014 Wikimedia Commons"
+ },
+ "plateau_winter": {
+  "file": "plateau_winter.jpg",
+  "kind": "photo",
+  "credit": "Unknown / Public domain \u2014 Wikimedia Commons"
  }
 }

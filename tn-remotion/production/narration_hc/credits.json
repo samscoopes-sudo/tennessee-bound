@@ -761,5 +761,41 @@
   "artist": "Storrs & Harrison Co;\n\nHenry G. Gilbert Nursery and Seed Trade Catalog Collection",
   "license": "No restrictions",
   "descurl": "https://commons.wikimedia.org/wiki/File:Spring_1899_(1899)_(20530281166).jpg"
+ },
+ "memphis_neighborhood": {
+  "title": "File:Memphis national cemetery.jpg",
+  "artist": "Thomas R Machnitzki (http://nutbush.machnitzki.com)",
+  "license": "Public domain",
+  "descurl": "https://commons.wikimedia.org/wiki/File:Memphis_national_cemetery.jpg"
+ },
+ "gatlinburg_cabins": {
+  "title": "File:Downtown Gatlinburg From Aquarium.JPG",
+  "artist": "No machine-readable author provided. Blinutne assumed (based on copyright claims).",
+  "license": "CC BY-SA 3.0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:Downtown_Gatlinburg_From_Aquarium.JPG"
+ },
+ "gatlinburg_crowd": {
+  "title": "File:Gatlinburg, Tennessee, viewed from the Gatlinburg SkyPark - 3.jpg",
+  "artist": "APK",
+  "license": "CC BY 4.0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:Gatlinburg,_Tennessee,_viewed_from_the_Gatlinburg_SkyPark_-_3.jpg"
+ },
+ "fort_campbell": {
+  "title": "File:15-19-158, view from clingmans dome - panoramio.jpg",
+  "artist": "David Dugan",
+  "license": "CC BY-SA 3.0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:15-19-158,_view_from_clingmans_dome_-_panoramio.jpg"
+ },
+ "unicoi_county": {
+  "title": "File:Appalachian-trail-big-bald-tnnc1.jpg",
+  "artist": "Brian Stansberry",
+  "license": "CC BY 3.0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:Appalachian-trail-big-bald-tnnc1.jpg"
+ },
+ "plateau_winter": {
+  "title": "File:Land ocean ice cloud hires.jpg",
+  "artist": "Unknown",
+  "license": "Public domain",
+  "descurl": "https://commons.wikimedia.org/wiki/File:Land_ocean_ice_cloud_hires.jpg"
  }
 }
