@@ -1,7 +1,7 @@
 {
  "fps": 30,
- "total_s": 1475.664,
- "count": 300,
+ "total_s": 1475.667,
+ "count": 293,
  "scenes": [
   {
    "type": "PHOTO",
@@ -17,7 +17,7 @@
    "type": "PHOTO",
    "src": "broll_69",
    "search": "Tennessee main street downtown",
-   "durF": 128,
+   "durF": 153,
    "id": "s001",
    "_t": 4.23,
    "_sec": "intro"
@@ -26,8 +26,8 @@
    "type": "PHOTO",
    "src": "cookeville_courthouse",
    "id": "s002",
-   "durF": 67,
-   "_t": 8.49,
+   "durF": 75,
+   "_t": 9.33,
    "_sec": "intro"
   },
   {
@@ -40,8 +40,8 @@
     "tag": "SOLD"
    },
    "id": "s003",
-   "durF": 34,
-   "_t": 10.72,
+   "durF": 90,
+   "_t": 11.83,
    "_sec": "intro"
   },
   {
@@ -58,10 +58,10 @@
     }
    ],
    "route": null,
-   "note": "bought outright \u2014 no mortgage",
+   "note": "bought outright — no mortgage",
    "id": "s004",
    "durF": 122,
-   "_t": 11.86,
+   "_t": 14.83,
    "_sec": "intro"
   },
   {
@@ -69,8 +69,8 @@
    "src": "tennessee_countryside",
    "cap": "Middle Tennessee",
    "id": "s005",
-   "durF": 35,
-   "_t": 15.92,
+   "durF": 75,
+   "_t": 18.9,
    "_sec": "intro"
   },
   {
@@ -79,7 +79,7 @@
    "accent": "#C0282D",
    "id": "s006",
    "durF": 136,
-   "_t": 17.09,
+   "_t": 21.4,
    "_sec": "intro"
   },
   {
@@ -88,7 +88,7 @@
    "search": "Tennessee mountains",
    "durF": 137,
    "id": "s007",
-   "_t": 21.62,
+   "_t": 25.93,
    "_sec": "intro"
   },
   {
@@ -104,7 +104,7 @@
    },
    "id": "s008",
    "durF": 139,
-   "_t": 26.19,
+   "_t": 30.5,
    "_sec": "intro"
   },
   {
@@ -119,7 +119,7 @@
    "meta": "posted in a retirement forum",
    "id": "s009",
    "durF": 264,
-   "_t": 30.82,
+   "_t": 35.13,
    "_sec": "intro"
   },
   {
@@ -128,7 +128,7 @@
    "cap": "Hundreds of replies. Same story.",
    "id": "s010",
    "durF": 155,
-   "_t": 39.62,
+   "_t": 43.93,
    "_sec": "intro"
   },
   {
@@ -137,7 +137,7 @@
    "hi": "It was how many people said the same thing.",
    "id": "s011",
    "durF": 133,
-   "_t": 44.82,
+   "_t": 49.1,
    "_sec": "intro"
   },
   {
@@ -146,7 +146,7 @@
    "search": "Tennessee forest trees",
    "durF": 134,
    "id": "s012",
-   "_t": 49.25,
+   "_t": 53.53,
    "_sec": "intro"
   },
   {
@@ -157,8 +157,8 @@
    "accent": "#C0282D",
    "data": {},
    "id": "s013",
-   "durF": 71,
-   "_t": 53.72,
+   "durF": 90,
+   "_t": 58.0,
    "_sec": "intro"
   },
   {
@@ -172,16 +172,16 @@
    },
    "id": "s014",
    "durF": 126,
-   "_t": 56.08,
+   "_t": 61.0,
    "_sec": "intro"
   },
   {
    "type": "PHOTO",
    "src": "broll_70",
    "search": "Tennessee historic building",
-   "durF": 127,
+   "durF": 157,
    "id": "s015",
-   "_t": 60.28,
+   "_t": 65.2,
    "_sec": "intro"
   },
   {
@@ -191,7 +191,7 @@
    "sub": "and the one crack in each good deal",
    "id": "s016",
    "durF": 178,
-   "_t": 64.5,
+   "_t": 70.43,
    "_sec": "intro"
   },
   {
@@ -234,7 +234,7 @@
    "note": null,
    "id": "s017",
    "durF": 51,
-   "_t": 70.42,
+   "_t": 76.37,
    "_sec": "intro"
   },
   {
@@ -242,8 +242,8 @@
    "src": "tennessee_mountains_fall",
    "cap": "Some are beautiful",
    "id": "s018",
-   "durF": 53,
-   "_t": 72.12,
+   "durF": 75,
+   "_t": 78.07,
    "_sec": "intro"
   },
   {
@@ -251,8 +251,8 @@
    "src": "tennessee_farm",
    "cap": "Some are genuinely affordable",
    "id": "s019",
-   "durF": 74,
-   "_t": 73.9,
+   "durF": 75,
+   "_t": 80.57,
    "_sec": "intro"
   },
   {
@@ -261,7 +261,7 @@
    "hi": "But each has a crack that hits retirees hardest.",
    "id": "s020",
    "durF": 219,
-   "_t": 76.38,
+   "_t": 83.07,
    "_sec": "intro"
   },
   {
@@ -270,16 +270,16 @@
    "search": "Tennessee lake",
    "durF": 219,
    "id": "s021",
-   "_t": 83.68,
+   "_t": 90.37,
    "_sec": "intro"
   },
   {
    "type": "PHOTO",
    "src": "tennessee_capitol",
-   "cap": "First \u2014 to be fair",
+   "cap": "First — to be fair",
    "id": "s022",
    "durF": 144,
-   "_t": 90.95,
+   "_t": 97.67,
    "_sec": "intro"
   },
   {
@@ -288,7 +288,7 @@
    "search": "Tennessee landscape scenery",
    "durF": 144,
    "id": "s023",
-   "_t": 95.75,
+   "_t": 102.47,
    "_sec": "intro"
   },
   {
@@ -303,7 +303,7 @@
    "cross": false,
    "id": "s024",
    "durF": 182,
-   "_t": 100.57,
+   "_t": 107.27,
    "_sec": "intro"
   },
   {
@@ -312,7 +312,7 @@
    "search": "Tennessee historic building",
    "durF": 183,
    "id": "s025",
-   "_t": 106.64,
+   "_t": 113.33,
    "_sec": "intro"
   },
   {
@@ -324,7 +324,7 @@
    "data": {},
    "id": "s026",
    "durF": 169,
-   "_t": 112.72,
+   "_t": 119.43,
    "_sec": "intro"
   },
   {
@@ -333,7 +333,7 @@
    "search": "Tennessee small town street",
    "durF": 170,
    "id": "s027",
-   "_t": 118.35,
+   "_t": 125.07,
    "_sec": "intro"
   },
   {
@@ -344,8 +344,8 @@
    "accent": "#C0282D",
    "data": {},
    "id": "s028",
-   "durF": 48,
-   "_t": 124.02,
+   "durF": 90,
+   "_t": 130.73,
    "_sec": "intro"
   },
   {
@@ -356,7 +356,7 @@
    "region": "West Tennessee",
    "id": "s029",
    "durF": 28,
-   "_t": 125.63,
+   "_t": 133.73,
    "_sec": "1. Memphis"
   },
   {
@@ -366,7 +366,7 @@
    "hi": "It starts with crime",
    "id": "s030",
    "durF": 198,
-   "_t": 126.56,
+   "_t": 134.67,
    "_sec": "1. Memphis"
   },
   {
@@ -374,7 +374,7 @@
    "src": "memphis_downtown",
    "id": "s031",
    "durF": 206,
-   "_t": 133.18,
+   "_t": 141.27,
    "_sec": "1. Memphis"
   },
   {
@@ -383,7 +383,7 @@
    "hi": "The crime numbers are more extreme than people know.",
    "id": "s032",
    "durF": 213,
-   "_t": 140.04,
+   "_t": 148.13,
    "_sec": "1. Memphis"
   },
   {
@@ -392,21 +392,21 @@
    "search": "Tennessee county courthouse",
    "durF": 214,
    "id": "s033",
-   "_t": 147.14,
+   "_t": 155.23,
    "_sec": "1. Memphis"
   },
   {
    "type": "STAT",
    "value": 2500,
    "label": "Memphis violent crime",
-   "sub": "per 100,000 \u2014 highest of any major U.S. city",
+   "sub": "per 100,000 — highest of any major U.S. city",
    "prefix": "",
    "suffix": "",
    "decimals": 0,
    "color": "#C0282D",
    "id": "s034",
    "durF": 64,
-   "_t": 154.26,
+   "_t": 162.37,
    "_sec": "1. Memphis"
   },
   {
@@ -414,7 +414,7 @@
    "src": "memphis_bridge",
    "id": "s035",
    "durF": 129,
-   "_t": 156.39,
+   "_t": 164.5,
    "_sec": "1. Memphis"
   },
   {
@@ -428,7 +428,7 @@
    "color": "#C0282D",
    "id": "s036",
    "durF": 149,
-   "_t": 160.71,
+   "_t": 168.8,
    "_sec": "1. Memphis"
   },
   {
@@ -437,7 +437,7 @@
    "search": "Tennessee highway interstate",
    "durF": 149,
    "id": "s037",
-   "_t": 165.68,
+   "_t": 173.77,
    "_sec": "1. Memphis"
   },
   {
@@ -457,14 +457,14 @@
    ],
    "unit": "",
    "id": "s038",
-   "durF": 42,
-   "_t": 170.64,
+   "durF": 60,
+   "_t": 178.73,
    "_sec": "1. Memphis"
   },
   {
    "type": "MGFX",
    "motif": "headline",
-   "title": "September 2025 \u2014 National Guard deployed",
+   "title": "September 2025 — National Guard deployed",
    "sub": null,
    "accent": "#C0282D",
    "data": {
@@ -474,8 +474,8 @@
     "lines": 3
    },
    "id": "s039",
-   "durF": 44,
-   "_t": 172.02,
+   "durF": 90,
+   "_t": 180.73,
    "_sec": "1. Memphis"
   },
   {
@@ -484,7 +484,7 @@
    "accent": "#C0282D",
    "id": "s040",
    "durF": 153,
-   "_t": 173.48,
+   "_t": 183.73,
    "_sec": "1. Memphis"
   },
   {
@@ -501,10 +501,10 @@
     }
    ],
    "route": null,
-   "note": "sales tax 9.75% \u2014 the state max",
+   "note": "sales tax 9.75% — the state max",
    "id": "s041",
    "durF": 219,
-   "_t": 178.61,
+   "_t": 188.83,
    "_sec": "1. Memphis"
   },
   {
@@ -518,7 +518,7 @@
    "color": "#C0282D",
    "id": "s042",
    "durF": 75,
-   "_t": 185.9,
+   "_t": 196.13,
    "_sec": "1. Memphis"
   },
   {
@@ -532,7 +532,7 @@
    "color": "#C0282D",
    "id": "s043",
    "durF": 158,
-   "_t": 188.41,
+   "_t": 198.63,
    "_sec": "1. Memphis"
   },
   {
@@ -541,16 +541,7 @@
    "search": "Tennessee river water",
    "durF": 159,
    "id": "s044",
-   "_t": 193.68,
-   "_sec": "1. Memphis"
-  },
-  {
-   "type": "PHOTO",
-   "src": "broll_04",
-   "search": "Tennessee river water",
-   "durF": 158,
-   "id": "s045",
-   "_t": 198.98,
+   "_t": 203.9,
    "_sec": "1. Memphis"
   },
   {
@@ -558,17 +549,17 @@
    "src": "broll_45",
    "search": "Tennessee farm field",
    "durF": 159,
-   "id": "s046",
-   "_t": 204.25,
+   "id": "s045",
+   "_t": 209.2,
    "_sec": "1. Memphis"
   },
   {
    "type": "PHOTO",
    "src": "memphis_neighborhood",
-   "cap": "Low home prices \u2014 hidden costs",
-   "id": "s047",
+   "cap": "Low home prices — hidden costs",
+   "id": "s046",
    "durF": 218,
-   "_t": 209.54,
+   "_t": 214.5,
    "_sec": "1. Memphis"
   },
   {
@@ -576,26 +567,26 @@
    "src": "broll_12",
    "search": "Tennessee sunset sky",
    "durF": 218,
-   "id": "s048",
-   "_t": 216.81,
+   "id": "s047",
+   "_t": 221.77,
    "_sec": "1. Memphis"
   },
   {
    "type": "PHOTO",
    "src": "beale_street",
    "cap": "Beale Street",
-   "id": "s049",
+   "id": "s048",
    "durF": 118,
-   "_t": 224.07,
+   "_t": 229.03,
    "_sec": "1. Memphis"
   },
   {
    "type": "PHOTO",
    "src": "memphis_trees",
    "hi": "And an allergy problem nobody mentions.",
-   "id": "s050",
+   "id": "s049",
    "durF": 177,
-   "_t": 228.01,
+   "_t": 232.97,
    "_sec": "1. Memphis"
   },
   {
@@ -603,8 +594,8 @@
    "src": "broll_33",
    "search": "Tennessee rolling hills",
    "durF": 177,
-   "id": "s051",
-   "_t": 233.91,
+   "id": "s050",
+   "_t": 238.87,
    "_sec": "1. Memphis"
   },
   {
@@ -614,9 +605,9 @@
    "sub": "AAFA 2025",
    "accent": "#C0282D",
    "data": {},
-   "id": "s052",
+   "id": "s051",
    "durF": 176,
-   "_t": 239.81,
+   "_t": 244.77,
    "_sec": "1. Memphis"
   },
   {
@@ -624,49 +615,49 @@
    "src": "broll_34",
    "search": "Tennessee county courthouse",
    "durF": 176,
-   "id": "s053",
-   "_t": 245.68,
+   "id": "s052",
+   "_t": 250.63,
    "_sec": "1. Memphis"
   },
   {
    "type": "PHOTO",
    "src": "mississippi_river_memphis",
    "cap": "The Mississippi valley traps pollen",
-   "id": "s054",
+   "id": "s053",
    "durF": 132,
-   "_t": 251.53,
+   "_t": 256.5,
    "_sec": "1. Memphis"
   },
   {
    "type": "MGFX",
    "motif": "calendar",
-   "title": "Cedar in February \u2014 pollen into November",
+   "title": "Cedar in February — pollen into November",
    "sub": null,
    "accent": "#C0282D",
    "data": {
-    "month": "FEB\u2013NOV",
+    "month": "FEB–NOV",
     "mark": 1
    },
-   "id": "s055",
+   "id": "s054",
    "durF": 240,
-   "_t": 255.94,
+   "_t": 260.9,
    "_sec": "1. Memphis"
   },
   {
    "type": "PHOTO",
    "src": "memphis_park",
-   "id": "s056",
+   "id": "s055",
    "durF": 198,
-   "_t": 263.92,
+   "_t": 268.9,
    "_sec": "1. Memphis"
   },
   {
    "type": "PHOTO",
    "src": "tn_spring_bloom",
    "hi": "For sensitive lungs, it only gets worse.",
-   "id": "s057",
+   "id": "s056",
    "durF": 185,
-   "_t": 270.53,
+   "_t": 275.5,
    "_sec": "1. Memphis"
   },
   {
@@ -675,65 +666,65 @@
    "town": "Jellico",
    "county": "Campbell",
    "region": "Kentucky line",
-   "id": "s058",
+   "id": "s057",
    "durF": 29,
-   "_t": 276.71,
+   "_t": 281.67,
    "_sec": "2. Jellico"
   },
   {
    "type": "PHOTO",
    "src": "jellico_i75",
-   "cap": "Jellico \u2014 on I-75",
+   "cap": "Jellico — on I-75",
    "hi": "Right on the state line",
-   "id": "s059",
+   "id": "s058",
    "durF": 142,
-   "_t": 277.67,
+   "_t": 282.63,
    "_sec": "2. Jellico"
   },
   {
    "type": "PHOTO",
    "src": "campbell_county",
    "cap": "Campbell County",
-   "id": "s060",
+   "id": "s059",
    "durF": 170,
-   "_t": 282.41,
+   "_t": 287.37,
    "_sec": "2. Jellico"
   },
   {
    "type": "MGFX",
    "motif": "hospital",
-   "title": "Jellico Community Hospital \u2014 open for decades",
+   "title": "Jellico Community Hospital — open for decades",
    "sub": null,
    "accent": "#C0282D",
    "data": {
     "flatline": false
    },
-   "id": "s061",
-   "durF": 55,
-   "_t": 288.06,
+   "id": "s060",
+   "durF": 90,
+   "_t": 293.03,
    "_sec": "2. Jellico"
   },
   {
    "type": "PHOTO",
    "src": "rural_hospital_tn",
    "cap": "ER, inpatient beds, the basics",
-   "id": "s062",
+   "id": "s061",
    "durF": 150,
-   "_t": 289.9,
+   "_t": 296.03,
    "_sec": "2. Jellico"
   },
   {
    "type": "MGFX",
    "motif": "hospital",
-   "title": "March 2024 \u2014 the doors locked",
+   "title": "March 2024 — the doors locked",
    "sub": "a critical-access hospital, gone",
    "accent": "#C0282D",
    "data": {
     "flatline": true
    },
-   "id": "s063",
+   "id": "s062",
    "durF": 144,
-   "_t": 294.91,
+   "_t": 301.03,
    "_sec": "2. Jellico"
   },
   {
@@ -745,9 +736,9 @@
    "suffix": "",
    "decimals": 0,
    "color": "#C0282D",
-   "id": "s064",
+   "id": "s063",
    "durF": 168,
-   "_t": 299.71,
+   "_t": 305.83,
    "_sec": "2. Jellico"
   },
   {
@@ -768,18 +759,18 @@
    ],
    "route": null,
    "note": "90th of 95 counties in health",
-   "id": "s065",
+   "id": "s064",
    "durF": 38,
-   "_t": 305.29,
+   "_t": 311.43,
    "_sec": "2. Jellico"
   },
   {
    "type": "PHOTO",
    "src": "lafollette_tn",
    "cap": "Nearest hospital: 30 min south",
-   "id": "s066",
+   "id": "s065",
    "durF": 152,
-   "_t": 306.58,
+   "_t": 312.7,
    "_sec": "2. Jellico"
   },
   {
@@ -789,9 +780,9 @@
    "sub": null,
    "accent": "#C0282D",
    "data": {},
-   "id": "s067",
+   "id": "s066",
    "durF": 212,
-   "_t": 311.64,
+   "_t": 317.77,
    "_sec": "2. Jellico"
   },
   {
@@ -799,8 +790,8 @@
    "src": "broll_15",
    "search": "Tennessee highway interstate",
    "durF": 212,
-   "id": "s068",
-   "_t": 318.71,
+   "id": "s067",
+   "_t": 324.83,
    "_sec": "2. Jellico"
   },
   {
@@ -808,12 +799,12 @@
    "count": 21,
    "eye": "Counties with no hospital at all",
    "total": null,
-   "glyph": "\u25ae",
+   "glyph": "▮",
    "color": "#C0282D",
-   "label": "Twenty-one Tennessee counties \u2014 not one hospital.",
-   "id": "s069",
-   "durF": 58,
-   "_t": 325.76,
+   "label": "Twenty-one Tennessee counties — not one hospital.",
+   "id": "s068",
+   "durF": 60,
+   "_t": 331.9,
    "_sec": "2. Jellico"
   },
   {
@@ -829,9 +820,9 @@
    "highlightColor": "#C0282D",
    "pins": [],
    "note": "21 counties, no ER",
-   "id": "s070",
+   "id": "s069",
    "durF": 143,
-   "_t": 327.71,
+   "_t": 333.9,
    "_sec": "2. Jellico"
   },
   {
@@ -839,12 +830,12 @@
    "count": 12,
    "eye": "More closures in the pipeline",
    "total": null,
-   "glyph": "\u25ae",
+   "glyph": "▮",
    "color": "#C0282D",
    "label": "Twelve more rural hospitals at immediate risk.",
-   "id": "s071",
+   "id": "s070",
    "durF": 153,
-   "_t": 332.48,
+   "_t": 338.67,
    "_sec": "2. Jellico"
   },
   {
@@ -852,26 +843,26 @@
    "src": "broll_51",
    "search": "Tennessee lake",
    "durF": 154,
-   "id": "s072",
-   "_t": 337.58,
+   "id": "s071",
+   "_t": 343.77,
    "_sec": "2. Jellico"
   },
   {
    "type": "PHOTO",
    "src": "cumberland_mountains",
    "cap": "Cheap land, gorgeous mountains",
-   "id": "s073",
+   "id": "s072",
    "durF": 171,
-   "_t": 342.7,
+   "_t": 348.9,
    "_sec": "2. Jellico"
   },
   {
    "type": "PHOTO",
    "src": "tn_ambulance",
    "hi": "A medical emergency means a long, uncertain ride.",
-   "id": "s074",
+   "id": "s073",
    "durF": 174,
-   "_t": 348.4,
+   "_t": 354.6,
    "_sec": "2. Jellico"
   },
   {
@@ -879,17 +870,8 @@
    "src": "broll_36",
    "search": "Tennessee creek stream",
    "durF": 174,
-   "id": "s075",
-   "_t": 354.2,
-   "_sec": "2. Jellico"
-  },
-  {
-   "type": "PHOTO",
-   "src": "broll_02",
-   "search": "Tennessee small town street",
-   "durF": 174,
-   "id": "s076",
-   "_t": 360.0,
+   "id": "s074",
+   "_t": 360.4,
    "_sec": "2. Jellico"
   },
   {
@@ -897,8 +879,8 @@
    "src": "broll_35",
    "search": "Tennessee highway interstate",
    "durF": 175,
-   "id": "s077",
-   "_t": 365.8,
+   "id": "s075",
+   "_t": 366.2,
    "_sec": "2. Jellico"
   },
   {
@@ -907,9 +889,9 @@
    "town": "Gatlinburg",
    "county": "Sevier",
    "region": "Great Smoky Mtns",
-   "id": "s078",
+   "id": "s076",
    "durF": 35,
-   "_t": 371.64,
+   "_t": 372.03,
    "_sec": "3. Gatlinburg / Pigeon Forge"
   },
   {
@@ -917,17 +899,17 @@
    "src": "gatlinburg_parkway",
    "cap": "Gatlinburg",
    "hi": "They think vacation",
-   "id": "s079",
+   "id": "s077",
    "durF": 95,
-   "_t": 372.79,
+   "_t": 373.2,
    "_sec": "3. Gatlinburg / Pigeon Forge"
   },
   {
    "type": "PHOTO",
    "src": "gatlinburg_overlook",
-   "id": "s080",
+   "id": "s078",
    "durF": 178,
-   "_t": 375.96,
+   "_t": 376.37,
    "_sec": "3. Gatlinburg / Pigeon Forge"
   },
   {
@@ -943,18 +925,18 @@
     "label": "visitors a year",
     "color": "#C0282D"
    },
-   "id": "s081",
+   "id": "s079",
    "durF": 145,
-   "_t": 381.91,
+   "_t": 382.3,
    "_sec": "3. Gatlinburg / Pigeon Forge"
   },
   {
    "type": "PHOTO",
    "src": "smoky_mountains",
    "cap": "Calibrated for tourism, not residents",
-   "id": "s082",
+   "id": "s080",
    "durF": 161,
-   "_t": 386.72,
+   "_t": 387.13,
    "_sec": "3. Gatlinburg / Pigeon Forge"
   },
   {
@@ -962,20 +944,20 @@
    "src": "broll_43",
    "search": "Tennessee mountains",
    "durF": 161,
-   "id": "s083",
-   "_t": 392.09,
+   "id": "s081",
+   "_t": 392.5,
    "_sec": "3. Gatlinburg / Pigeon Forge"
   },
   {
    "type": "MGFX",
    "motif": "fire",
    "title": "The 2016 wildfire",
-   "sub": "2,500+ structures lost \u00b7 14 lives",
+   "sub": "2,500+ structures lost · 14 lives",
    "accent": "#C0282D",
    "data": {},
-   "id": "s084",
+   "id": "s082",
    "durF": 187,
-   "_t": 397.48,
+   "_t": 397.87,
    "_sec": "3. Gatlinburg / Pigeon Forge"
   },
   {
@@ -983,17 +965,17 @@
    "src": "broll_26",
    "search": "Tennessee forest trees",
    "durF": 188,
-   "id": "s085",
-   "_t": 403.71,
+   "id": "s083",
+   "_t": 404.1,
    "_sec": "3. Gatlinburg / Pigeon Forge"
   },
   {
    "type": "PHOTO",
    "src": "gatlinburg_cabins",
    "cap": "A wildfire premium on every policy",
-   "id": "s086",
+   "id": "s084",
    "durF": 173,
-   "_t": 409.98,
+   "_t": 410.37,
    "_sec": "3. Gatlinburg / Pigeon Forge"
   },
   {
@@ -1005,9 +987,9 @@
    "suffix": "",
    "decimals": 0,
    "color": "#C0282D",
-   "id": "s087",
+   "id": "s085",
    "durF": 208,
-   "_t": 415.75,
+   "_t": 416.13,
    "_sec": "3. Gatlinburg / Pigeon Forge"
   },
   {
@@ -1017,9 +999,9 @@
    "sub": "peak-season Parkway traffic",
    "accent": "#C0282D",
    "data": {},
-   "id": "s088",
+   "id": "s086",
    "durF": 237,
-   "_t": 422.67,
+   "_t": 423.07,
    "_sec": "3. Gatlinburg / Pigeon Forge"
   },
   {
@@ -1027,26 +1009,26 @@
    "src": "broll_08",
    "search": "Tennessee barn countryside",
    "durF": 238,
-   "id": "s089",
-   "_t": 430.57,
+   "id": "s087",
+   "_t": 430.97,
    "_sec": "3. Gatlinburg / Pigeon Forge"
   },
   {
    "type": "PHOTO",
    "src": "pigeon_forge",
-   "cap": "Pigeon Forge \u2014 same problem, bigger",
-   "id": "s090",
+   "cap": "Pigeon Forge — same problem, bigger",
+   "id": "s088",
    "durF": 119,
-   "_t": 438.49,
+   "_t": 438.9,
    "_sec": "3. Gatlinburg / Pigeon Forge"
   },
   {
    "type": "PHOTO",
    "src": "sevierville_tn",
    "cap": "Nearest hospital: 20 winding minutes",
-   "id": "s091",
+   "id": "s089",
    "durF": 207,
-   "_t": 442.46,
+   "_t": 442.87,
    "_sec": "3. Gatlinburg / Pigeon Forge"
   },
   {
@@ -1056,29 +1038,29 @@
    "eye": "Sevier County sales tax",
    "min": 0,
    "unit": "%",
-   "label": "Already at Tennessee's ceiling \u2014 plus tourist prices.",
+   "label": "Already at Tennessee's ceiling — plus tourist prices.",
    "color": "#C0282D",
-   "id": "s092",
+   "id": "s090",
    "durF": 87,
-   "_t": 449.37,
+   "_t": 449.77,
    "_sec": "3. Gatlinburg / Pigeon Forge"
   },
   {
    "type": "PHOTO",
    "src": "gatlinburg_crowd",
-   "cap": "Living there \u2260 visiting",
-   "id": "s093",
+   "cap": "Living there ≠ visiting",
+   "id": "s091",
    "durF": 204,
-   "_t": 452.27,
+   "_t": 452.67,
    "_sec": "3. Gatlinburg / Pigeon Forge"
   },
   {
    "type": "PHOTO",
    "src": "gatlinburg_traffic",
    "hi": "The charm wears off in the hardware-store traffic.",
-   "id": "s094",
+   "id": "s092",
    "durF": 170,
-   "_t": 459.06,
+   "_t": 459.47,
    "_sec": "3. Gatlinburg / Pigeon Forge"
   },
   {
@@ -1086,17 +1068,8 @@
    "src": "broll_41",
    "search": "Tennessee rural road",
    "durF": 170,
-   "id": "s095",
-   "_t": 464.73,
-   "_sec": "3. Gatlinburg / Pigeon Forge"
-  },
-  {
-   "type": "PHOTO",
-   "src": "broll_03",
-   "search": "Tennessee mountains",
-   "durF": 170,
-   "id": "s096",
-   "_t": 470.39,
+   "id": "s093",
+   "_t": 465.13,
    "_sec": "3. Gatlinburg / Pigeon Forge"
   },
   {
@@ -1104,16 +1077,16 @@
    "src": "broll_40",
    "search": "Tennessee landscape scenery",
    "durF": 171,
-   "id": "s097",
-   "_t": 476.06,
+   "id": "s094",
+   "_t": 470.8,
    "_sec": "3. Gatlinburg / Pigeon Forge"
   },
   {
    "type": "PHOTO",
    "src": "smoky_mountains_road",
-   "id": "s098",
+   "id": "s095",
    "durF": 154,
-   "_t": 481.77,
+   "_t": 476.5,
    "_sec": "3. Gatlinburg / Pigeon Forge"
   },
   {
@@ -1121,17 +1094,8 @@
    "src": "broll_49",
    "search": "Tennessee main street downtown",
    "durF": 155,
-   "id": "s099",
-   "_t": 486.9,
-   "_sec": "3. Gatlinburg / Pigeon Forge"
-  },
-  {
-   "type": "PHOTO",
-   "src": "broll_05",
-   "search": "Tennessee farm field",
-   "durF": 154,
-   "id": "s100",
-   "_t": 492.07,
+   "id": "s096",
+   "_t": 481.63,
    "_sec": "3. Gatlinburg / Pigeon Forge"
   },
   {
@@ -1139,8 +1103,8 @@
    "src": "broll_50",
    "search": "Tennessee historic building",
    "durF": 155,
-   "id": "s101",
-   "_t": 497.2,
+   "id": "s097",
+   "_t": 486.8,
    "_sec": "3. Gatlinburg / Pigeon Forge"
   },
   {
@@ -1149,9 +1113,9 @@
    "town": "Clarksville",
    "county": "Montgomery",
    "region": "near Fort Campbell",
-   "id": "s102",
+   "id": "s098",
    "durF": 29,
-   "_t": 502.37,
+   "_t": 491.97,
    "_sec": "4. Clarksville"
   },
   {
@@ -1159,27 +1123,27 @@
    "src": "clarksville_downtown",
    "cap": "Clarksville",
    "hi": "On paper, a slam dunk",
-   "id": "s103",
+   "id": "s099",
    "durF": 124,
-   "_t": 503.32,
+   "_t": 492.93,
    "_sec": "4. Clarksville"
   },
   {
    "type": "PHOTO",
    "src": "clarksville_riverfront",
    "cap": "Affordable. Growing.",
-   "id": "s104",
-   "durF": 35,
-   "_t": 507.45,
+   "id": "s100",
+   "durF": 75,
+   "_t": 497.07,
    "_sec": "4. Clarksville"
   },
   {
    "type": "PHOTO",
    "src": "fort_campbell",
    "cap": "Fort Campbell next door",
-   "id": "s105",
-   "durF": 31,
-   "_t": 508.63,
+   "id": "s101",
+   "durF": 75,
+   "_t": 499.57,
    "_sec": "4. Clarksville"
   },
   {
@@ -1189,23 +1153,23 @@
    "sub": null,
    "accent": "#C0282D",
    "data": {},
-   "id": "s106",
+   "id": "s102",
    "durF": 241,
-   "_t": 509.66,
+   "_t": 502.07,
    "_sec": "4. Clarksville"
   },
   {
    "type": "STAT",
    "value": 190000,
-   "label": "population \u2014 and climbing",
+   "label": "population — and climbing",
    "sub": "on pace to pass Chattanooga",
    "prefix": "",
    "suffix": "",
    "decimals": 0,
    "color": "#C0282D",
-   "id": "s107",
+   "id": "s103",
    "durF": 157,
-   "_t": 517.71,
+   "_t": 510.1,
    "_sec": "4. Clarksville"
   },
   {
@@ -1215,9 +1179,9 @@
    "sub": "new housing paused in some corridors",
    "accent": "#C0282D",
    "data": {},
-   "id": "s108",
+   "id": "s104",
    "durF": 147,
-   "_t": 522.94,
+   "_t": 515.33,
    "_sec": "4. Clarksville"
   },
   {
@@ -1225,17 +1189,17 @@
    "src": "broll_57",
    "search": "Tennessee state park",
    "durF": 148,
-   "id": "s109",
-   "_t": 527.84,
+   "id": "s105",
+   "_t": 520.23,
    "_sec": "4. Clarksville"
   },
   {
    "type": "PHOTO",
    "src": "clarksville_traffic",
    "cap": "Traffic locals compare to Nashville",
-   "id": "s110",
+   "id": "s106",
    "durF": 247,
-   "_t": 532.76,
+   "_t": 525.17,
    "_sec": "4. Clarksville"
   },
   {
@@ -1245,18 +1209,18 @@
    "sub": "built for half this size",
    "accent": "#C0282D",
    "data": {},
-   "id": "s111",
+   "id": "s107",
    "durF": 125,
-   "_t": 541.0,
+   "_t": 533.4,
    "_sec": "4. Clarksville"
   },
   {
    "type": "PHOTO",
    "src": "broll_72",
    "search": "Tennessee sunset sky",
-   "durF": 126,
-   "id": "s112",
-   "_t": 545.17,
+   "durF": 156,
+   "id": "s108",
+   "_t": 537.57,
    "_sec": "4. Clarksville"
   },
   {
@@ -1268,29 +1232,29 @@
    "data": {
     "word": "9.75%"
    },
-   "id": "s113",
+   "id": "s109",
    "durF": 114,
-   "_t": 549.36,
+   "_t": 542.77,
    "_sec": "4. Clarksville"
   },
   {
    "type": "MGFX",
    "motif": "flood",
    "title": "April 2025 flooding",
-   "sub": "stormwater overwhelmed \u2014 state of emergency",
+   "sub": "stormwater overwhelmed — state of emergency",
    "accent": "#C0282D",
    "data": {},
-   "id": "s114",
+   "id": "s110",
    "durF": 234,
-   "_t": 553.17,
+   "_t": 546.57,
    "_sec": "4. Clarksville"
   },
   {
    "type": "PHOTO",
    "src": "cumberland_river_flood",
-   "id": "s115",
+   "id": "s111",
    "durF": 194,
-   "_t": 560.97,
+   "_t": 554.37,
    "_sec": "4. Clarksville"
   },
   {
@@ -1298,8 +1262,8 @@
    "src": "broll_20",
    "search": "Tennessee landscape scenery",
    "durF": 194,
-   "id": "s116",
-   "_t": 567.44,
+   "id": "s112",
+   "_t": 560.83,
    "_sec": "4. Clarksville"
   },
   {
@@ -1316,9 +1280,9 @@
     "Nashville"
    ],
    "note": "one of the state's most dangerous corridors",
-   "id": "s117",
+   "id": "s113",
    "durF": 232,
-   "_t": 573.89,
+   "_t": 567.3,
    "_sec": "4. Clarksville"
   },
   {
@@ -1326,17 +1290,17 @@
    "src": "broll_09",
    "search": "Tennessee main street downtown",
    "durF": 232,
-   "id": "s118",
-   "_t": 581.62,
+   "id": "s114",
+   "_t": 575.03,
    "_sec": "4. Clarksville"
   },
   {
    "type": "PHOTO",
    "src": "tn_construction",
    "hi": "Rising assessments. Endless construction.",
-   "id": "s119",
+   "id": "s115",
    "durF": 151,
-   "_t": 589.38,
+   "_t": 582.77,
    "_sec": "4. Clarksville"
   },
   {
@@ -1344,17 +1308,8 @@
    "src": "broll_53",
    "search": "Tennessee rolling hills",
    "durF": 151,
-   "id": "s120",
-   "_t": 594.41,
-   "_sec": "4. Clarksville"
-  },
-  {
-   "type": "PHOTO",
-   "src": "broll_06",
-   "search": "Tennessee forest trees",
-   "durF": 151,
-   "id": "s121",
-   "_t": 599.45,
+   "id": "s116",
+   "_t": 587.8,
    "_sec": "4. Clarksville"
   },
   {
@@ -1362,17 +1317,17 @@
    "src": "broll_52",
    "search": "Tennessee sunset sky",
    "durF": 152,
-   "id": "s122",
-   "_t": 604.48,
+   "id": "s117",
+   "_t": 592.83,
    "_sec": "4. Clarksville"
   },
   {
    "type": "PHOTO",
    "src": "clarksville_historic",
    "hi": "It was small-town fifteen years ago. Not now.",
-   "id": "s123",
-   "durF": 63,
-   "_t": 609.53,
+   "id": "s118",
+   "durF": 75,
+   "_t": 597.9,
    "_sec": "4. Clarksville"
   },
   {
@@ -1381,9 +1336,9 @@
    "town": "Linden",
    "county": "Perry",
    "region": "rural Middle TN",
-   "id": "s124",
+   "id": "s119",
    "durF": 24,
-   "_t": 611.62,
+   "_t": 600.4,
    "_sec": "5. Linden"
   },
   {
@@ -1391,9 +1346,9 @@
    "src": "perry_county_tn",
    "cap": "Perry County",
    "hi": "The rural heart",
-   "id": "s125",
+   "id": "s120",
    "durF": 147,
-   "_t": 612.44,
+   "_t": 601.2,
    "_sec": "5. Linden"
   },
   {
@@ -1405,32 +1360,32 @@
    "suffix": "",
    "decimals": 0,
    "color": "#C0282D",
-   "id": "s126",
+   "id": "s121",
    "durF": 111,
-   "_t": 617.35,
+   "_t": 606.1,
    "_sec": "5. Linden"
   },
   {
    "type": "PHOTO",
    "src": "tennessee_river_perry",
-   "cap": "Beautiful \u2014 and bare-boned",
-   "id": "s127",
+   "cap": "Beautiful — and bare-boned",
+   "id": "s122",
    "durF": 83,
-   "_t": 621.05,
+   "_t": 609.8,
    "_sec": "5. Linden"
   },
   {
    "type": "MGFX",
    "motif": "hospital",
-   "title": "Perry County Hospital closed \u2014 2020",
+   "title": "Perry County Hospital closed — 2020",
    "sub": "five years, no local ER",
    "accent": "#C0282D",
    "data": {
     "flatline": true
    },
-   "id": "s128",
+   "id": "s123",
    "durF": 99,
-   "_t": 623.81,
+   "_t": 612.57,
    "_sec": "5. Linden"
   },
   {
@@ -1443,18 +1398,18 @@
     "month": "SEPT",
     "mark": 15
    },
-   "id": "s129",
+   "id": "s124",
    "durF": 108,
-   "_t": 627.1,
+   "_t": 615.87,
    "_sec": "5. Linden"
   },
   {
    "type": "PHOTO",
    "src": "linden_courthouse",
    "cap": "Linden, Tennessee",
-   "id": "s130",
+   "id": "s125",
    "durF": 142,
-   "_t": 630.71,
+   "_t": 619.47,
    "_sec": "5. Linden"
   },
   {
@@ -1466,9 +1421,9 @@
    "suffix": "",
    "decimals": 0,
    "color": "#C0282D",
-   "id": "s131",
+   "id": "s126",
    "durF": 171,
-   "_t": 635.44,
+   "_t": 624.2,
    "_sec": "5. Linden"
   },
   {
@@ -1476,26 +1431,26 @@
    "src": "broll_39",
    "search": "Tennessee town square",
    "durF": 172,
-   "id": "s132",
-   "_t": 641.14,
+   "id": "s127",
+   "_t": 629.9,
    "_sec": "5. Linden"
   },
   {
    "type": "PHOTO",
    "src": "tennessee_cheap_house",
    "cap": "Cheap for a reason",
-   "id": "s133",
-   "durF": 56,
-   "_t": 646.88,
+   "id": "s128",
+   "durF": 75,
+   "_t": 635.63,
    "_sec": "5. Linden"
   },
   {
    "type": "PHOTO",
    "src": "tn_closed_store",
    "hi": "Not enough activity to keep the lights on.",
-   "id": "s134",
+   "id": "s129",
    "durF": 184,
-   "_t": 648.72,
+   "_t": 638.13,
    "_sec": "5. Linden"
   },
   {
@@ -1503,16 +1458,16 @@
    "src": "broll_29",
    "search": "Tennessee main street downtown",
    "durF": 184,
-   "id": "s135",
-   "_t": 654.85,
+   "id": "s130",
+   "_t": 644.27,
    "_sec": "5. Linden"
   },
   {
    "type": "PHOTO",
    "src": "perry_county_road",
-   "id": "s136",
+   "id": "s131",
    "durF": 157,
-   "_t": 661.0,
+   "_t": 650.4,
    "_sec": "5. Linden"
   },
   {
@@ -1520,8 +1475,8 @@
    "src": "broll_46",
    "search": "Tennessee forest trees",
    "durF": 158,
-   "id": "s137",
-   "_t": 666.23,
+   "id": "s132",
+   "_t": 655.63,
    "_sec": "5. Linden"
   },
   {
@@ -1531,9 +1486,9 @@
    "sub": null,
    "accent": "#C0282D",
    "data": {},
-   "id": "s138",
+   "id": "s133",
    "durF": 155,
-   "_t": 671.49,
+   "_t": 660.9,
    "_sec": "5. Linden"
   },
   {
@@ -1541,8 +1496,8 @@
    "src": "broll_47",
    "search": "Tennessee autumn foliage",
    "durF": 156,
-   "id": "s139",
-   "_t": 676.66,
+   "id": "s134",
+   "_t": 666.07,
    "_sec": "5. Linden"
   },
   {
@@ -1551,9 +1506,9 @@
    "town": "Nashville",
    "county": "Davidson",
    "region": "Middle Tennessee",
-   "id": "s140",
+   "id": "s135",
    "durF": 27,
-   "_t": 681.86,
+   "_t": 671.27,
    "_sec": "6. Nashville"
   },
   {
@@ -1561,27 +1516,27 @@
    "src": "nashville_skyline",
    "cap": "Nashville",
    "hi": "This one surprises people",
-   "id": "s141",
-   "durF": 65,
-   "_t": 682.78,
+   "id": "s136",
+   "durF": 75,
+   "_t": 672.17,
    "_sec": "6. Nashville"
   },
   {
    "type": "PHOTO",
    "src": "nashville_broadway",
    "cap": "Broadway",
-   "id": "s142",
-   "durF": 60,
-   "_t": 684.92,
+   "id": "s137",
+   "durF": 75,
+   "_t": 674.67,
    "_sec": "6. Nashville"
   },
   {
    "type": "KINETIC",
    "text": "Hospitals, culture, everything. So what's wrong?",
    "accent": "#C0282D",
-   "id": "s143",
+   "id": "s138",
    "durF": 178,
-   "_t": 686.92,
+   "_t": 677.17,
    "_sec": "6. Nashville"
   },
   {
@@ -1593,23 +1548,23 @@
    "suffix": "",
    "decimals": 0,
    "color": "#C0282D",
-   "id": "s144",
-   "durF": 51,
-   "_t": 692.87,
+   "id": "s139",
+   "durF": 60,
+   "_t": 683.1,
    "_sec": "6. Nashville"
   },
   {
    "type": "PHOTO",
    "src": "nashville_homes",
-   "cap": "9% above the state average \u2014 rising",
-   "id": "s145",
-   "durF": 29,
-   "_t": 694.57,
+   "cap": "9% above the state average — rising",
+   "id": "s140",
+   "durF": 75,
+   "_t": 685.1,
    "_sec": "6. Nashville"
   },
   {
    "type": "BARS",
-   "title": "Combined sales tax \u2014 among the nation's highest",
+   "title": "Combined sales tax — among the nation's highest",
    "bars": [
     {
      "label": "Davidson Co.",
@@ -1623,27 +1578,27 @@
     }
    ],
    "unit": "%",
-   "id": "s146",
+   "id": "s141",
    "durF": 196,
-   "_t": 695.55,
+   "_t": 687.6,
    "_sec": "6. Nashville"
   },
   {
    "type": "PHOTO",
    "src": "nashville_construction",
    "cap": "Top-dollar housing, near-max tax",
-   "id": "s147",
+   "id": "s142",
    "durF": 179,
-   "_t": 702.05,
+   "_t": 694.13,
    "_sec": "6. Nashville"
   },
   {
    "type": "PHOTO",
    "src": "nashville_condos",
    "hi": "It eats through equity fast.",
-   "id": "s148",
+   "id": "s143",
    "durF": 161,
-   "_t": 708.05,
+   "_t": 700.1,
    "_sec": "6. Nashville"
   },
   {
@@ -1652,19 +1607,19 @@
    "eye": "Reappraisal jump",
    "label": "peak rise",
    "color": "#C0282D",
-   "sub": "Some neighborhoods reassessed 30\u201340% higher.",
-   "id": "s149",
+   "sub": "Some neighborhoods reassessed 30–40% higher.",
+   "id": "s144",
    "durF": 220,
-   "_t": 713.4,
+   "_t": 705.47,
    "_sec": "6. Nashville"
   },
   {
    "type": "PHOTO",
    "src": "nashville_east",
    "cap": "Redeveloped out of reach",
-   "id": "s150",
+   "id": "s145",
    "durF": 141,
-   "_t": 720.74,
+   "_t": 712.8,
    "_sec": "6. Nashville"
   },
   {
@@ -1674,9 +1629,9 @@
    "sub": null,
    "accent": "#C0282D",
    "data": {},
-   "id": "s151",
+   "id": "s146",
    "durF": 139,
-   "_t": 725.44,
+   "_t": 717.5,
    "_sec": "6. Nashville"
   },
   {
@@ -1684,8 +1639,8 @@
    "src": "broll_62",
    "search": "Tennessee small town street",
    "durF": 140,
-   "id": "s152",
-   "_t": 730.07,
+   "id": "s147",
+   "_t": 722.13,
    "_sec": "6. Nashville"
   },
   {
@@ -1697,9 +1652,9 @@
    "data": {
     "caption": "the math no longer works"
    },
-   "id": "s153",
+   "id": "s148",
    "durF": 185,
-   "_t": 734.74,
+   "_t": 726.8,
    "_sec": "6. Nashville"
   },
   {
@@ -1707,16 +1662,16 @@
    "src": "broll_28",
    "search": "Tennessee barn countryside",
    "durF": 186,
-   "id": "s154",
-   "_t": 740.91,
+   "id": "s149",
+   "_t": 732.97,
    "_sec": "6. Nashville"
   },
   {
    "type": "PHOTO",
    "src": "nashville_street",
-   "id": "s155",
+   "id": "s150",
    "durF": 181,
-   "_t": 747.11,
+   "_t": 739.17,
    "_sec": "6. Nashville"
   },
   {
@@ -1724,8 +1679,8 @@
    "src": "broll_31",
    "search": "Tennessee lake",
    "durF": 182,
-   "id": "s156",
-   "_t": 753.14,
+   "id": "s151",
+   "_t": 745.2,
    "_sec": "6. Nashville"
   },
   {
@@ -1735,35 +1690,35 @@
    "sub": null,
    "accent": "#C0282D",
    "data": {},
-   "id": "s157",
+   "id": "s152",
    "durF": 121,
-   "_t": 759.18,
+   "_t": 751.27,
    "_sec": "6. Nashville"
   },
   {
    "type": "PHOTO",
    "src": "nashville_park",
-   "id": "s158",
+   "id": "s153",
    "durF": 155,
-   "_t": 763.24,
+   "_t": 755.3,
    "_sec": "6. Nashville"
   },
   {
    "type": "PHOTO",
    "src": "tn_suburb_street",
    "hi": "On a fixed income, no way to catch up.",
-   "id": "s159",
+   "id": "s154",
    "durF": 235,
-   "_t": 768.41,
+   "_t": 760.47,
    "_sec": "6. Nashville"
   },
   {
    "type": "PHOTO",
    "src": "nashville_bridge",
-   "cap": "Beautiful city \u2014 brutal math",
-   "id": "s160",
-   "durF": 65,
-   "_t": 776.22,
+   "cap": "Beautiful city — brutal math",
+   "id": "s155",
+   "durF": 75,
+   "_t": 768.3,
    "_sec": "6. Nashville"
   },
   {
@@ -1775,17 +1730,17 @@
    "suffix": "%",
    "decimals": 0,
    "color": "#C0282D",
-   "id": "s161",
-   "durF": 40,
-   "_t": 778.41,
+   "id": "s156",
+   "durF": 60,
+   "_t": 770.8,
    "_sec": "6. Nashville"
   },
   {
    "type": "PHOTO",
    "src": "nashville_capitol",
-   "id": "s162",
-   "durF": 53,
-   "_t": 779.75,
+   "id": "s157",
+   "durF": 75,
+   "_t": 772.8,
    "_sec": "6. Nashville"
   },
   {
@@ -1795,26 +1750,26 @@
    "sub": null,
    "accent": "#C0282D",
    "data": {},
-   "id": "s163",
+   "id": "s158",
    "durF": 208,
-   "_t": 781.51,
+   "_t": 775.3,
    "_sec": "6. Nashville"
   },
   {
    "type": "PHOTO",
    "src": "nashville_night",
-   "id": "s164",
+   "id": "s159",
    "durF": 245,
-   "_t": 788.43,
+   "_t": 782.23,
    "_sec": "6. Nashville"
   },
   {
    "type": "PHOTO",
    "src": "nashville_downtown2",
    "hi": "Locked-in budgets break.",
-   "id": "s165",
+   "id": "s160",
    "durF": 127,
-   "_t": 796.59,
+   "_t": 790.4,
    "_sec": "6. Nashville"
   },
   {
@@ -1823,9 +1778,9 @@
    "town": "Erwin",
    "county": "Unicoi",
    "region": "East TN mountains",
-   "id": "s166",
+   "id": "s161",
    "durF": 25,
-   "_t": 800.83,
+   "_t": 794.63,
    "_sec": "7. Erwin"
   },
   {
@@ -1833,23 +1788,23 @@
    "src": "unicoi_county",
    "cap": "Unicoi County",
    "hi": "Then the water came",
-   "id": "s167",
+   "id": "s162",
    "durF": 156,
-   "_t": 801.67,
+   "_t": 795.47,
    "_sec": "7. Erwin"
   },
   {
    "type": "PHOTO",
    "src": "erwin_tn",
-   "id": "s168",
+   "id": "s163",
    "durF": 214,
-   "_t": 806.87,
+   "_t": 800.67,
    "_sec": "7. Erwin"
   },
   {
    "type": "MGFX",
    "motif": "headline",
-   "title": "September 2024 \u2014 catastrophic flooding",
+   "title": "September 2024 — catastrophic flooding",
    "sub": null,
    "accent": "#C0282D",
    "data": {
@@ -1858,22 +1813,22 @@
     "dateline": "Unicoi County",
     "lines": 3
    },
-   "id": "s169",
-   "durF": 66,
-   "_t": 814.01,
+   "id": "s164",
+   "durF": 90,
+   "_t": 807.8,
    "_sec": "7. Erwin"
   },
   {
    "type": "PICTO",
    "count": 12,
-   "eye": "Lives lost \u2014 September 2024",
+   "eye": "Lives lost — September 2024",
    "total": null,
-   "glyph": "\u25a0",
+   "glyph": "■",
    "color": "#C0282D",
    "label": "Twelve, across Unicoi, Washington & Johnson.",
-   "id": "s170",
+   "id": "s165",
    "durF": 171,
-   "_t": 816.22,
+   "_t": 810.8,
    "_sec": "7. Erwin"
   },
   {
@@ -1883,18 +1838,18 @@
    "sub": "homes destroyed, roads gone",
    "accent": "#C0282D",
    "data": {},
-   "id": "s171",
-   "durF": 46,
-   "_t": 821.89,
+   "id": "s166",
+   "durF": 90,
+   "_t": 816.5,
    "_sec": "7. Erwin"
   },
   {
    "type": "PHOTO",
    "src": "nolichucky_river",
    "cap": "The Nolichucky, over its banks",
-   "id": "s172",
-   "durF": 46,
-   "_t": 823.42,
+   "id": "s167",
+   "durF": 75,
+   "_t": 819.5,
    "_sec": "7. Erwin"
   },
   {
@@ -1904,9 +1859,9 @@
    "sub": null,
    "accent": "#C0282D",
    "data": {},
-   "id": "s173",
+   "id": "s168",
    "durF": 167,
-   "_t": 824.97,
+   "_t": 822.0,
    "_sec": "7. Erwin"
   },
   {
@@ -1927,10 +1882,10 @@
     }
    ],
    "route": null,
-   "note": "Waverly 2021 \u2014 20 killed",
-   "id": "s174",
+   "note": "Waverly 2021 — 20 killed",
+   "id": "s169",
    "durF": 79,
-   "_t": 830.54,
+   "_t": 827.57,
    "_sec": "7. Erwin"
   },
   {
@@ -1938,12 +1893,12 @@
    "count": 49,
    "eye": "Federal disaster declarations since 2000",
    "total": null,
-   "glyph": "\u25ae",
+   "glyph": "▮",
    "color": "#C0282D",
-   "label": "49 declarations \u2014 38 of them major.",
-   "id": "s175",
+   "label": "49 declarations — 38 of them major.",
+   "id": "s170",
    "durF": 145,
-   "_t": 833.18,
+   "_t": 830.2,
    "_sec": "7. Erwin"
   },
   {
@@ -1951,8 +1906,8 @@
    "src": "broll_58",
    "search": "Tennessee valley",
    "durF": 146,
-   "id": "s176",
-   "_t": 838.01,
+   "id": "s171",
+   "_t": 835.03,
    "_sec": "7. Erwin"
   },
   {
@@ -1976,18 +1931,18 @@
    "unit": "",
    "prefix": "",
    "note": "From 380,000 today toward 500,000 by 2050.",
-   "id": "s177",
+   "id": "s172",
    "durF": 182,
-   "_t": 842.85,
+   "_t": 839.9,
    "_sec": "7. Erwin"
   },
   {
    "type": "PHOTO",
    "src": "east_tennessee_valley",
    "cap": "Narrow valleys fill fast",
-   "id": "s178",
+   "id": "s173",
    "durF": 86,
-   "_t": 848.95,
+   "_t": 845.97,
    "_sec": "7. Erwin"
   },
   {
@@ -1997,17 +1952,17 @@
    "sub": "the terrain funnels it",
    "accent": "#C0282D",
    "data": {},
-   "id": "s179",
+   "id": "s174",
    "durF": 164,
-   "_t": 851.78,
+   "_t": 848.83,
    "_sec": "7. Erwin"
   },
   {
    "type": "PHOTO",
    "src": "tennessee_mountain_creek",
-   "id": "s180",
+   "id": "s175",
    "durF": 218,
-   "_t": 857.28,
+   "_t": 854.3,
    "_sec": "7. Erwin"
   },
   {
@@ -2015,57 +1970,57 @@
    "src": "broll_13",
    "search": "Tennessee rolling hills",
    "durF": 218,
-   "id": "s181",
-   "_t": 864.55,
+   "id": "s176",
+   "_t": 861.57,
    "_sec": "7. Erwin"
   },
   {
    "type": "KINETIC",
    "text": "Standard insurance won't cover the flood.",
    "accent": "#C0282D",
-   "id": "s182",
+   "id": "s177",
    "durF": 77,
-   "_t": 871.81,
+   "_t": 868.83,
    "_sec": "7. Erwin"
   },
   {
    "type": "MGFX",
    "motif": "money",
-   "title": "Flood policy \u2014 if you can get one",
+   "title": "Flood policy — if you can get one",
    "sub": null,
    "accent": "#C0282D",
    "data": {
     "caption": "it changes the whole budget"
    },
-   "id": "s183",
+   "id": "s178",
    "durF": 211,
-   "_t": 874.38,
+   "_t": 871.4,
    "_sec": "7. Erwin"
   },
   {
    "type": "PHOTO",
    "src": "appalachian_tennessee",
-   "cap": "Stunning \u2014 and exposed",
-   "id": "s184",
+   "cap": "Stunning — and exposed",
+   "id": "s179",
    "durF": 101,
-   "_t": 881.39,
+   "_t": 878.43,
    "_sec": "7. Erwin"
   },
   {
    "type": "PHOTO",
    "src": "tn_flood_road",
    "hi": "Ask the flood question first, not last.",
-   "id": "s185",
+   "id": "s180",
    "durF": 173,
-   "_t": 884.76,
+   "_t": 881.8,
    "_sec": "7. Erwin"
   },
   {
    "type": "PHOTO",
    "src": "unicoi_mountains_fog",
-   "id": "s186",
+   "id": "s181",
    "durF": 126,
-   "_t": 890.54,
+   "_t": 887.57,
    "_sec": "7. Erwin"
   },
   {
@@ -2075,9 +2030,9 @@
    "sub": null,
    "accent": "#C0282D",
    "data": {},
-   "id": "s187",
+   "id": "s182",
    "durF": 181,
-   "_t": 894.75,
+   "_t": 891.77,
    "_sec": "7. Erwin"
   },
   {
@@ -2085,16 +2040,16 @@
    "src": "broll_32",
    "search": "Tennessee sunset sky",
    "durF": 182,
-   "id": "s188",
-   "_t": 900.78,
+   "id": "s183",
+   "_t": 897.8,
    "_sec": "7. Erwin"
   },
   {
    "type": "PHOTO",
    "src": "erwin_railroad",
-   "id": "s189",
+   "id": "s184",
    "durF": 200,
-   "_t": 906.85,
+   "_t": 903.87,
    "_sec": "7. Erwin"
   },
   {
@@ -2104,9 +2059,9 @@
    "sub": null,
    "accent": "#C0282D",
    "data": {},
-   "id": "s190",
+   "id": "s185",
    "durF": 101,
-   "_t": 913.51,
+   "_t": 910.53,
    "_sec": "7. Erwin"
   },
   {
@@ -2115,9 +2070,9 @@
    "town": "Cookeville",
    "county": "Putnam",
    "region": "Upper Cumberland",
-   "id": "s191",
+   "id": "s186",
    "durF": 24,
-   "_t": 916.86,
+   "_t": 913.9,
    "_sec": "8. Cookeville"
   },
   {
@@ -2125,27 +2080,27 @@
    "src": "cookeville_depot",
    "cap": "Cookeville",
    "hi": "Remember the woman?",
-   "id": "s192",
+   "id": "s187",
    "durF": 88,
-   "_t": 917.67,
+   "_t": 914.7,
    "_sec": "8. Cookeville"
   },
   {
    "type": "PHOTO",
    "src": "tennessee_tech",
    "cap": "A university, a decent downtown",
-   "id": "s193",
-   "durF": 37,
-   "_t": 920.58,
+   "id": "s188",
+   "durF": 75,
+   "_t": 917.63,
    "_sec": "8. Cookeville"
   },
   {
    "type": "PHOTO",
    "src": "cookeville_square",
    "cap": "On I-40, between two cities",
-   "id": "s194",
+   "id": "s189",
    "durF": 123,
-   "_t": 921.84,
+   "_t": 920.13,
    "_sec": "8. Cookeville"
   },
   {
@@ -2163,9 +2118,9 @@
    ],
    "route": null,
    "note": "checks a lot of boxes",
-   "id": "s195",
+   "id": "s190",
    "durF": 246,
-   "_t": 925.92,
+   "_t": 924.23,
    "_sec": "8. Cookeville"
   },
   {
@@ -2175,9 +2130,9 @@
    "sub": null,
    "accent": "#C0282D",
    "data": {},
-   "id": "s196",
+   "id": "s191",
    "durF": 103,
-   "_t": 934.14,
+   "_t": 932.43,
    "_sec": "8. Cookeville"
   },
   {
@@ -2189,9 +2144,9 @@
    "suffix": "%",
    "decimals": 1,
    "color": "#C0282D",
-   "id": "s197",
+   "id": "s192",
    "durF": 115,
-   "_t": 937.55,
+   "_t": 935.87,
    "_sec": "8. Cookeville"
   },
   {
@@ -2203,18 +2158,18 @@
    "data": {
     "caption": "every purchase, taxed"
    },
-   "id": "s198",
+   "id": "s193",
    "durF": 166,
-   "_t": 941.4,
+   "_t": 939.7,
    "_sec": "8. Cookeville"
   },
   {
    "type": "PHOTO",
    "src": "tennessee_grocery",
    "cap": "It hits every single purchase",
-   "id": "s199",
+   "id": "s194",
    "durF": 231,
-   "_t": 946.94,
+   "_t": 945.23,
    "_sec": "8. Cookeville"
   },
   {
@@ -2226,18 +2181,18 @@
    "data": {
     "tag": "NO FREEZE"
    },
-   "id": "s200",
+   "id": "s195",
    "durF": 229,
-   "_t": 954.62,
+   "_t": 952.93,
    "_sec": "8. Cookeville"
   },
   {
    "type": "PHOTO",
    "src": "cookeville_neighborhood",
    "cap": "Assessments keep climbing",
-   "id": "s201",
-   "durF": 41,
-   "_t": 962.28,
+   "id": "s196",
+   "durF": 75,
+   "_t": 960.57,
    "_sec": "8. Cookeville"
   },
   {
@@ -2249,18 +2204,18 @@
    "suffix": "",
    "decimals": 0,
    "color": "#C0282D",
-   "id": "s202",
+   "id": "s197",
    "durF": 78,
-   "_t": 963.65,
+   "_t": 963.07,
    "_sec": "8. Cookeville"
   },
   {
    "type": "KINETIC",
-   "text": "No income tax, paid-off house \u2014 still, the squeeze.",
+   "text": "No income tax, paid-off house — still, the squeeze.",
    "accent": "#C0282D",
-   "id": "s203",
+   "id": "s198",
    "durF": 197,
-   "_t": 966.24,
+   "_t": 965.67,
    "_sec": "8. Cookeville"
   },
   {
@@ -2268,26 +2223,26 @@
    "src": "broll_19",
    "search": "Tennessee town square",
    "durF": 198,
-   "id": "s204",
-   "_t": 972.81,
+   "id": "s199",
+   "_t": 972.23,
    "_sec": "8. Cookeville"
   },
   {
    "type": "PHOTO",
    "src": "falling_water_falls",
    "cap": "A lovely place with a slow leak",
-   "id": "s205",
+   "id": "s200",
    "durF": 175,
-   "_t": 979.4,
+   "_t": 978.83,
    "_sec": "8. Cookeville"
   },
   {
    "type": "PHOTO",
    "src": "cookeville_street2",
    "hi": "Any one is manageable. All three isn't.",
-   "id": "s206",
+   "id": "s201",
    "durF": 221,
-   "_t": 985.25,
+   "_t": 984.67,
    "_sec": "8. Cookeville"
   },
   {
@@ -2295,8 +2250,8 @@
    "src": "broll_10",
    "search": "Tennessee historic building",
    "durF": 222,
-   "id": "s207",
-   "_t": 992.62,
+   "id": "s202",
+   "_t": 992.03,
    "_sec": "8. Cookeville"
   },
   {
@@ -2309,9 +2264,9 @@
    ],
    "accent": "#FFD400",
    "cross": false,
-   "id": "s208",
+   "id": "s203",
    "durF": 186,
-   "_t": 999.99,
+   "_t": 999.43,
    "_sec": "8. Cookeville"
   },
   {
@@ -2319,8 +2274,8 @@
    "src": "broll_27",
    "search": "Tennessee autumn foliage",
    "durF": 187,
-   "id": "s209",
-   "_t": 1006.19,
+   "id": "s204",
+   "_t": 1005.63,
    "_sec": "8. Cookeville"
   },
   {
@@ -2330,27 +2285,27 @@
     "Tax Ledger"
    ],
    "url": "tennesseebound.it.com",
-   "note": "tennesseebound.it.com \u2014 link in the description",
-   "id": "s210",
+   "note": "tennesseebound.it.com — link in the description",
+   "id": "s205",
    "durF": 601,
-   "_t": 1012.42,
+   "_t": 1011.87,
    "_sec": "8. Cookeville"
   },
   {
    "type": "PHOTO",
    "src": "cumberland_plateau_cookeville",
-   "id": "s211",
+   "id": "s206",
    "durF": 251,
-   "_t": 1032.46,
+   "_t": 1031.9,
    "_sec": "8. Cookeville"
   },
   {
    "type": "PHOTO",
    "src": "tn_gas_station",
    "hi": "A slow squeeze, tighter every year.",
-   "id": "s212",
+   "id": "s207",
    "durF": 121,
-   "_t": 1040.85,
+   "_t": 1040.27,
    "_sec": "8. Cookeville"
   },
   {
@@ -2359,9 +2314,9 @@
    "town": "Crossville",
    "county": "Cumberland",
    "region": "Cumberland Plateau",
-   "id": "s213",
+   "id": "s208",
    "durF": 30,
-   "_t": 1044.88,
+   "_t": 1044.3,
    "_sec": "9. Crossville"
   },
   {
@@ -2369,27 +2324,27 @@
    "src": "crossville_tn",
    "cap": "Crossville",
    "hi": "Marketed to retirees",
-   "id": "s214",
+   "id": "s209",
    "durF": 125,
-   "_t": 1045.86,
+   "_t": 1045.3,
    "_sec": "9. Crossville"
   },
   {
    "type": "PHOTO",
    "src": "cumberland_plateau",
    "cap": "Golf, mild summers, cheap homes",
-   "id": "s215",
+   "id": "s210",
    "durF": 156,
-   "_t": 1050.04,
+   "_t": 1049.47,
    "_sec": "9. Crossville"
   },
   {
    "type": "PHOTO",
    "src": "cumberland_mountain_state_park",
    "cap": "Actively recruited retirees",
-   "id": "s216",
+   "id": "s211",
    "durF": 231,
-   "_t": 1055.23,
+   "_t": 1054.67,
    "_sec": "9. Crossville"
   },
   {
@@ -2399,23 +2354,23 @@
    "sub": null,
    "accent": "#C0282D",
    "data": {},
-   "id": "s217",
+   "id": "s212",
    "durF": 147,
-   "_t": 1062.93,
+   "_t": 1062.37,
    "_sec": "9. Crossville"
   },
   {
    "type": "STAT",
    "value": 2000,
    "label": "feet of elevation",
-   "sub": "temperate \u2014 but isolated",
+   "sub": "temperate — but isolated",
    "prefix": "",
    "suffix": "",
    "decimals": 0,
    "color": "#C0282D",
-   "id": "s218",
-   "durF": 36,
-   "_t": 1067.84,
+   "id": "s213",
+   "durF": 60,
+   "_t": 1067.27,
    "_sec": "9. Crossville"
   },
   {
@@ -2427,9 +2382,9 @@
    "data": {
     "flatline": false
    },
-   "id": "s219",
+   "id": "s214",
    "durF": 161,
-   "_t": 1069.04,
+   "_t": 1069.27,
    "_sec": "9. Crossville"
   },
   {
@@ -2439,9 +2394,9 @@
    "label": "of counties",
    "color": "#C0282D",
    "sub": "Nearly every TN county is a shortage area.",
-   "id": "s220",
+   "id": "s215",
    "durF": 148,
-   "_t": 1074.39,
+   "_t": 1074.63,
    "_sec": "9. Crossville"
   },
   {
@@ -2449,17 +2404,17 @@
    "src": "broll_56",
    "search": "Tennessee creek stream",
    "durF": 149,
-   "id": "s221",
-   "_t": 1079.32,
+   "id": "s216",
+   "_t": 1079.57,
    "_sec": "9. Crossville"
   },
   {
    "type": "PHOTO",
    "src": "plateau_winter",
    "cap": "Ice and fog the valley never sees",
-   "id": "s222",
-   "durF": 67,
-   "_t": 1084.3,
+   "id": "s217",
+   "durF": 75,
+   "_t": 1084.53,
    "_sec": "9. Crossville"
   },
   {
@@ -2469,18 +2424,18 @@
    "sub": "winter on the Plateau",
    "accent": "#C0282D",
    "data": {},
-   "id": "s223",
+   "id": "s218",
    "durF": 94,
-   "_t": 1086.53,
+   "_t": 1087.03,
    "_sec": "9. Crossville"
   },
   {
    "type": "PHOTO",
    "src": "knoxville_tn",
    "cap": "The valley hospitals are down the mountain",
-   "id": "s224",
+   "id": "s219",
    "durF": 194,
-   "_t": 1089.67,
+   "_t": 1090.17,
    "_sec": "9. Crossville"
   },
   {
@@ -2488,8 +2443,8 @@
    "src": "broll_21",
    "search": "Tennessee rural road",
    "durF": 194,
-   "id": "s225",
-   "_t": 1096.14,
+   "id": "s220",
+   "_t": 1096.63,
    "_sec": "9. Crossville"
   },
   {
@@ -2499,9 +2454,9 @@
    "sub": "pollen drifts across the Plateau",
    "accent": "#C0282D",
    "data": {},
-   "id": "s226",
+   "id": "s221",
    "durF": 200,
-   "_t": 1102.62,
+   "_t": 1103.1,
    "_sec": "9. Crossville"
   },
   {
@@ -2509,26 +2464,26 @@
    "src": "broll_17",
    "search": "Tennessee state park",
    "durF": 200,
-   "id": "s227",
-   "_t": 1109.29,
+   "id": "s222",
+   "_t": 1109.77,
    "_sec": "9. Crossville"
   },
   {
    "type": "PHOTO",
    "src": "smoky_wildflowers",
    "cap": "1,600+ flowering species",
-   "id": "s228",
+   "id": "s223",
    "durF": 152,
-   "_t": 1115.92,
+   "_t": 1116.43,
    "_sec": "9. Crossville"
   },
   {
    "type": "PHOTO",
    "src": "crossville_golf",
    "cap": "The golf-community dream",
-   "id": "s229",
+   "id": "s224",
    "durF": 173,
-   "_t": 1121.0,
+   "_t": 1121.5,
    "_sec": "9. Crossville"
   },
   {
@@ -2536,8 +2491,8 @@
    "src": "broll_37",
    "search": "Tennessee state park",
    "durF": 173,
-   "id": "s230",
-   "_t": 1126.77,
+   "id": "s225",
+   "_t": 1127.27,
    "_sec": "9. Crossville"
   },
   {
@@ -2547,9 +2502,9 @@
    "sub": null,
    "accent": "#C0282D",
    "data": {},
-   "id": "s231",
+   "id": "s226",
    "durF": 193,
-   "_t": 1132.53,
+   "_t": 1133.03,
    "_sec": "9. Crossville"
   },
   {
@@ -2557,17 +2512,8 @@
    "src": "broll_22",
    "search": "Tennessee small town street",
    "durF": 194,
-   "id": "s232",
-   "_t": 1138.96,
-   "_sec": "9. Crossville"
-  },
-  {
-   "type": "PHOTO",
-   "src": "broll_00",
-   "search": "Tennessee landscape scenery",
-   "durF": 193,
-   "id": "s233",
-   "_t": 1145.43,
+   "id": "s227",
+   "_t": 1139.47,
    "_sec": "9. Crossville"
   },
   {
@@ -2575,16 +2521,16 @@
    "src": "broll_23",
    "search": "Tennessee mountains",
    "durF": 194,
-   "id": "s234",
-   "_t": 1151.86,
+   "id": "s228",
+   "_t": 1145.93,
    "_sec": "9. Crossville"
   },
   {
    "type": "PHOTO",
    "src": "plateau_overlook",
-   "id": "s235",
+   "id": "s229",
    "durF": 183,
-   "_t": 1158.32,
+   "_t": 1152.4,
    "_sec": "9. Crossville"
   },
   {
@@ -2593,9 +2539,9 @@
    "town": "Morristown",
    "county": "Hamblen",
    "region": "East TN foothills",
-   "id": "s236",
+   "id": "s230",
    "durF": 31,
-   "_t": 1164.42,
+   "_t": 1158.5,
    "_sec": "10. Morristown"
   },
   {
@@ -2603,26 +2549,26 @@
    "src": "morristown_tn",
    "cap": "Morristown",
    "hi": "Affordable, near the Smokies",
-   "id": "s237",
+   "id": "s231",
    "durF": 101,
-   "_t": 1165.48,
+   "_t": 1159.53,
    "_sec": "10. Morristown"
   },
   {
    "type": "PHOTO",
    "src": "morristown_skymart",
-   "id": "s238",
+   "id": "s232",
    "durF": 225,
-   "_t": 1168.85,
+   "_t": 1162.9,
    "_sec": "10. Morristown"
   },
   {
    "type": "PHOTO",
    "src": "cherokee_lake",
    "cap": "Lower cost than Knoxville",
-   "id": "s239",
+   "id": "s233",
    "durF": 201,
-   "_t": 1176.34,
+   "_t": 1170.4,
    "_sec": "10. Morristown"
   },
   {
@@ -2632,9 +2578,9 @@
    "sub": null,
    "accent": "#C0282D",
    "data": {},
-   "id": "s240",
+   "id": "s234",
    "durF": 215,
-   "_t": 1183.04,
+   "_t": 1177.1,
    "_sec": "10. Morristown"
   },
   {
@@ -2644,18 +2590,18 @@
    "sub": "poverty well above the state average",
    "accent": "#C0282D",
    "data": {},
-   "id": "s241",
+   "id": "s235",
    "durF": 120,
-   "_t": 1190.2,
+   "_t": 1184.27,
    "_sec": "10. Morristown"
   },
   {
    "type": "PHOTO",
    "src": "tennessee_factory",
    "cap": "A weakening economic base",
-   "id": "s242",
+   "id": "s236",
    "durF": 106,
-   "_t": 1194.19,
+   "_t": 1188.27,
    "_sec": "10. Morristown"
   },
   {
@@ -2667,9 +2613,9 @@
    "data": {
     "flatline": false
    },
-   "id": "s243",
+   "id": "s237",
    "durF": 149,
-   "_t": 1197.73,
+   "_t": 1191.8,
    "_sec": "10. Morristown"
   },
   {
@@ -2677,8 +2623,8 @@
    "src": "broll_54",
    "search": "Tennessee county courthouse",
    "durF": 150,
-   "id": "s244",
-   "_t": 1202.7,
+   "id": "s238",
+   "_t": 1196.77,
    "_sec": "10. Morristown"
   },
   {
@@ -2690,27 +2636,27 @@
    "suffix": "",
    "decimals": 0,
    "color": "#C0282D",
-   "id": "s245",
+   "id": "s239",
    "durF": 132,
-   "_t": 1207.69,
+   "_t": 1201.77,
    "_sec": "10. Morristown"
   },
   {
    "type": "PHOTO",
    "src": "hamblen_county",
    "cap": "Tight-knit, generations deep",
-   "id": "s246",
+   "id": "s240",
    "durF": 106,
-   "_t": 1212.09,
+   "_t": 1206.17,
    "_sec": "10. Morristown"
   },
   {
    "type": "KINETIC",
-   "text": "If you didn't grow up there \u2014 you're an outsider.",
+   "text": "If you didn't grow up there — you're an outsider.",
    "accent": "#C0282D",
-   "id": "s247",
+   "id": "s241",
    "durF": 155,
-   "_t": 1215.64,
+   "_t": 1209.7,
    "_sec": "10. Morristown"
   },
   {
@@ -2718,32 +2664,32 @@
    "src": "broll_48",
    "search": "Tennessee barn countryside",
    "durF": 155,
-   "id": "s248",
-   "_t": 1220.81,
+   "id": "s242",
+   "_t": 1214.87,
    "_sec": "10. Morristown"
   },
   {
    "type": "PHOTO",
    "src": "east_tennessee_town",
    "cap": "Known each other since grade school",
-   "id": "s249",
+   "id": "s243",
    "durF": 82,
-   "_t": 1225.96,
+   "_t": 1220.03,
    "_sec": "10. Morristown"
   },
   {
    "type": "MGFX",
    "motif": "calendar",
    "title": "Five years in, still no real friends",
-   "sub": "a transplant's post \u2014 and a pattern",
+   "sub": "a transplant's post — and a pattern",
    "accent": "#C0282D",
    "data": {
     "month": "YEAR 5",
     "mark": 1
    },
-   "id": "s250",
+   "id": "s244",
    "durF": 233,
-   "_t": 1228.7,
+   "_t": 1222.77,
    "_sec": "10. Morristown"
   },
   {
@@ -2753,18 +2699,18 @@
    "sub": null,
    "accent": "#C0282D",
    "data": {},
-   "id": "s251",
+   "id": "s245",
    "durF": 234,
-   "_t": 1236.47,
+   "_t": 1230.53,
    "_sec": "10. Morristown"
   },
   {
    "type": "PHOTO",
    "src": "smoky_foothills",
    "cap": "The one thing no spreadsheet shows",
-   "id": "s252",
+   "id": "s246",
    "durF": 224,
-   "_t": 1244.28,
+   "_t": 1238.33,
    "_sec": "10. Morristown"
   },
   {
@@ -2774,9 +2720,9 @@
    "sub": null,
    "accent": "#5B564C",
    "data": {},
-   "id": "s253",
-   "durF": 59,
-   "_t": 1251.74,
+   "id": "s247",
+   "durF": 90,
+   "_t": 1245.8,
    "_sec": "10. Morristown"
   },
   {
@@ -2786,9 +2732,9 @@
    "sub": null,
    "accent": "#C0282D",
    "data": {},
-   "id": "s254",
-   "durF": 38,
-   "_t": 1253.7,
+   "id": "s248",
+   "durF": 90,
+   "_t": 1248.8,
    "_sec": "10. Morristown"
   },
   {
@@ -2801,9 +2747,9 @@
    ],
    "accent": "#FFD400",
    "cross": false,
-   "id": "s255",
+   "id": "s249",
    "durF": 136,
-   "_t": 1254.96,
+   "_t": 1251.8,
    "_sec": "10. Morristown"
   },
   {
@@ -2811,17 +2757,8 @@
    "src": "broll_64",
    "search": "Tennessee river water",
    "durF": 137,
-   "id": "s256",
-   "_t": 1259.49,
-   "_sec": "10. Morristown"
-  },
-  {
-   "type": "PHOTO",
-   "src": "broll_07",
-   "search": "Tennessee autumn foliage",
-   "durF": 136,
-   "id": "s257",
-   "_t": 1264.06,
+   "id": "s250",
+   "_t": 1256.33,
    "_sec": "10. Morristown"
   },
   {
@@ -2829,17 +2766,17 @@
    "src": "broll_65",
    "search": "Tennessee farm field",
    "durF": 137,
-   "id": "s258",
-   "_t": 1268.59,
+   "id": "s251",
+   "_t": 1260.9,
    "_sec": "10. Morristown"
   },
   {
    "type": "PHOTO",
    "src": "tennessee_community",
    "cap": "Belonging takes a plan",
-   "id": "s259",
+   "id": "s252",
    "durF": 119,
-   "_t": 1273.16,
+   "_t": 1265.47,
    "_sec": "10. Morristown"
   },
   {
@@ -2849,26 +2786,26 @@
    "sub": null,
    "accent": "#C0282D",
    "data": {},
-   "id": "s260",
-   "durF": 75,
-   "_t": 1277.12,
+   "id": "s253",
+   "durF": 90,
+   "_t": 1269.43,
    "_sec": "10. Morristown"
   },
   {
    "type": "PHOTO",
    "src": "cherokee_lake_sunset",
-   "id": "s261",
-   "durF": 66,
-   "_t": 1279.63,
+   "id": "s254",
+   "durF": 75,
+   "_t": 1272.43,
    "_sec": "10. Morristown"
   },
   {
    "type": "KINETIC",
    "text": "That takes real work before you move.",
    "accent": "#C0282D",
-   "id": "s262",
+   "id": "s255",
    "durF": 206,
-   "_t": 1281.84,
+   "_t": 1274.93,
    "_sec": "10. Morristown"
   },
   {
@@ -2876,16 +2813,16 @@
    "src": "broll_16",
    "search": "Tennessee creek stream",
    "durF": 207,
-   "id": "s263",
-   "_t": 1288.71,
+   "id": "s256",
+   "_t": 1281.8,
    "_sec": "10. Morristown"
   },
   {
    "type": "PHOTO",
    "src": "hamblen_countryside",
-   "id": "s264",
+   "id": "s257",
    "durF": 91,
-   "_t": 1295.59,
+   "_t": 1288.7,
    "_sec": "10. Morristown"
   },
   {
@@ -2895,18 +2832,18 @@
    "sub": null,
    "accent": "#C0282D",
    "data": {},
-   "id": "s265",
-   "durF": 27,
-   "_t": 1298.62,
+   "id": "s258",
+   "durF": 90,
+   "_t": 1291.73,
    "_sec": "Close / CTA"
   },
   {
    "type": "PHOTO",
    "src": "tennessee_sunrise",
    "cap": "None is about whether TN is good",
-   "id": "s266",
+   "id": "s259",
    "durF": 79,
-   "_t": 1299.54,
+   "_t": 1294.73,
    "_sec": "Close / CTA"
   },
   {
@@ -2916,9 +2853,9 @@
    "sub": null,
    "accent": "#C0282D",
    "data": {},
-   "id": "s267",
+   "id": "s260",
    "durF": 145,
-   "_t": 1302.17,
+   "_t": 1297.37,
    "_sec": "Close / CTA"
   },
   {
@@ -2926,8 +2863,8 @@
    "src": "broll_59",
    "search": "Tennessee town square",
    "durF": 146,
-   "id": "s268",
-   "_t": 1307.0,
+   "id": "s261",
+   "_t": 1302.2,
    "_sec": "Close / CTA"
   },
   {
@@ -2940,9 +2877,9 @@
    ],
    "accent": "#2F6B4F",
    "cross": false,
-   "id": "s269",
+   "id": "s262",
    "durF": 143,
-   "_t": 1311.88,
+   "_t": 1307.07,
    "_sec": "Close / CTA"
   },
   {
@@ -2950,8 +2887,8 @@
    "src": "broll_61",
    "search": "Tennessee rural road",
    "durF": 143,
-   "id": "s270",
-   "_t": 1316.65,
+   "id": "s263",
+   "_t": 1311.83,
    "_sec": "Close / CTA"
   },
   {
@@ -2975,48 +2912,48 @@
    ],
    "route": null,
    "note": "it's the specific place",
-   "id": "s271",
+   "id": "s264",
    "durF": 103,
-   "_t": 1321.4,
+   "_t": 1316.6,
    "_sec": "Close / CTA"
   },
   {
    "type": "PHOTO",
    "src": "tennessee_overlook",
    "cap": "The gap is not small",
-   "id": "s272",
+   "id": "s265",
    "durF": 147,
-   "_t": 1324.84,
+   "_t": 1320.03,
    "_sec": "Close / CTA"
   },
   {
    "type": "MGFX",
    "motif": "quote",
-   "title": "A retirement that works \u2014 or slowly falls apart.",
+   "title": "A retirement that works — or slowly falls apart.",
    "sub": null,
    "accent": "#C0282D",
    "data": {},
-   "id": "s273",
+   "id": "s266",
    "durF": 146,
-   "_t": 1329.74,
+   "_t": 1324.93,
    "_sec": "Close / CTA"
   },
   {
    "type": "PHOTO",
    "src": "tennessee_porch",
    "cap": "Not a bad decision",
-   "id": "s274",
+   "id": "s267",
    "durF": 131,
-   "_t": 1334.58,
+   "_t": 1329.8,
    "_sec": "Close / CTA"
   },
   {
    "type": "PHOTO",
    "src": "tn_open_road",
    "hi": "A decision on incomplete information.",
-   "id": "s275",
+   "id": "s268",
    "durF": 198,
-   "_t": 1338.97,
+   "_t": 1334.17,
    "_sec": "Close / CTA"
   },
   {
@@ -3024,53 +2961,53 @@
    "src": "broll_18",
    "search": "Tennessee valley",
    "durF": 198,
-   "id": "s276",
-   "_t": 1345.57,
+   "id": "s269",
+   "_t": 1340.77,
    "_sec": "Close / CTA"
   },
   {
    "type": "PHOTO",
    "src": "tennessee_happy_retirees",
    "cap": "Every town has happy retirees",
-   "id": "s277",
+   "id": "s270",
    "durF": 117,
-   "_t": 1352.16,
+   "_t": 1347.37,
    "_sec": "Close / CTA"
   },
   {
    "type": "KINETIC",
    "text": "And retirees who wish someone had told them.",
    "accent": "#C0282D",
-   "id": "s278",
+   "id": "s271",
    "durF": 190,
-   "_t": 1356.08,
+   "_t": 1351.27,
    "_sec": "Close / CTA"
   },
   {
    "type": "PHOTO",
    "src": "tn_library",
    "hi": "The difference? Research before they signed.",
-   "id": "s279",
+   "id": "s272",
    "durF": 126,
-   "_t": 1362.4,
+   "_t": 1357.6,
    "_sec": "Close / CTA"
   },
   {
    "type": "PHOTO",
    "src": "broll_71",
    "search": "Tennessee lake",
-   "durF": 127,
-   "id": "s280",
-   "_t": 1366.6,
+   "durF": 157,
+   "id": "s273",
+   "_t": 1361.8,
    "_sec": "Close / CTA"
   },
   {
    "type": "PHOTO",
    "src": "tennessee_for_sale",
    "cap": "The temptation is to move fast",
-   "id": "s281",
-   "durF": 39,
-   "_t": 1370.84,
+   "id": "s274",
+   "durF": 75,
+   "_t": 1367.03,
    "_sec": "Close / CTA"
   },
   {
@@ -3083,21 +3020,21 @@
     "month": "20 YRS",
     "mark": 20
    },
-   "id": "s282",
+   "id": "s275",
    "durF": 209,
-   "_t": 1372.13,
+   "_t": 1369.53,
    "_sec": "Close / CTA"
   },
   {
    "type": "MGFX",
    "motif": "scale",
-   "title": "Sales tax, hospital, social fabric \u2014 every day.",
+   "title": "Sales tax, hospital, social fabric — every day.",
    "sub": null,
    "accent": "#C0282D",
    "data": {},
-   "id": "s283",
+   "id": "s276",
    "durF": 129,
-   "_t": 1379.09,
+   "_t": 1376.5,
    "_sec": "Close / CTA"
   },
   {
@@ -3105,29 +3042,29 @@
    "src": "broll_68",
    "search": "Tennessee barn countryside",
    "durF": 129,
-   "id": "s284",
-   "_t": 1383.39,
+   "id": "s277",
+   "_t": 1380.8,
    "_sec": "Close / CTA"
   },
   {
    "type": "PHOTO",
    "src": "tennessee_mountains_wide",
    "cap": "They matter when you live there",
-   "id": "s285",
-   "durF": 53,
-   "_t": 1387.7,
+   "id": "s278",
+   "durF": 75,
+   "_t": 1385.1,
    "_sec": "Close / CTA"
   },
   {
    "type": "MGFX",
    "motif": "money",
-   "title": "If this filled a gap \u2014 hit like.",
+   "title": "If this filled a gap — hit like.",
    "sub": null,
    "accent": "#2F6B4F",
    "data": {},
-   "id": "s286",
-   "durF": 60,
-   "_t": 1389.47,
+   "id": "s279",
+   "durF": 90,
+   "_t": 1387.6,
    "_sec": "Close / CTA"
   },
   {
@@ -3140,9 +3077,9 @@
    ],
    "accent": "#FFD400",
    "cross": false,
-   "id": "s287",
+   "id": "s280",
    "durF": 133,
-   "_t": 1391.47,
+   "_t": 1390.6,
    "_sec": "Close / CTA"
   },
   {
@@ -3150,41 +3087,41 @@
    "src": "broll_67",
    "search": "Tennessee autumn foliage",
    "durF": 133,
-   "id": "s288",
-   "_t": 1395.9,
+   "id": "s281",
+   "_t": 1395.03,
    "_sec": "Close / CTA"
   },
   {
    "type": "PHOTO",
    "src": "tennessee_road_trip",
    "cap": "New research regularly",
-   "id": "s289",
+   "id": "s282",
    "durF": 122,
-   "_t": 1400.34,
+   "_t": 1399.47,
    "_sec": "Close / CTA"
   },
   {
    "type": "CTA",
    "headline": "All three volumes",
    "ledgers": [
-    "Tax Ledger \u2014 the money",
-    "Town Ledger \u2014 county by county",
-    "Landing Ledger \u2014 after the keys"
+    "Tax Ledger — the money",
+    "Town Ledger — county by county",
+    "Landing Ledger — after the keys"
    ],
    "url": "tennesseebound.it.com",
    "note": null,
-   "id": "s290",
+   "id": "s283",
    "durF": 532,
-   "_t": 1404.4,
+   "_t": 1403.53,
    "_sec": "Close / CTA"
   },
   {
    "type": "PHOTO",
    "src": "tennessee_welcome_sign",
    "cap": "tennesseebound.it.com",
-   "id": "s291",
+   "id": "s284",
    "durF": 173,
-   "_t": 1422.15,
+   "_t": 1421.27,
    "_sec": "Close / CTA"
   },
   {
@@ -3192,8 +3129,8 @@
    "src": "broll_38",
    "search": "Tennessee valley",
    "durF": 173,
-   "id": "s292",
-   "_t": 1427.92,
+   "id": "s285",
+   "_t": 1427.03,
    "_sec": "Close / CTA"
   },
   {
@@ -3203,9 +3140,9 @@
    "sub": null,
    "accent": "#C0282D",
    "data": {},
-   "id": "s293",
+   "id": "s286",
    "durF": 193,
-   "_t": 1433.67,
+   "_t": 1432.8,
    "_sec": "Close / CTA"
   },
   {
@@ -3213,8 +3150,8 @@
    "src": "broll_24",
    "search": "Tennessee river water",
    "durF": 193,
-   "id": "s294",
-   "_t": 1440.1,
+   "id": "s287",
+   "_t": 1439.23,
    "_sec": "Close / CTA"
   },
   {
@@ -3222,8 +3159,8 @@
    "src": "broll_01",
    "search": "Tennessee rural road",
    "durF": 193,
-   "id": "s295",
-   "_t": 1446.54,
+   "id": "s288",
+   "_t": 1445.67,
    "_sec": "Close / CTA"
   },
   {
@@ -3231,8 +3168,8 @@
    "src": "broll_25",
    "search": "Tennessee farm field",
    "durF": 193,
-   "id": "s296",
-   "_t": 1452.97,
+   "id": "s289",
+   "_t": 1452.1,
    "_sec": "Close / CTA"
   },
   {
@@ -3245,27 +3182,27 @@
    ],
    "url": "tennesseebound.it.com",
    "note": "link in the description below",
-   "id": "s297",
+   "id": "s290",
    "durF": 340,
-   "_t": 1459.4,
+   "_t": 1458.53,
    "_sec": "Close / CTA"
   },
   {
    "type": "PHOTO",
    "src": "tennessee_sunset_farm",
    "cap": "We'll see you in the next one",
-   "id": "s298",
+   "id": "s291",
    "durF": 99,
-   "_t": 1470.73,
+   "_t": 1469.87,
    "_sec": "Close / CTA"
   },
   {
    "type": "KINETIC",
    "text": "We'll see you in the next one.",
    "accent": "#C0282D",
-   "id": "s299",
-   "durF": 49,
-   "_t": 1474.04,
+   "id": "s292",
+   "durF": 75,
+   "_t": 1473.17,
    "_sec": "Close / CTA"
   }
  ]
