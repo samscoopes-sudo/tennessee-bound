@@ -353,7 +353,7 @@
   },
   {
    "type": "PHOTO",
-   "src": "memphis_downtown",
+   "src": "downtown_memphis",
    "cap": "Memphis",
    "hi": "It starts with crime",
    "id": "s029",
@@ -390,12 +390,13 @@
   },
   {
    "type": "PHOTO",
-   "src": "memphis_neighborhood",
+   "src": "broad_ave_memphis",
    "hi": "The crime numbers are more extreme than people know.",
    "id": "s033",
    "durF": 130,
    "_t": 149.233,
-   "_sec": "1. Memphis"
+   "_sec": "1. Memphis",
+   "cap": "Broad Avenue, Binghampton"
   },
   {
    "type": "KINETIC",
@@ -516,8 +517,8 @@
   },
   {
    "type": "PHOTO",
-   "src": "broll_04",
-   "cap": "Memphis pollen \u2014 valley air trapped",
+   "src": "cooper_young_memphis",
+   "cap": "Cooper-Young \u2014 neighborhood costs add up",
    "id": "s043",
    "durF": 105,
    "_t": 213.2,
@@ -544,7 +545,7 @@
   },
   {
    "type": "PHOTO",
-   "src": "beale_street",
+   "src": "beale_street_morning",
    "cap": "Beale Street",
    "id": "s046",
    "durF": 115,
@@ -553,8 +554,8 @@
   },
   {
    "type": "PHOTO",
-   "src": "broll_72",
-   "cap": "Beale Street, Memphis",
+   "src": "overton_square_memphis",
+   "cap": "Overton Square, Memphis",
    "id": "s047",
    "durF": 84,
    "_t": 231.0,
@@ -562,12 +563,13 @@
   },
   {
    "type": "PHOTO",
-   "src": "broll_02",
+   "src": "orange_mound_memphis",
    "hi": "And an allergy problem nobody mentions.",
    "id": "s048",
    "durF": 85,
    "_t": 233.8,
-   "_sec": "1. Memphis"
+   "_sec": "1. Memphis",
+   "cap": "Memphis neighborhoods face pollen season"
   },
   {
    "type": "MGFX",
@@ -627,12 +629,12 @@
   },
   {
    "type": "PHOTO",
-   "src": "broll_03",
+   "src": "memphis_buildings",
    "id": "s054",
    "durF": 95,
    "_t": 267.633,
    "_sec": "1. Memphis",
-   "cap": "Pollen settles in the parks and valleys"
+   "cap": "Memphis architecture \u2014 the city up close"
   },
   {
    "type": "PHOTO",
@@ -1903,12 +1905,12 @@
   },
   {
    "type": "PHOTO",
-   "src": "appalachian_tennessee",
+   "src": "unicoi_mountains_fog",
    "id": "s172",
    "durF": 105,
    "_t": 863.5,
    "_sec": "7. Erwin",
-   "cap": "Mountain creeks become walls of water"
+   "cap": "Unicoi County \u2014 where the creeks rise"
   },
   {
    "type": "KINETIC",
@@ -2253,9 +2255,9 @@
   },
   {
    "type": "PHOTO",
-   "src": "east_tennessee_town",
+   "src": "tennessee_small_town",
    "hi": "A slow squeeze, tighter every year.",
-   "cap": "Small-town Tennessee",
+   "cap": "Small-town pharmacy \u2014 miles away",
    "id": "s205",
    "durF": 120,
    "_t": 1040.867,
@@ -2302,8 +2304,8 @@
   },
   {
    "type": "PHOTO",
-   "src": "crossville_tn",
-   "cap": "Actively recruited retirees",
+   "src": "plateau_overlook",
+   "cap": "Cumberland Plateau \u2014 beautiful but isolated",
    "id": "s210",
    "durF": 121,
    "_t": 1060.767,
@@ -2711,8 +2713,8 @@
   },
   {
    "type": "PHOTO",
-   "src": "broll_22",
-   "cap": "Beautiful \u2014 but the spreadsheet doesn't show loneliness",
+   "src": "tennessee_countryside",
+   "cap": "Rural isolation \u2014 not just lonely, a health risk",
    "id": "s249",
    "durF": 95,
    "_t": 1256.3,
@@ -2784,12 +2786,12 @@
   },
   {
    "type": "PHOTO",
-   "src": "east_tennessee_town",
+   "src": "hamblen_countryside",
    "id": "s256",
    "durF": 121,
    "_t": 1294.567,
    "_sec": "10. Morristown",
-   "cap": "East Tennessee small town life"
+   "cap": "Hamblen County countryside"
   },
   {
    "type": "MGFX",
