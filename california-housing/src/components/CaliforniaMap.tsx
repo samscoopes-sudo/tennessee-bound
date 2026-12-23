@@ -47,7 +47,8 @@ export const CaliforniaMap: React.FC<{
   });
 
   const visiblePoints = Math.floor(outlineProgress * CA_OUTLINE_POINTS.length);
-  const pathD = CA_OUTLINE_POINTS.slice(0, visiblePoints)
+  const fullPath = CA_OUTLINE_POINTS.map((p, i) => `${i === 0 ? "M" : "L"} ${p[0]} ${p[1]}`).join(" ") + " Z";
+  const partialPath = CA_OUTLINE_POINTS.slice(0, visiblePoints)
     .map((p, i) => `${i === 0 ? "M" : "L"} ${p[0]} ${p[1]}`)
     .join(" ");
 
@@ -57,27 +58,49 @@ export const CaliforniaMap: React.FC<{
       style={{
         position: "absolute",
         left: 460,
-        top: 60,
+        top: 40,
         width: 1000,
-        height: 900,
+        height: 920,
       }}
     >
-      {/* CA outline */}
-      <svg width={1000} height={900} viewBox="0 0 1000 900">
-        <path
-          d={pathD}
-          fill="none"
-          stroke={THEME.text.muted + "40"}
-          strokeWidth={3}
-          strokeLinecap="round"
-          strokeLinejoin="round"
-        />
+      {/* White card background for map */}
+      <div
+        style={{
+          position: "absolute",
+          left: 180,
+          top: 10,
+          width: 620,
+          height: 870,
+          backgroundColor: "white",
+          borderRadius: 24,
+          boxShadow: "0 8px 40px rgba(44, 36, 22, 0.12)",
+          opacity: interpolate(frame, [0, 20], [0, 1], {
+            extrapolateLeft: "clamp",
+            extrapolateRight: "clamp",
+          }),
+        }}
+      />
+
+      <svg width={1000} height={920} viewBox="0 0 1000 900" style={{ position: "relative", zIndex: 1 }}>
+        {/* Filled state shape */}
         {visiblePoints >= CA_OUTLINE_POINTS.length && (
           <path
-            d={CA_OUTLINE_POINTS.map((p, i) => `${i === 0 ? "M" : "L"} ${p[0]} ${p[1]}`).join(" ") + " Z"}
-            fill={THEME.accent.orange + "08"}
-            stroke={THEME.text.muted + "30"}
-            strokeWidth={2}
+            d={fullPath}
+            fill="#E8DCC8"
+            stroke="#B8A88C"
+            strokeWidth={2.5}
+            strokeLinejoin="round"
+          />
+        )}
+        {/* Drawing animation */}
+        {visiblePoints < CA_OUTLINE_POINTS.length && (
+          <path
+            d={partialPath}
+            fill="none"
+            stroke="#B8A88C"
+            strokeWidth={3}
+            strokeLinecap="round"
+            strokeLinejoin="round"
           />
         )}
       </svg>

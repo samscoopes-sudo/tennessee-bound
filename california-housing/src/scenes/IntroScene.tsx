@@ -1,6 +1,7 @@
 import { useCurrentFrame, useVideoConfig, Easing, interpolate, Interactive } from "remotion";
 import { THEME } from "../styles/theme";
 import { WarmBackground } from "../components/WarmBackground";
+import { VideoBackground } from "../components/VideoBackground";
 import { CaliforniaMap } from "../components/CaliforniaMap";
 import { CompareNumbers } from "../components/BigNumber";
 
@@ -9,8 +10,7 @@ export const OpeningHook: React.FC = () => {
   const { fps } = useVideoConfig();
 
   return (
-    <WarmBackground variant="gradient">
-      {/* Title card */}
+    <VideoBackground src="video/aerial-suburb-1.mp4" overlay="yellow">
       <Interactive.Div
         name="Hook Title"
         style={{
@@ -39,6 +39,7 @@ export const OpeningHook: React.FC = () => {
             color: THEME.text.primary,
             lineHeight: 1.15,
             letterSpacing: "-0.02em",
+            textShadow: "0 2px 20px rgba(255,255,255,0.5)",
           }}
         >
           California's Empty
@@ -63,27 +64,13 @@ export const OpeningHook: React.FC = () => {
         </div>
       </Interactive.Div>
 
-      {/* Map fades in */}
-      <Interactive.Div
-        name="Map Container"
-        style={{
-          opacity: interpolate(frame, [1.5 * fps, 3 * fps], [0, 1], {
-            extrapolateLeft: "clamp",
-            extrapolateRight: "clamp",
-          }),
-        }}
-      >
-        <CaliforniaMap staggerStart={Math.floor(3 * fps)} revealDuration={Math.floor(8 * fps)} />
-      </Interactive.Div>
-
-      {/* Big comparison numbers */}
       <Interactive.Div
         name="Stats Compare"
         style={{
           position: "absolute",
           left: 80,
           bottom: 120,
-          opacity: interpolate(frame, [12 * fps, 14 * fps], [0, 1], {
+          opacity: interpolate(frame, [3 * fps, 4.5 * fps], [0, 1], {
             extrapolateLeft: "clamp",
             extrapolateRight: "clamp",
           }),
@@ -93,12 +80,12 @@ export const OpeningHook: React.FC = () => {
           left={{ number: "677K", label: "new homes built" }}
           right={{ number: "39K", label: "population growth" }}
           vs="vs"
-          startFrame={Math.floor(12 * fps)}
+          startFrame={Math.floor(3 * fps)}
           leftColor={THEME.accent.red}
           rightColor={THEME.accent.teal}
         />
       </Interactive.Div>
-    </WarmBackground>
+    </VideoBackground>
   );
 };
 
@@ -113,7 +100,7 @@ export const MasterPlannedScene: React.FC = () => {
   ];
 
   return (
-    <WarmBackground variant="warm">
+    <VideoBackground src="video/suburb-pool.mp4" overlay="yellow">
       <Interactive.Div
         name="Section Content"
         style={{
@@ -132,6 +119,7 @@ export const MasterPlannedScene: React.FC = () => {
             color: THEME.text.primary,
             lineHeight: 1.2,
             marginBottom: 48,
+            textShadow: "0 2px 16px rgba(255,255,255,0.4)",
             opacity: interpolate(frame, [0, 20], [0, 1], {
               extrapolateLeft: "clamp",
               extrapolateRight: "clamp",
@@ -148,9 +136,9 @@ export const MasterPlannedScene: React.FC = () => {
               name={`Item ${i + 1}`}
               style={{
                 padding: "24px 36px",
-                backgroundColor: "white",
+                backgroundColor: "rgba(255,255,255,0.92)",
                 borderRadius: 16,
-                boxShadow: THEME.shadow.soft,
+                boxShadow: THEME.shadow.medium,
                 fontSize: 26,
                 fontFamily: THEME.font.body,
                 fontWeight: 500,
@@ -172,34 +160,7 @@ export const MasterPlannedScene: React.FC = () => {
           ))}
         </div>
       </Interactive.Div>
-
-      {/* Empty house illustration - geometric */}
-      <Interactive.Div
-        name="House Illustration"
-        style={{
-          position: "absolute",
-          right: 120,
-          bottom: 120,
-          width: 400,
-          height: 350,
-          opacity: interpolate(frame, [10, 30], [0, 0.6], {
-            extrapolateLeft: "clamp",
-            extrapolateRight: "clamp",
-          }),
-        }}
-      >
-        <svg viewBox="0 0 400 350" width={400} height={350}>
-          <rect x={80} y={150} width={240} height={180} fill={THEME.text.muted + "15"} rx={4} />
-          <polygon points="200,60 50,170 350,170" fill={THEME.text.muted + "12"} stroke={THEME.text.muted + "20"} strokeWidth={2} />
-          <rect x={160} y={230} width={80} height={100} fill={THEME.text.muted + "10"} rx={4} />
-          <rect x={100} y={190} width={50} height={45} fill={THEME.accent.orange + "15"} rx={4} stroke={THEME.text.muted + "15"} strokeWidth={1.5} />
-          <rect x={250} y={190} width={50} height={45} fill={THEME.accent.orange + "15"} rx={4} stroke={THEME.text.muted + "15"} strokeWidth={1.5} />
-          <text x={200} y={310} textAnchor="middle" fontSize={16} fill={THEME.text.muted} fontFamily={THEME.font.body}>
-            FOR SALE
-          </text>
-        </svg>
-      </Interactive.Div>
-    </WarmBackground>
+    </VideoBackground>
   );
 };
 

@@ -1,11 +1,24 @@
 import { useCurrentFrame, useVideoConfig, interpolate, Interactive } from "remotion";
 import { THEME } from "../styles/theme";
 import { WarmBackground } from "../components/WarmBackground";
+import { VideoBackground } from "../components/VideoBackground";
 import { CaliforniaMap } from "../components/CaliforniaMap";
 import { CityTitle } from "../components/CityTitle";
 import { StatCard, StatRow } from "../components/StatCard";
-// BigNumber available if needed
 import { CITIES } from "../data/cities";
+
+const CITY_VIDEOS: Record<number, string> = {
+  0: "video/central-valley.mp4",       // Fresno
+  1: "video/construction-2.mp4",       // Manteca
+  2: "video/aerial-suburb-3.mp4",      // Mountain House
+  3: "video/socal-aerial.mp4",         // Beaumont
+  4: "video/aerial-houses.mp4",        // Menifee
+  5: "video/suburb-lake.mp4",          // Lake Elsinore
+  6: "video/sacramento-aerial.mp4",    // Elk Grove
+  7: "video/residential-drone.mp4",    // Rancho Cordova
+  8: "video/aerial-town.mp4",          // Madera
+  9: "video/construction-3.mp4",       // Lancaster
+};
 
 interface CityMapSceneProps {
   cityIndex: number;
@@ -26,6 +39,7 @@ export const CityMapScene: React.FC<CityMapSceneProps> = ({
   const { fps } = useVideoConfig();
   const city = CITIES[cityIndex];
   const color = THEME.city[cityIndex];
+  const videoSrc = CITY_VIDEOS[cityIndex] || "video/aerial-suburb-1.mp4";
 
   if (variant === "stats") {
     return (
@@ -92,7 +106,6 @@ export const CityMapScene: React.FC<CityMapSceneProps> = ({
           position="top-left"
         />
 
-        {/* Left side: stats */}
         <Interactive.Div
           name="Stats Panel"
           style={{ position: "absolute", left: 120, top: 280, width: 800 }}
@@ -111,7 +124,6 @@ export const CityMapScene: React.FC<CityMapSceneProps> = ({
           ))}
         </Interactive.Div>
 
-        {/* Right side: map */}
         <Interactive.Div
           name="Mini Map"
           style={{
@@ -132,14 +144,13 @@ export const CityMapScene: React.FC<CityMapSceneProps> = ({
     );
   }
 
-  // Default "map" variant
+  // Default "map" variant — video background with city title overlay
   return (
-    <WarmBackground variant="cream" accentColor={color}>
-      {/* Map with active city */}
+    <VideoBackground src={videoSrc} overlay="yellow">
       <Interactive.Div
         name="Map"
         style={{
-          opacity: interpolate(frame, [0, 20], [0, 1], {
+          opacity: interpolate(frame, [0, 20], [0, 0.8], {
             extrapolateLeft: "clamp",
             extrapolateRight: "clamp",
           }),
@@ -159,6 +170,6 @@ export const CityMapScene: React.FC<CityMapSceneProps> = ({
       {stats.length > 0 && (
         <StatRow stats={stats} startFrame={Math.floor(2 * fps)} y={650} accentColor={color} />
       )}
-    </WarmBackground>
+    </VideoBackground>
   );
 };
