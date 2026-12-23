@@ -1,17 +1,17 @@
 export const THEME = {
   bg: {
-    primary: "#F5E6A0",
-    secondary: "#F9EDBE",
-    warm: "#EDD98A",
-    accent: "#FFF6C8",
-    dark: "#2C2416",
-    overlay: "rgba(44, 36, 22, 0.75)",
+    primary: "#FFFFFF",
+    secondary: "#F5F5F5",
+    warm: "#FAFAFA",
+    accent: "#F0F0F0",
+    dark: "#1A1A1A",
+    overlay: "rgba(0, 0, 0, 0.5)",
   },
   text: {
-    primary: "#2C2416",
-    secondary: "#5C4A32",
-    muted: "#8C7A62",
-    light: "#FDF6EC",
+    primary: "#1A1A1A",
+    secondary: "#4A4A4A",
+    muted: "#8A8A8A",
+    light: "#FFFFFF",
     accent: "#D4532A",
   },
   accent: {

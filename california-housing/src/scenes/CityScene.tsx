@@ -146,7 +146,7 @@ export const CityMapScene: React.FC<CityMapSceneProps> = ({
 
   // Default "map" variant — video background with city title overlay
   return (
-    <VideoBackground src={videoSrc} overlay="yellow">
+    <VideoBackground src={videoSrc} overlay="subtle">
       <Interactive.Div
         name="Map"
         style={{

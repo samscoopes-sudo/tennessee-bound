@@ -1,4 +1,4 @@
-import { useCurrentFrame, AbsoluteFill } from "remotion";
+import { AbsoluteFill } from "remotion";
 import { THEME } from "../styles/theme";
 
 export const WarmBackground: React.FC<{
@@ -6,7 +6,6 @@ export const WarmBackground: React.FC<{
   accentColor?: string;
   children?: React.ReactNode;
 }> = ({ variant = "cream", accentColor = THEME.accent.red, children }) => {
-  const frame = useCurrentFrame();
 
   const backgrounds: Record<string, React.CSSProperties> = {
     cream: {
@@ -28,15 +27,7 @@ export const WarmBackground: React.FC<{
 
   return (
     <AbsoluteFill style={backgrounds[variant]}>
-      {/* Subtle warm grain overlay */}
-      <div
-        style={{
-          position: "absolute",
-          inset: 0,
-          background: `radial-gradient(ellipse at ${50 + Math.sin(frame * 0.005) * 10}% ${50 + Math.cos(frame * 0.003) * 10}%, rgba(232, 133, 58, 0.04) 0%, transparent 70%)`,
-          pointerEvents: "none",
-        }}
-      />
+      {/* Clean background — no overlays */}
       {children}
     </AbsoluteFill>
   );

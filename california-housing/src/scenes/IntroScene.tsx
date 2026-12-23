@@ -10,7 +10,7 @@ export const OpeningHook: React.FC = () => {
   const { fps } = useVideoConfig();
 
   return (
-    <VideoBackground src="video/aerial-suburb-1.mp4" overlay="yellow">
+    <VideoBackground src="video/aerial-suburb-1.mp4" overlay="subtle">
       <Interactive.Div
         name="Hook Title"
         style={{
@@ -36,10 +36,10 @@ export const OpeningHook: React.FC = () => {
             fontSize: 56,
             fontFamily: THEME.font.heading,
             fontWeight: 900,
-            color: THEME.text.primary,
+            color: "#FFFFFF",
             lineHeight: 1.15,
             letterSpacing: "-0.02em",
-            textShadow: "0 2px 20px rgba(255,255,255,0.5)",
+            textShadow: "0 2px 12px rgba(0,0,0,0.6), 0 1px 3px rgba(0,0,0,0.4)",
           }}
         >
           California's Empty
@@ -51,8 +51,9 @@ export const OpeningHook: React.FC = () => {
             fontSize: 24,
             fontFamily: THEME.font.body,
             fontWeight: 400,
-            color: THEME.text.secondary,
+            color: "rgba(255,255,255,0.85)",
             marginTop: 20,
+            textShadow: "0 1px 8px rgba(0,0,0,0.5)",
             lineHeight: 1.5,
             opacity: interpolate(frame, [1 * fps, 2 * fps], [0, 1], {
               extrapolateLeft: "clamp",
@@ -100,7 +101,7 @@ export const MasterPlannedScene: React.FC = () => {
   ];
 
   return (
-    <VideoBackground src="video/suburb-pool.mp4" overlay="yellow">
+    <VideoBackground src="video/suburb-pool.mp4" overlay="subtle">
       <Interactive.Div
         name="Section Content"
         style={{
@@ -116,10 +117,10 @@ export const MasterPlannedScene: React.FC = () => {
             fontSize: 48,
             fontFamily: THEME.font.heading,
             fontWeight: 900,
-            color: THEME.text.primary,
+            color: "#FFFFFF",
             lineHeight: 1.2,
             marginBottom: 48,
-            textShadow: "0 2px 16px rgba(255,255,255,0.4)",
+            textShadow: "0 2px 12px rgba(0,0,0,0.6), 0 1px 3px rgba(0,0,0,0.4)",
             opacity: interpolate(frame, [0, 20], [0, 1], {
               extrapolateLeft: "clamp",
               extrapolateRight: "clamp",
