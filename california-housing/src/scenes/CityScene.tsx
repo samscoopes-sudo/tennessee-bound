@@ -1,10 +1,8 @@
-import { useCurrentFrame, useVideoConfig, interpolate, Interactive } from "remotion";
+import { useCurrentFrame, useVideoConfig, interpolate, Easing, Interactive } from "remotion";
 import { THEME } from "../styles/theme";
-import { WarmBackground } from "../components/WarmBackground";
 import { VideoBackground } from "../components/VideoBackground";
 import { CaliforniaMap } from "../components/CaliforniaMap";
 import { CityTitle } from "../components/CityTitle";
-import { StatCard, StatRow } from "../components/StatCard";
 import { CITIES } from "../data/cities";
 
 const CITY_VIDEOS: Record<number, string> = {
@@ -43,7 +41,7 @@ export const CityMapScene: React.FC<CityMapSceneProps> = ({
 
   if (variant === "stats") {
     return (
-      <WarmBackground variant="cream" accentColor={color}>
+      <VideoBackground src={videoSrc} overlay="dark">
         <CityTitle
           cityName={city.name}
           subtitle={subtitle}
@@ -53,7 +51,60 @@ export const CityMapScene: React.FC<CityMapSceneProps> = ({
         />
 
         {stats.length > 0 && (
-          <StatRow stats={stats} startFrame={Math.floor(1 * fps)} y={350} accentColor={color} />
+          <Interactive.Div
+            name="Stats Row"
+            style={{
+              position: "absolute",
+              left: 80,
+              right: 80,
+              top: 350,
+              display: "flex",
+              gap: 24,
+            }}
+          >
+            {stats.map((stat, i) => (
+              <div
+                key={i}
+                style={{
+                  flex: 1,
+                  padding: "24px 28px",
+                  backgroundColor: "rgba(0,0,0,0.6)",
+                  backdropFilter: "blur(10px)",
+                  borderRadius: 14,
+                  borderLeft: `4px solid ${color}`,
+                  opacity: interpolate(frame, [fps + i * 10, fps + 12 + i * 10], [0, 1], {
+                    extrapolateLeft: "clamp",
+                    extrapolateRight: "clamp",
+                  }),
+                  translate: interpolate(frame, [fps + i * 10, fps + 18 + i * 10], ["0px 15px", "0px 0px"], {
+                    extrapolateLeft: "clamp",
+                    extrapolateRight: "clamp",
+                    easing: Easing.bezier(0.16, 1, 0.3, 1),
+                  }),
+                }}
+              >
+                <div style={{
+                  fontSize: 14,
+                  fontFamily: THEME.font.body,
+                  fontWeight: 600,
+                  color: "rgba(255,255,255,0.7)",
+                  textTransform: "uppercase",
+                  letterSpacing: "0.08em",
+                  marginBottom: 6,
+                }}>
+                  {stat.label}
+                </div>
+                <div style={{
+                  fontSize: 36,
+                  fontFamily: THEME.font.heading,
+                  fontWeight: 900,
+                  color,
+                }}>
+                  {stat.value}
+                </div>
+              </div>
+            ))}
+          </Interactive.Div>
         )}
 
         {highlights.length > 0 && (
@@ -61,10 +112,10 @@ export const CityMapScene: React.FC<CityMapSceneProps> = ({
             name="Highlights"
             style={{
               position: "absolute",
-              left: 120,
-              bottom: 120,
+              left: 80,
+              bottom: 100,
               display: "flex",
-              gap: 24,
+              gap: 20,
             }}
           >
             {highlights.map((h, i) => (
@@ -72,14 +123,15 @@ export const CityMapScene: React.FC<CityMapSceneProps> = ({
                 key={i}
                 name={`Highlight ${i + 1}`}
                 style={{
-                  padding: "16px 28px",
-                  backgroundColor: color + "12",
-                  borderRadius: 12,
+                  padding: "14px 24px",
+                  backgroundColor: "rgba(0,0,0,0.55)",
+                  backdropFilter: "blur(8px)",
+                  borderRadius: 10,
+                  borderLeft: `3px solid ${color}`,
                   fontSize: 20,
                   fontFamily: THEME.font.body,
                   fontWeight: 600,
-                  color: THEME.text.primary,
-                  borderLeft: `4px solid ${color}`,
+                  color: "rgba(255,255,255,0.95)",
                   opacity: interpolate(frame, [fps * 2.5 + i * 10, fps * 3 + i * 10], [0, 1], {
                     extrapolateLeft: "clamp",
                     extrapolateRight: "clamp",
@@ -91,13 +143,13 @@ export const CityMapScene: React.FC<CityMapSceneProps> = ({
             ))}
           </Interactive.Div>
         )}
-      </WarmBackground>
+      </VideoBackground>
     );
   }
 
   if (variant === "split") {
     return (
-      <WarmBackground variant="split" accentColor={color}>
+      <VideoBackground src={videoSrc} overlay="dark">
         <CityTitle
           cityName={city.name}
           subtitle={subtitle}
@@ -108,19 +160,34 @@ export const CityMapScene: React.FC<CityMapSceneProps> = ({
 
         <Interactive.Div
           name="Stats Panel"
-          style={{ position: "absolute", left: 120, top: 280, width: 800 }}
+          style={{ position: "absolute", left: 80, top: 280, width: 700 }}
         >
           {stats.map((stat, i) => (
-            <StatCard
+            <div
               key={i}
-              label={stat.label}
-              value={stat.value}
-              startFrame={Math.floor(fps + i * 10)}
-              accentColor={color}
-              x={0}
-              y={i * 140}
-              width={700}
-            />
+              style={{
+                padding: "18px 24px",
+                marginBottom: 12,
+                backgroundColor: "rgba(0,0,0,0.55)",
+                backdropFilter: "blur(8px)",
+                borderRadius: 12,
+                borderLeft: `4px solid ${color}`,
+                display: "flex",
+                justifyContent: "space-between",
+                alignItems: "center",
+                opacity: interpolate(frame, [fps + i * 10, fps + 12 + i * 10], [0, 1], {
+                  extrapolateLeft: "clamp",
+                  extrapolateRight: "clamp",
+                }),
+              }}
+            >
+              <div style={{ fontSize: 20, fontFamily: THEME.font.body, fontWeight: 500, color: "rgba(255,255,255,0.8)" }}>
+                {stat.label}
+              </div>
+              <div style={{ fontSize: 28, fontFamily: THEME.font.heading, fontWeight: 900, color }}>
+                {stat.value}
+              </div>
+            </div>
           ))}
         </Interactive.Div>
 
@@ -128,11 +195,11 @@ export const CityMapScene: React.FC<CityMapSceneProps> = ({
           name="Mini Map"
           style={{
             position: "absolute",
-            right: 0,
-            top: 0,
-            width: "45%",
-            height: "100%",
-            opacity: interpolate(frame, [10, 30], [0, 0.7], {
+            right: 60,
+            top: 240,
+            width: 500,
+            height: 500,
+            opacity: interpolate(frame, [10, 30], [0, 0.85], {
               extrapolateLeft: "clamp",
               extrapolateRight: "clamp",
             }),
@@ -140,11 +207,11 @@ export const CityMapScene: React.FC<CityMapSceneProps> = ({
         >
           <CaliforniaMap activeCityIndex={cityIndex} showAllCities={false} staggerStart={15} />
         </Interactive.Div>
-      </WarmBackground>
+      </VideoBackground>
     );
   }
 
-  // Default "map" variant — video background with city title overlay
+  // Default "map" variant — video background with city title + map overlay
   return (
     <VideoBackground src={videoSrc} overlay="subtle">
       <Interactive.Div
@@ -168,7 +235,42 @@ export const CityMapScene: React.FC<CityMapSceneProps> = ({
       />
 
       {stats.length > 0 && (
-        <StatRow stats={stats} startFrame={Math.floor(2 * fps)} y={650} accentColor={color} />
+        <Interactive.Div
+          name="Stats Row"
+          style={{
+            position: "absolute",
+            left: 80,
+            right: 80,
+            bottom: 100,
+            display: "flex",
+            gap: 20,
+          }}
+        >
+          {stats.map((stat, i) => (
+            <div
+              key={i}
+              style={{
+                flex: 1,
+                padding: "16px 20px",
+                backgroundColor: "rgba(0,0,0,0.6)",
+                backdropFilter: "blur(10px)",
+                borderRadius: 10,
+                borderLeft: `3px solid ${color}`,
+                opacity: interpolate(frame, [fps * 2 + i * 8, fps * 2 + 12 + i * 8], [0, 1], {
+                  extrapolateLeft: "clamp",
+                  extrapolateRight: "clamp",
+                }),
+              }}
+            >
+              <div style={{ fontSize: 13, fontFamily: THEME.font.body, fontWeight: 600, color: "rgba(255,255,255,0.7)", textTransform: "uppercase", letterSpacing: "0.08em", marginBottom: 4 }}>
+                {stat.label}
+              </div>
+              <div style={{ fontSize: 28, fontFamily: THEME.font.heading, fontWeight: 900, color }}>
+                {stat.value}
+              </div>
+            </div>
+          ))}
+        </Interactive.Div>
       )}
     </VideoBackground>
   );
