@@ -1,321 +1,131 @@
-# Image Collection Guide
-
-Drop images into the section folder matching the slot name.
-Example: `images/dyersburg/dyersburg_downtown.jpg`
-
-**Source:** Wikimedia Commons (CC) preferred, Pexels fallback.
-**Size:** 1920x1080 minimum, landscape orientation.
-**Style:** Neighborhoods & downtowns, NOT generic landscapes.
-
----
-
-## intro/ (6 images)
-
-- **[HIGH]** `tn_suburb_inviting.jpg`
-  Clean, inviting Tennessee suburban street with houses — the kind that makes you think 'I could live here'
-  Search: Tennessee neighborhood street | Tennessee suburban homes
-  *Opening shot. Warm, welcoming. NOT a mansion, not a shack — middle-class homes.*
-
-- [MED] `tn_neighborhood_charming.jpg`
-  Another inviting TN neighborhood — different angle/town from tn_suburb_inviting
-  Search: Tennessee small town homes | Tennessee residential neighborhood
-  *Second establishing shot. Variety from first.*
-
-- [MED] `tn_house_front.jpg`
-  Single move-in-ready home front — clean yard, good condition, affordable-looking
-  Search: Tennessee house for sale | Tennessee single family home
-  *Represents the $135K-$200K price range. NOT luxury.*
-
-- [MED] `tn_house_second.jpg`
-  Second home — different style/town, also move-in-ready and affordable-looking
-  Search: Tennessee bungalow | Tennessee ranch house
-  *For the 'two homes' concept. Visually distinct from tn_house_front.*
-
-- [MED] `tennessee_welcome.jpg`
-  Tennessee state welcome sign or iconic state marker
-  Search: Tennessee welcome sign | Welcome to Tennessee
-  *Establishing the state. Can reuse from tn-remotion if available.*
-
-- [MED] `tn_small_town_main.jpg`
-  Small Tennessee town main street — quiet, clean, real (not touristy)
-  Search: Tennessee small town main street | Tennessee downtown small town
-  *Represents the affordable towns VO is about to introduce.*
-
-## forecast/ (5 images)
-
-- **[HIGH]** `nashville_skyline.jpg`
-  Nashville skyline — recognizable, daytime preferred
-  Search: Nashville Tennessee skyline | Nashville downtown skyline
-  *Used in Forecast and Price Ripple sections. Hero Nashville shot.*
-
-- [MED] `nashville_construction.jpg`
-  Nashville area new construction or development — cranes, new builds
-  Search: Nashville construction | Nashville development
-  *Shows the growth pressure.*
-
-- **[HIGH]** `chattanooga_skyline.jpg`
-  Chattanooga skyline or downtown — recognizable shot
-  Search: Chattanooga Tennessee skyline | Chattanooga downtown
-  *Used in Forecast and Cleveland sections.*
-
-- [MED] `knoxville_skyline.jpg`
-  Knoxville skyline or downtown area
-  Search: Knoxville Tennessee skyline | Knoxville downtown
-  *Brief appearance in Forecast section.*
-
-- [MED] `tn_suburb_growth.jpg`
-  Tennessee suburban development showing growth — new subdivisions, expanding neighborhoods
-  Search: Tennessee suburb development | Tennessee new subdivision
-  *Visual for the expansion/repricing narrative.*
-
-## three_forces/ (5 images)
-
-- [MED] `tn_moving_scene.jpg`
-  Moving truck or moving boxes — migration concept
-  Search: moving truck residential | moving boxes home
-  *Force #1: Migration. Can be generic (not TN-specific).*
-
-- [MED] `tn_capitol.jpg`
-  Tennessee State Capitol building in Nashville
-  Search: Tennessee State Capitol | Tennessee Capitol Nashville
-  *Force #2: No income tax — represents state policy.*
-
-- [MED] `tn_retirees_porch.jpg`
-  Retirees or older couple on a porch or in a neighborhood — relaxed, happy
-  Search: retirees porch | retired couple home
-  *Retiree lifestyle in TN. Can be generic southern porch scene.*
-
-- [MED] `tn_for_sale_sign.jpg`
-  For sale sign in front of a home — preferably Tennessee
-  Search: house for sale sign | Tennessee home for sale
-  *Migration pressure pushing prices up.*
-
-- [LOW] `tn_grocery_store.jpg`
-  Grocery store or cost-of-living visual — shopping, everyday life
-  Search: grocery store Tennessee | small town grocery
-  *SS check covering groceries + mortgage.*
-
-## dyersburg/ (8 images)
-
-- **[HIGH]** `dyersburg_downtown.jpg`
-  Dyersburg TN downtown or main street — the town square area
-  Search: Dyersburg Tennessee downtown | Dyersburg TN main street
-  *Hero Dyersburg shot. Town square with restaurants and local shops.*
-
-- [MED] `dyersburg_courthouse.jpg`
-  Dyer County Courthouse or government building in Dyersburg
-  Search: Dyer County Courthouse | Dyersburg courthouse
-  *County seat visual.*
-
-- **[HIGH]** `dyersburg_neighborhood.jpg`
-  Residential neighborhood in Dyersburg — clean, modest, livable homes
-  Search: Dyersburg Tennessee homes | Dyersburg residential
-  *Shows what $135K buys. Multiple uses.*
-
-- [MED] `dyersburg_residential_2.jpg`
-  Second residential view of Dyersburg — different neighborhood or angle
-  Search: Dyersburg Tennessee street | Dyersburg homes
-  *Variety shot. Shows volume of housing available.*
-
-- **[HIGH]** `dyer_county_farmland.jpg`
-  Dyer County agricultural landscape — flat delta farmland, cotton or soybean fields
-  Search: Dyer County Tennessee farmland | West Tennessee farmland
-  *The 'honest part' — flat, agricultural, delta country.*
-
-- [MED] `dyer_county_landscape.jpg`
-  Wider Dyer County landscape showing the flat terrain
-  Search: West Tennessee landscape | Tennessee flat terrain
-  *No mountains, no lake — honest geography.*
-
-- [LOW] `dyersburg_commercial.jpg`
-  Dyersburg commercial area — Walmart, shopping centers, everyday infrastructure
-  Search: Dyersburg Tennessee shopping | Dyersburg commercial
-  *Shows the town has basic infrastructure.*
-
-- [LOW] `dyersburg_medical.jpg`
-  West Tennessee Healthcare / Dyersburg hospital or medical facility
-  Search: Dyersburg hospital | West Tennessee Healthcare
-  *Regional medical center mentioned in script.*
-
-## cleveland/ (7 images)
-
-- **[HIGH]** `cleveland_tn_downtown.jpg`
-  Cleveland TN downtown area — shops, streets, town character
-  Search: Cleveland Tennessee downtown | Cleveland TN main street
-  *Hero Cleveland shot.*
-
-- [MED] `cleveland_neighborhood.jpg`
-  Residential neighborhood in or near Cleveland TN
-  Search: Cleveland Tennessee homes | Bradley County Tennessee neighborhood
-  *Shows the housing stock.*
-
-- **[HIGH]** `cleveland_foothills.jpg`
-  Appalachian foothills near Cleveland TN — mountains visible, green terrain
-  Search: Appalachian foothills Tennessee | Cleveland Tennessee mountains
-  *Mountain-adjacent selling point. The draw of this area.*
-
-- [MED] `chattanooga_downtown.jpg`
-  Chattanooga downtown — urban, vibrant, tech-friendly feel
-  Search: Chattanooga downtown | Chattanooga Tennessee streets
-  *Shows what Cleveland is near. The spillover source.*
-
-- [MED] `chattanooga_riverfront.jpg`
-  Chattanooga riverfront or Walnut Street Bridge area
-  Search: Chattanooga riverfront | Walnut Street Bridge Chattanooga
-  *Iconic Chattanooga visual.*
-
-- [LOW] `copperhill_tn.jpg`
-  Copperhill TN area — small mountain town
-  Search: Copperhill Tennessee | Polk County Tennessee
-  *$213K market. Mountain town feel.*
-
-- [LOW] `benton_tn.jpg`
-  Benton TN area — small town in Polk County
-  Search: Benton Tennessee | Benton TN
-  *$271K market. Alternative to Cleveland proper.*
-
-## mcminnville/ (5 images)
-
-- **[HIGH]** `mcminnville_downtown.jpg`
-  McMinnville TN downtown or town center
-  Search: McMinnville Tennessee downtown | McMinnville TN main street
-  *Hero McMinnville shot.*
-
-- **[HIGH]** `mcminnville_nursery.jpg`
-  Plant nursery in McMinnville area — ornamental trees, shrubs, greenhouses
-  Search: McMinnville Tennessee nursery | Warren County nursery
-  *Nursery capital of the country. Key visual.*
-
-- [MED] `mcminnville_residential.jpg`
-  Residential area in McMinnville — quiet, green, affordable homes
-  Search: McMinnville Tennessee homes | McMinnville residential
-  *Shows what housing looks like here.*
-
-- [MED] `cumberland_plateau.jpg`
-  Cumberland Plateau landscape near McMinnville — elevated terrain, forests
-  Search: Cumberland Plateau Tennessee | Cumberland Plateau McMinnville
-  *Geographic context for McMinnville.*
-
-- [LOW] `mcminnville_green.jpg`
-  Green scenery around McMinnville — lush, quiet, natural
-  Search: McMinnville Tennessee scenery | Warren County Tennessee nature
-  *Town is 'green and quiet'.*
-
-## price_ripple/ (2 images)
-
-- [MED] `nashville_expensive.jpg`
-  Expensive Nashville neighborhood — high-end homes or condos, showing the price ceiling
-  Search: Nashville expensive homes | Nashville condos
-  *$480K median visual. The center of the ripple.*
-
-- [MED] `tn_outer_town.jpg`
-  Quiet outer Tennessee town — the kind 60-90 min from Nashville
-  Search: small town Tennessee | rural Tennessee town
-  *Represents the towns still at the beginning of the price cycle.*
-
-## memphis/ (8 images)
-
-- **[HIGH]** `memphis_downtown.jpg`
-  Memphis downtown skyline or Main Street area
-  Search: Memphis Tennessee downtown | Memphis skyline
-  *Hero Memphis shot. Opening the Memphis section.*
-
-- **[HIGH]** `memphis_neighborhood_quiet.jpg`
-  Quiet, established Memphis neighborhood — NOT Beale Street tourist area. Residential, clean, safe-feeling.
-  Search: Memphis Tennessee neighborhood | Memphis residential area
-  *Counters the 'rough' narrative. Tipton/Fayette/Shelby quiet areas.*
-
-- **[HIGH]** `memphis_airport.jpg`
-  Memphis International Airport — terminal, runway, or exterior. FedEx hub visible is a bonus.
-  Search: Memphis International Airport | Memphis airport
-  *Major infrastructure selling point. Direct flights.*
-
-- **[HIGH]** `memphis_hospital.jpg`
-  Methodist Le Bonheur Healthcare hospital in Memphis — exterior or medical campus
-  Search: Methodist Le Bonheur Memphis | Memphis hospital
-  *Healthcare corridor selling point. Essential for retirees.*
-
-- [MED] `memphis_neighborhood_2.jpg`
-  Second Memphis neighborhood shot — different area, also quiet and established
-  Search: Memphis suburb homes | Shelby County Tennessee homes
-  *Shows variety within the metro.*
-
-- [MED] `memphis_fedex.jpg`
-  FedEx presence in Memphis — headquarters, planes, or logistics hub
-  Search: FedEx Memphis | FedEx headquarters Memphis
-  *Job market anchor.*
-
-- [LOW] `tipton_county.jpg`
-  Tipton County TN — rural/suburban area near Memphis
-  Search: Tipton County Tennessee | Covington Tennessee
-  *Affordable community near Memphis.*
-
-- [LOW] `fayette_county.jpg`
-  Fayette County TN — rural/suburban area near Memphis
-  Search: Fayette County Tennessee | Somerville Tennessee
-  *Affordable community near Memphis.*
-
-## tax_mistake/ (3 images)
-
-- [MED] `tn_county_courthouse.jpg`
-  Generic Tennessee county courthouse — represents county-level tax policy
-  Search: Tennessee county courthouse | Tennessee courthouse
-  *95 counties, each with different tax rates.*
-
-- [MED] `tn_property_tax_visual.jpg`
-  Property/home with tax or money concept — mailbox, tax bill arrival feel
-  Search: property tax bill | home taxes
-  *Visualizing the tax mistake. Can be generic.*
-
-- [LOW] `tn_senior_home.jpg`
-  Older homeowner or senior at their home — represents 65+ tax freeze eligibility
-  Search: senior homeowner | retired at home
-  *27 counties with senior property tax freeze.*
-
-## the_window/ (3 images)
-
-- [MED] `tn_houses_row.jpg`
-  Row of Tennessee homes with for-sale signs — inventory visual
-  Search: houses for sale | multiple homes for sale
-  *12,000 price-reduced listings.*
-
-- [LOW] `tn_negotiation.jpg`
-  Real estate negotiation concept — handshake, offer, keys exchange
-  Search: real estate offer | home buying negotiation
-  *Buyer leverage / negotiating room.*
-
-- [LOW] `tn_open_house.jpg`
-  Open house or home tour scene
-  Search: open house real estate | home tour
-  *Subscriber story about touring three towns.*
-
-## math_close/ (3 images)
-
-- [MED] `california_expensive.jpg`
-  Expensive California neighborhood — representing the $600K median being left behind
-  Search: California expensive homes | California suburb
-  *CA $600K → TN $150K comparison.*
-
-- [MED] `tn_dream_home.jpg`
-  Beautiful but affordable Tennessee home — the destination, the dream landing
-  Search: Tennessee dream home | Tennessee affordable nice home
-  *Final emotional beat. The lifestyle inversion.*
-
-- [MED] `tn_sunset_porch.jpg`
-  Sunset or golden hour porch scene in Tennessee — peaceful, retirement vibes
-  Search: Tennessee porch sunset | southern porch evening
-  *Closing emotional shot.*
-
-## cta_final/ (1 images)
-
-- [MED] `tn_road_ahead.jpg`
-  Open Tennessee road stretching ahead — represents the journey, what's next
-  Search: Tennessee road | Tennessee highway
-  *Final shot. Forward momentum.*
-
----
-**Total: 56 images across 12 sections**
-
-HIGH = hero shot / multiple uses. Collect these first.
-MED = single use, important. Collect second.
-LOW = fallback / optional. Skip if short on time.
+# Image Collection — Tennessee Affordable Housing
+
+**Total: 103 unique image slots, all filled**
+**Size: 74MB total**
+
+## intro/ (12 images)
+- [x] tn_suburb_inviting.jpg (524KB)
+- [x] tn_neighborhood_charming.jpg (721KB)
+- [x] tn_house_front.jpg (942KB)
+- [x] tn_house_second.jpg (807KB)
+- [x] tennessee_welcome.jpg (315KB)
+- [x] tn_small_town_main.jpg (1200KB)
+- [x] tn_small_town_square.jpg (1280KB)
+- [x] tn_porch_swing.jpg (1893KB)
+- [x] tn_leafy_street.jpg (491KB)
+- [x] tn_mailbox_row.jpg (931KB)
+- [x] tn_neighborhood_autumn.jpg (294KB)
+- [x] tn_suburb_aerial.jpg (653KB)
+
+## forecast/ (10 images)
+- [x] nashville_skyline.jpg (510KB)
+- [x] nashville_construction.jpg (955KB)
+- [x] chattanooga_skyline.jpg (480KB)
+- [x] knoxville_skyline.jpg (616KB)
+- [x] tn_suburb_growth.jpg (753KB)
+- [x] nashville_aerial.jpg (935KB)
+- [x] nashville_traffic.jpg (638KB)
+- [x] tn_new_homes_construction.jpg (872KB)
+- [x] nashville_growth_skyline.jpg (597KB)
+- [x] tn_new_development.jpg (1054KB)
+
+## three_forces/ (8 images)
+- [x] tn_moving_scene.jpg (462KB)
+- [x] tn_capitol.jpg (1274KB)
+- [x] tn_retirees_porch.jpg (561KB)
+- [x] tn_for_sale_sign.jpg (958KB)
+- [x] tn_grocery_store.jpg (676KB)
+- [x] tn_social_security_card.jpg (677KB)
+- [x] california_suburb_expensive.jpg (597KB)
+- [x] tn_moving_boxes_packed.jpg (903KB)
+
+## dyersburg/ (13 images)
+- [x] dyersburg_downtown.jpg (602KB)
+- [x] dyersburg_courthouse.jpg (1279KB)
+- [x] dyersburg_neighborhood.jpg (602KB)
+- [x] dyersburg_residential_2.jpg (713KB)
+- [x] dyer_county_farmland.jpg (563KB)
+- [x] dyer_county_landscape.jpg (456KB)
+- [x] dyersburg_commercial.jpg (902KB)
+- [x] dyersburg_medical.jpg (1345KB)
+- [x] dyersburg_church.jpg (509KB)
+- [x] dyersburg_park.jpg (1099KB)
+- [x] dyer_county_road.jpg (651KB)
+- [x] dyersburg_home_closeup.jpg (540KB)
+- [x] dyersburg_street.jpg (905KB)
+
+## cleveland/ (11 images)
+- [x] cleveland_tn_downtown.jpg (504KB)
+- [x] cleveland_neighborhood.jpg (611KB)
+- [x] cleveland_foothills.jpg (573KB)
+- [x] chattanooga_downtown.jpg (542KB)
+- [x] chattanooga_riverfront.jpg (458KB)
+- [x] copperhill_tn.jpg (604KB)
+- [x] benton_tn.jpg (381KB)
+- [x] ocoee_river.jpg (1697KB)
+- [x] cleveland_mountain_view.jpg (537KB)
+- [x] chattanooga_fiber.jpg (743KB)
+- [x] cleveland_scenic.jpg (598KB)
+
+## mcminnville/ (8 images)
+- [x] mcminnville_downtown.jpg (762KB)
+- [x] mcminnville_nursery.jpg (576KB)
+- [x] mcminnville_residential.jpg (641KB)
+- [x] cumberland_plateau.jpg (299KB)
+- [x] mcminnville_green.jpg (995KB)
+- [x] mcminnville_nursery_rows.jpg (576KB)
+- [x] murfreesboro_suburb.jpg (453KB)
+- [x] mcminnville_falls.jpg (819KB)
+
+## price_ripple/ (4 images)
+- [x] nashville_expensive.jpg (332KB)
+- [x] tn_outer_town.jpg (947KB)
+- [x] nashville_sprawl.jpg (1274KB)
+- [x] tn_ring_town.jpg (1075KB)
+
+## memphis/ (17 images)
+- [x] memphis_downtown.jpg (788KB)
+- [x] memphis_neighborhood_quiet.jpg (497KB)
+- [x] memphis_airport.jpg (476KB)
+- [x] memphis_hospital.jpg (1345KB)
+- [x] memphis_neighborhood_2.jpg (699KB)
+- [x] memphis_fedex.jpg (377KB)
+- [x] tipton_county.jpg (699KB)
+- [x] fayette_county.jpg (879KB)
+- [x] memphis_beale_street.jpg (433KB)
+- [x] memphis_riverfront.jpg (468KB)
+- [x] memphis_midtown.jpg (440KB)
+- [x] memphis_park_greenery.jpg (864KB)
+- [x] memphis_street_scene.jpg (1217KB)
+- [x] memphis_broad_ave.jpg (419KB)
+- [x] orange_mound.jpg (450KB)
+- [x] cooper_young_memphis.jpg (572KB)
+- [x] downtown_memphis_wide.jpg (496KB)
+
+## tax_mistake/ (5 images)
+- [x] tn_county_courthouse.jpg (773KB)
+- [x] tn_property_tax_visual.jpg (540KB)
+- [x] tn_senior_home.jpg (686KB)
+- [x] tn_county_map_visual.jpg (570KB)
+- [x] tn_tax_office.jpg (927KB)
+
+## the_window/ (6 images)
+- [x] tn_houses_row.jpg (524KB)
+- [x] tn_negotiation.jpg (727KB)
+- [x] tn_open_house.jpg (936KB)
+- [x] tn_price_reduced.jpg (377KB)
+- [x] tn_empty_listing.jpg (591KB)
+- [x] tn_bidding_war.jpg (1018KB)
+
+## math_close/ (6 images)
+- [x] california_expensive.jpg (434KB)
+- [x] tn_dream_home.jpg (1500KB)
+- [x] tn_sunset_porch.jpg (410KB)
+- [x] tn_savings_visual.jpg (607KB)
+- [x] tn_garden_retirement.jpg (903KB)
+- [x] tn_community_gathering.jpg (721KB)
+
+## cta_final/ (3 images)
+- [x] tn_road_ahead.jpg (299KB)
+- [x] tn_sunrise_hope.jpg (1129KB)
+- [x] tn_welcome_back.jpg (1542KB)
