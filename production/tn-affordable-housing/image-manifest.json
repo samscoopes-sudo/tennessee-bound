@@ -1,0 +1,490 @@
+{
+  "_note": "Image manifest for TN Affordable Housing video. Each slot is a unique image needed. Drop collected .jpg files into the images/ folder using the slot name as filename (e.g. dyersburg_downtown.jpg). Priority: HIGH = appears multiple times or is hero shot, MED = single use but important, LOW = fallback/optional.",
+  "_source": "Wikimedia Commons (CC-licensed) preferred. Pexels fallback.",
+  "_style": "Neighborhoods and downtowns, NOT generic landscapes. Clean, inviting, editorial. 1920x1080 minimum.",
+
+  "slots": [
+    {
+      "slot": "tn_suburb_inviting",
+      "section": "intro",
+      "priority": "HIGH",
+      "description": "Clean, inviting Tennessee suburban street with houses — the kind that makes you think 'I could live here'",
+      "search_terms": ["Tennessee neighborhood street", "Tennessee suburban homes", "Tennessee residential area"],
+      "notes": "Opening shot. Warm, welcoming. NOT a mansion, not a shack — middle-class homes."
+    },
+    {
+      "slot": "tn_neighborhood_charming",
+      "section": "intro",
+      "priority": "MED",
+      "description": "Another inviting TN neighborhood — different angle/town from tn_suburb_inviting",
+      "search_terms": ["Tennessee small town homes", "Tennessee residential neighborhood"],
+      "notes": "Second establishing shot. Variety from first."
+    },
+    {
+      "slot": "tn_house_front",
+      "section": "intro",
+      "priority": "MED",
+      "description": "Single move-in-ready home front — clean yard, good condition, affordable-looking",
+      "search_terms": ["Tennessee house for sale", "Tennessee single family home", "affordable Tennessee home"],
+      "notes": "Represents the $135K-$200K price range. NOT luxury."
+    },
+    {
+      "slot": "tn_house_second",
+      "section": "intro",
+      "priority": "MED",
+      "description": "Second home — different style/town, also move-in-ready and affordable-looking",
+      "search_terms": ["Tennessee bungalow", "Tennessee ranch house", "small town Tennessee home"],
+      "notes": "For the 'two homes' concept. Visually distinct from tn_house_front."
+    },
+    {
+      "slot": "tennessee_welcome",
+      "section": "intro",
+      "priority": "MED",
+      "description": "Tennessee state welcome sign or iconic state marker",
+      "search_terms": ["Tennessee welcome sign", "Welcome to Tennessee", "Tennessee state line sign"],
+      "notes": "Establishing the state. Can reuse from tn-remotion if available."
+    },
+    {
+      "slot": "tn_small_town_main",
+      "section": "intro",
+      "priority": "MED",
+      "description": "Small Tennessee town main street — quiet, clean, real (not touristy)",
+      "search_terms": ["Tennessee small town main street", "Tennessee downtown small town"],
+      "notes": "Represents the affordable towns VO is about to introduce."
+    },
+
+    {
+      "slot": "nashville_skyline",
+      "section": "forecast",
+      "priority": "HIGH",
+      "description": "Nashville skyline — recognizable, daytime preferred",
+      "search_terms": ["Nashville Tennessee skyline", "Nashville downtown skyline", "Nashville cityscape"],
+      "notes": "Used in Forecast and Price Ripple sections. Hero Nashville shot."
+    },
+    {
+      "slot": "nashville_construction",
+      "section": "forecast",
+      "priority": "MED",
+      "description": "Nashville area new construction or development — cranes, new builds",
+      "search_terms": ["Nashville construction", "Nashville development", "Nashville new buildings"],
+      "notes": "Shows the growth pressure."
+    },
+    {
+      "slot": "chattanooga_skyline",
+      "section": "forecast",
+      "priority": "HIGH",
+      "description": "Chattanooga skyline or downtown — recognizable shot",
+      "search_terms": ["Chattanooga Tennessee skyline", "Chattanooga downtown", "Chattanooga cityscape"],
+      "notes": "Used in Forecast and Cleveland sections."
+    },
+    {
+      "slot": "knoxville_skyline",
+      "section": "forecast",
+      "priority": "MED",
+      "description": "Knoxville skyline or downtown area",
+      "search_terms": ["Knoxville Tennessee skyline", "Knoxville downtown", "Knoxville cityscape"],
+      "notes": "Brief appearance in Forecast section."
+    },
+    {
+      "slot": "tn_suburb_growth",
+      "section": "forecast",
+      "priority": "MED",
+      "description": "Tennessee suburban development showing growth — new subdivisions, expanding neighborhoods",
+      "search_terms": ["Tennessee suburb development", "Tennessee new subdivision", "Tennessee housing development"],
+      "notes": "Visual for the expansion/repricing narrative."
+    },
+
+    {
+      "slot": "tn_moving_scene",
+      "section": "three_forces",
+      "priority": "MED",
+      "description": "Moving truck or moving boxes — migration concept",
+      "search_terms": ["moving truck residential", "moving boxes home", "family moving"],
+      "notes": "Force #1: Migration. Can be generic (not TN-specific)."
+    },
+    {
+      "slot": "tn_capitol",
+      "section": "three_forces",
+      "priority": "MED",
+      "description": "Tennessee State Capitol building in Nashville",
+      "search_terms": ["Tennessee State Capitol", "Tennessee Capitol Nashville", "Tennessee state capitol building"],
+      "notes": "Force #2: No income tax — represents state policy."
+    },
+    {
+      "slot": "tn_retirees_porch",
+      "section": "three_forces",
+      "priority": "MED",
+      "description": "Retirees or older couple on a porch or in a neighborhood — relaxed, happy",
+      "search_terms": ["retirees porch", "retired couple home", "senior couple neighborhood"],
+      "notes": "Retiree lifestyle in TN. Can be generic southern porch scene."
+    },
+    {
+      "slot": "tn_for_sale_sign",
+      "section": "three_forces",
+      "priority": "MED",
+      "description": "For sale sign in front of a home — preferably Tennessee",
+      "search_terms": ["house for sale sign", "Tennessee home for sale", "real estate for sale sign"],
+      "notes": "Migration pressure pushing prices up."
+    },
+    {
+      "slot": "tn_grocery_store",
+      "section": "three_forces",
+      "priority": "LOW",
+      "description": "Grocery store or cost-of-living visual — shopping, everyday life",
+      "search_terms": ["grocery store Tennessee", "small town grocery", "supermarket"],
+      "notes": "SS check covering groceries + mortgage."
+    },
+
+    {
+      "slot": "dyersburg_downtown",
+      "section": "dyersburg",
+      "priority": "HIGH",
+      "description": "Dyersburg TN downtown or main street — the town square area",
+      "search_terms": ["Dyersburg Tennessee downtown", "Dyersburg TN main street", "Dyersburg town square"],
+      "notes": "Hero Dyersburg shot. Town square with restaurants and local shops."
+    },
+    {
+      "slot": "dyersburg_courthouse",
+      "section": "dyersburg",
+      "priority": "MED",
+      "description": "Dyer County Courthouse or government building in Dyersburg",
+      "search_terms": ["Dyer County Courthouse", "Dyersburg courthouse", "Dyersburg Tennessee courthouse"],
+      "notes": "County seat visual."
+    },
+    {
+      "slot": "dyersburg_neighborhood",
+      "section": "dyersburg",
+      "priority": "HIGH",
+      "description": "Residential neighborhood in Dyersburg — clean, modest, livable homes",
+      "search_terms": ["Dyersburg Tennessee homes", "Dyersburg residential", "Dyersburg neighborhood"],
+      "notes": "Shows what $135K buys. Multiple uses."
+    },
+    {
+      "slot": "dyersburg_residential_2",
+      "section": "dyersburg",
+      "priority": "MED",
+      "description": "Second residential view of Dyersburg — different neighborhood or angle",
+      "search_terms": ["Dyersburg Tennessee street", "Dyersburg homes", "Dyer County residential"],
+      "notes": "Variety shot. Shows volume of housing available."
+    },
+    {
+      "slot": "dyer_county_farmland",
+      "section": "dyersburg",
+      "priority": "HIGH",
+      "description": "Dyer County agricultural landscape — flat delta farmland, cotton or soybean fields",
+      "search_terms": ["Dyer County Tennessee farmland", "West Tennessee farmland", "Tennessee delta agriculture", "Mississippi River delta Tennessee"],
+      "notes": "The 'honest part' — flat, agricultural, delta country."
+    },
+    {
+      "slot": "dyer_county_landscape",
+      "section": "dyersburg",
+      "priority": "MED",
+      "description": "Wider Dyer County landscape showing the flat terrain",
+      "search_terms": ["West Tennessee landscape", "Tennessee flat terrain", "northwest Tennessee countryside"],
+      "notes": "No mountains, no lake — honest geography."
+    },
+    {
+      "slot": "dyersburg_commercial",
+      "section": "dyersburg",
+      "priority": "LOW",
+      "description": "Dyersburg commercial area — Walmart, shopping centers, everyday infrastructure",
+      "search_terms": ["Dyersburg Tennessee shopping", "Dyersburg commercial", "Dyersburg stores"],
+      "notes": "Shows the town has basic infrastructure."
+    },
+    {
+      "slot": "dyersburg_medical",
+      "section": "dyersburg",
+      "priority": "LOW",
+      "description": "West Tennessee Healthcare / Dyersburg hospital or medical facility",
+      "search_terms": ["Dyersburg hospital", "West Tennessee Healthcare", "Dyer County medical center"],
+      "notes": "Regional medical center mentioned in script."
+    },
+
+    {
+      "slot": "cleveland_tn_downtown",
+      "section": "cleveland",
+      "priority": "HIGH",
+      "description": "Cleveland TN downtown area — shops, streets, town character",
+      "search_terms": ["Cleveland Tennessee downtown", "Cleveland TN main street", "Cleveland Tennessee city"],
+      "notes": "Hero Cleveland shot."
+    },
+    {
+      "slot": "cleveland_neighborhood",
+      "section": "cleveland",
+      "priority": "MED",
+      "description": "Residential neighborhood in or near Cleveland TN",
+      "search_terms": ["Cleveland Tennessee homes", "Bradley County Tennessee neighborhood", "Cleveland TN residential"],
+      "notes": "Shows the housing stock."
+    },
+    {
+      "slot": "cleveland_foothills",
+      "section": "cleveland",
+      "priority": "HIGH",
+      "description": "Appalachian foothills near Cleveland TN — mountains visible, green terrain",
+      "search_terms": ["Appalachian foothills Tennessee", "Cleveland Tennessee mountains", "Bradley County foothills", "Southeast Tennessee mountains"],
+      "notes": "Mountain-adjacent selling point. The draw of this area."
+    },
+    {
+      "slot": "chattanooga_downtown",
+      "section": "cleveland",
+      "priority": "MED",
+      "description": "Chattanooga downtown — urban, vibrant, tech-friendly feel",
+      "search_terms": ["Chattanooga downtown", "Chattanooga Tennessee streets", "Chattanooga urban"],
+      "notes": "Shows what Cleveland is near. The spillover source."
+    },
+    {
+      "slot": "chattanooga_riverfront",
+      "section": "cleveland",
+      "priority": "MED",
+      "description": "Chattanooga riverfront or Walnut Street Bridge area",
+      "search_terms": ["Chattanooga riverfront", "Walnut Street Bridge Chattanooga", "Tennessee River Chattanooga"],
+      "notes": "Iconic Chattanooga visual."
+    },
+    {
+      "slot": "copperhill_tn",
+      "section": "cleveland",
+      "priority": "LOW",
+      "description": "Copperhill TN area — small mountain town",
+      "search_terms": ["Copperhill Tennessee", "Polk County Tennessee", "Copperhill TN town"],
+      "notes": "$213K market. Mountain town feel."
+    },
+    {
+      "slot": "benton_tn",
+      "section": "cleveland",
+      "priority": "LOW",
+      "description": "Benton TN area — small town in Polk County",
+      "search_terms": ["Benton Tennessee", "Benton TN", "Polk County Tennessee town"],
+      "notes": "$271K market. Alternative to Cleveland proper."
+    },
+
+    {
+      "slot": "mcminnville_downtown",
+      "section": "mcminnville",
+      "priority": "HIGH",
+      "description": "McMinnville TN downtown or town center",
+      "search_terms": ["McMinnville Tennessee downtown", "McMinnville TN main street", "McMinnville Tennessee city"],
+      "notes": "Hero McMinnville shot."
+    },
+    {
+      "slot": "mcminnville_nursery",
+      "section": "mcminnville",
+      "priority": "HIGH",
+      "description": "Plant nursery in McMinnville area — ornamental trees, shrubs, greenhouses",
+      "search_terms": ["McMinnville Tennessee nursery", "Warren County nursery", "Tennessee plant nursery", "ornamental nursery Tennessee"],
+      "notes": "Nursery capital of the country. Key visual."
+    },
+    {
+      "slot": "mcminnville_residential",
+      "section": "mcminnville",
+      "priority": "MED",
+      "description": "Residential area in McMinnville — quiet, green, affordable homes",
+      "search_terms": ["McMinnville Tennessee homes", "McMinnville residential", "Warren County Tennessee homes"],
+      "notes": "Shows what housing looks like here."
+    },
+    {
+      "slot": "cumberland_plateau",
+      "section": "mcminnville",
+      "priority": "MED",
+      "description": "Cumberland Plateau landscape near McMinnville — elevated terrain, forests",
+      "search_terms": ["Cumberland Plateau Tennessee", "Cumberland Plateau McMinnville", "Tennessee plateau landscape"],
+      "notes": "Geographic context for McMinnville."
+    },
+    {
+      "slot": "mcminnville_green",
+      "section": "mcminnville",
+      "priority": "LOW",
+      "description": "Green scenery around McMinnville — lush, quiet, natural",
+      "search_terms": ["McMinnville Tennessee scenery", "Warren County Tennessee nature", "Central Tennessee green"],
+      "notes": "Town is 'green and quiet'."
+    },
+
+    {
+      "slot": "nashville_expensive",
+      "section": "price_ripple",
+      "priority": "MED",
+      "description": "Expensive Nashville neighborhood — high-end homes or condos, showing the price ceiling",
+      "search_terms": ["Nashville expensive homes", "Nashville condos", "Nashville luxury neighborhood", "Nashville Gulch"],
+      "notes": "$480K median visual. The center of the ripple."
+    },
+    {
+      "slot": "tn_outer_town",
+      "section": "price_ripple",
+      "priority": "MED",
+      "description": "Quiet outer Tennessee town — the kind 60-90 min from Nashville",
+      "search_terms": ["small town Tennessee", "rural Tennessee town", "Tennessee outer suburb"],
+      "notes": "Represents the towns still at the beginning of the price cycle."
+    },
+
+    {
+      "slot": "memphis_downtown",
+      "section": "memphis",
+      "priority": "HIGH",
+      "description": "Memphis downtown skyline or Main Street area",
+      "search_terms": ["Memphis Tennessee downtown", "Memphis skyline", "Memphis Main Street"],
+      "notes": "Hero Memphis shot. Opening the Memphis section."
+    },
+    {
+      "slot": "memphis_neighborhood_quiet",
+      "section": "memphis",
+      "priority": "HIGH",
+      "description": "Quiet, established Memphis neighborhood — NOT Beale Street tourist area. Residential, clean, safe-feeling.",
+      "search_terms": ["Memphis Tennessee neighborhood", "Memphis residential area", "East Memphis homes", "Germantown Tennessee", "Collierville Tennessee"],
+      "notes": "Counters the 'rough' narrative. Tipton/Fayette/Shelby quiet areas."
+    },
+    {
+      "slot": "memphis_airport",
+      "section": "memphis",
+      "priority": "HIGH",
+      "description": "Memphis International Airport — terminal, runway, or exterior. FedEx hub visible is a bonus.",
+      "search_terms": ["Memphis International Airport", "Memphis airport", "Memphis airport terminal", "FedEx Memphis hub"],
+      "notes": "Major infrastructure selling point. Direct flights."
+    },
+    {
+      "slot": "memphis_hospital",
+      "section": "memphis",
+      "priority": "HIGH",
+      "description": "Methodist Le Bonheur Healthcare hospital in Memphis — exterior or medical campus",
+      "search_terms": ["Methodist Le Bonheur Memphis", "Memphis hospital", "Methodist Healthcare Memphis", "Memphis medical center"],
+      "notes": "Healthcare corridor selling point. Essential for retirees."
+    },
+    {
+      "slot": "memphis_neighborhood_2",
+      "section": "memphis",
+      "priority": "MED",
+      "description": "Second Memphis neighborhood shot — different area, also quiet and established",
+      "search_terms": ["Memphis suburb homes", "Shelby County Tennessee homes", "Memphis residential street"],
+      "notes": "Shows variety within the metro."
+    },
+    {
+      "slot": "memphis_fedex",
+      "section": "memphis",
+      "priority": "MED",
+      "description": "FedEx presence in Memphis — headquarters, planes, or logistics hub",
+      "search_terms": ["FedEx Memphis", "FedEx headquarters Memphis", "FedEx planes Memphis"],
+      "notes": "Job market anchor."
+    },
+    {
+      "slot": "tipton_county",
+      "section": "memphis",
+      "priority": "LOW",
+      "description": "Tipton County TN — rural/suburban area near Memphis",
+      "search_terms": ["Tipton County Tennessee", "Covington Tennessee", "Tipton County homes"],
+      "notes": "Affordable community near Memphis."
+    },
+    {
+      "slot": "fayette_county",
+      "section": "memphis",
+      "priority": "LOW",
+      "description": "Fayette County TN — rural/suburban area near Memphis",
+      "search_terms": ["Fayette County Tennessee", "Somerville Tennessee", "Fayette County homes"],
+      "notes": "Affordable community near Memphis."
+    },
+
+    {
+      "slot": "tn_county_courthouse",
+      "section": "tax_mistake",
+      "priority": "MED",
+      "description": "Generic Tennessee county courthouse — represents county-level tax policy",
+      "search_terms": ["Tennessee county courthouse", "Tennessee courthouse", "Tennessee county government"],
+      "notes": "95 counties, each with different tax rates."
+    },
+    {
+      "slot": "tn_property_tax_visual",
+      "section": "tax_mistake",
+      "priority": "MED",
+      "description": "Property/home with tax or money concept — mailbox, tax bill arrival feel",
+      "search_terms": ["property tax bill", "home taxes", "real estate taxes"],
+      "notes": "Visualizing the tax mistake. Can be generic."
+    },
+    {
+      "slot": "tn_senior_home",
+      "section": "tax_mistake",
+      "priority": "LOW",
+      "description": "Older homeowner or senior at their home — represents 65+ tax freeze eligibility",
+      "search_terms": ["senior homeowner", "retired at home", "elderly homeowner porch"],
+      "notes": "27 counties with senior property tax freeze."
+    },
+
+    {
+      "slot": "tn_houses_row",
+      "section": "the_window",
+      "priority": "MED",
+      "description": "Row of Tennessee homes with for-sale signs — inventory visual",
+      "search_terms": ["houses for sale", "multiple homes for sale", "Tennessee real estate listings"],
+      "notes": "12,000 price-reduced listings."
+    },
+    {
+      "slot": "tn_negotiation",
+      "section": "the_window",
+      "priority": "LOW",
+      "description": "Real estate negotiation concept — handshake, offer, keys exchange",
+      "search_terms": ["real estate offer", "home buying negotiation", "house keys handover"],
+      "notes": "Buyer leverage / negotiating room."
+    },
+    {
+      "slot": "tn_open_house",
+      "section": "the_window",
+      "priority": "LOW",
+      "description": "Open house or home tour scene",
+      "search_terms": ["open house real estate", "home tour", "house viewing"],
+      "notes": "Subscriber story about touring three towns."
+    },
+
+    {
+      "slot": "california_expensive",
+      "section": "math_close",
+      "priority": "MED",
+      "description": "Expensive California neighborhood — representing the $600K median being left behind",
+      "search_terms": ["California expensive homes", "California suburb", "California residential expensive"],
+      "notes": "CA $600K → TN $150K comparison."
+    },
+    {
+      "slot": "tn_dream_home",
+      "section": "math_close",
+      "priority": "MED",
+      "description": "Beautiful but affordable Tennessee home — the destination, the dream landing",
+      "search_terms": ["Tennessee dream home", "Tennessee affordable nice home", "Tennessee home porch"],
+      "notes": "Final emotional beat. The lifestyle inversion."
+    },
+    {
+      "slot": "tn_sunset_porch",
+      "section": "math_close",
+      "priority": "MED",
+      "description": "Sunset or golden hour porch scene in Tennessee — peaceful, retirement vibes",
+      "search_terms": ["Tennessee porch sunset", "southern porch evening", "Tennessee country sunset"],
+      "notes": "Closing emotional shot."
+    },
+    {
+      "slot": "tn_road_ahead",
+      "section": "cta_final",
+      "priority": "MED",
+      "description": "Open Tennessee road stretching ahead — represents the journey, what's next",
+      "search_terms": ["Tennessee road", "Tennessee highway", "Tennessee open road countryside"],
+      "notes": "Final shot. Forward momentum."
+    }
+  ],
+
+  "total_unique_slots": 55,
+  "by_section": {
+    "intro": 6,
+    "forecast": 5,
+    "three_forces": 5,
+    "dyersburg": 8,
+    "cleveland": 7,
+    "mcminnville": 5,
+    "price_ripple": 2,
+    "memphis": 8,
+    "tax_mistake": 3,
+    "the_window": 3,
+    "math_close": 3,
+    "cta_final": 1
+  },
+
+  "reusable_from_tn_remotion": [
+    "Nashville skyline shots may exist in tn-remotion/public/tn/ (nashville_skyline.jpg, nashville_downtown2.jpg)",
+    "Memphis shots (memphis_downtown.jpg, memphis_skyline.jpg, memphis_neighborhood.jpg)",
+    "Chattanooga may not exist — check",
+    "Tennessee generic shots (tennessee_welcome_sign.jpg, tennessee_for_sale.jpg, tn_suburb_street.jpg)",
+    "Cumberland Plateau (cumberland_plateau.jpg, cumberland_plateau_cookeville.jpg)"
+  ]
+}
