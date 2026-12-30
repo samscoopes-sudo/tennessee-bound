@@ -45,6 +45,7 @@
 
   "scene_types": {
     "_note": "Percentages below are reference points from the Tennessee video, NOT hard targets. Each video should feel organic — let the script's content dictate the mix. A data-heavy section needs more STAT/BARS/MGFX. A scenic city intro needs more PHOTOs. A dramatic revelation needs KINETIC. Follow the story, not a formula.",
+    "_emphasis": "LEAN HEAVY on motion graphics: 3D maps, animated infographics, and article-style animations (newspaper headline reveals, document pull-outs, report page flips, source citations animating in). These should be a primary visual driver alongside photos, not an occasional accent. The video should feel like a visual essay with rich data presentation, not a slideshow.",
     "PHOTO": {
       "desc": "Full-bleed image with Ken Burns motion + lower-third caption",
       "reference_pct": 52,
@@ -83,6 +84,25 @@
       "min_recommended_s": 4.0,
       "note": "Must have enough time for animation to fully play — never rush"
     },
+    "ARTICLE": {
+      "desc": "Article/document animation — newspaper headline reveal, report page, source citation, tweet/post screenshot, data table pull-out",
+      "avg_dur_s": 5.0,
+      "dur_range_s": [3.0, 8.0],
+      "treatments": [
+        "newspaper_headline: paper texture bg, bold headline types in, byline fades in, red underline sweeps key phrase",
+        "report_page: white document slides up, key paragraph highlighted with yellow marker sweep",
+        "source_citation: clean card with source name, date, quote — animates in from bottom",
+        "data_table: rows populate one by one with count-up numbers",
+        "social_post: styled post card slides in, engagement numbers tick up"
+      ],
+      "note": "Use when the script references a report, study, news article, census data, or any external source. Grounds the narrative in real sources — gives it documentary credibility."
+    },
+    "INFOGRAPHIC": {
+      "desc": "Rich animated infographic — combines icons, numbers, labels, and visual metaphors in a single composed layout",
+      "avg_dur_s": 7.0,
+      "dur_range_s": [5.0, 12.0],
+      "note": "Use for complex comparisons, multi-variable data, or when a single stat isn't enough. Should feel clean and editorial, not cluttered."
+    },
     "SECTION": {
       "desc": "Section divider card — city/town name introduction",
       "avg_dur_s": 2.4,
@@ -99,9 +119,9 @@
       "avg_dur_s": 6.4
     },
     "MAP3D": {
-      "desc": "3D perspective map with terrain",
+      "desc": "3D perspective map with terrain — camera fly-overs, rotating angles, labeled pins",
       "avg_dur_s": 4.5,
-      "note": "Preferred over flat MAP for geographic context"
+      "note": "PRIMARY map type. Use 3D over flat 2D whenever showing geography. Should appear in every section that introduces a new location."
     },
     "LIST": {
       "desc": "Animated bullet list — features, amenities, or comparisons",
@@ -158,13 +178,16 @@
   },
 
   "common_sequences": [
-    "PHOTO -> PHOTO (vary motion between them)",
-    "PHOTO -> KINETIC (data callout after establishing shot)",
-    "KINETIC -> PHOTO (return to visuals after text)",
-    "PHOTO -> MGFX (visual metaphor after context)",
-    "MGFX -> PHOTO (ground back to reality after graphic)",
-    "SECTION -> PHOTO (city reveal after title card)",
-    "STAT -> MGFX (graphic elaboration after number)"
+    "SECTION -> MAP3D (3D map fly-in to introduce location)",
+    "MAP3D -> PHOTO (ground the geography with real imagery)",
+    "PHOTO -> ARTICLE (source/headline backs up what VO just said)",
+    "ARTICLE -> STAT (data from the article visualized as animated number)",
+    "STAT -> INFOGRAPHIC (expand the stat into a richer visual)",
+    "INFOGRAPHIC -> PHOTO (return to real imagery after data)",
+    "PHOTO -> KINETIC (key quote or dramatic statement)",
+    "KINETIC -> MGFX (visual metaphor elaborates the statement)",
+    "MGFX -> PHOTO (ground back to reality)",
+    "PHOTO -> PHOTO (vary motion — never same Ken Burns twice in a row)"
   ],
 
   "components_reference": {
