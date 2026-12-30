@@ -1,0 +1,183 @@
+{
+  "id": "documentary-faceless",
+  "name": "Faceless Documentary (Vox Editorial Style)",
+  "version": "1.0.0",
+  "description": "Editing style extracted from the Tennessee Bound '10 Towns Retirees Regret' video. Warm paper/cream Vox editorial aesthetic with data-driven scene components. No talking head — entirely B-roll, maps, infographics, and kinetic typography driven by voiceover narration.",
+  "derived_from": "tennessee-bound/tn-remotion (294 scenes, 24:36, 1920x1080 @ 30fps)",
+
+  "resolution": { "w": 1920, "h": 1080, "fps": 30 },
+
+  "palette": {
+    "bg": "#F4F1EA",
+    "bg_desc": "warm paper/cream",
+    "land": "#E3DED3",
+    "land_desc": "map land / inert fill",
+    "stroke": "#CFC7B6",
+    "stroke_desc": "hairlines and borders",
+    "ink": "#23201B",
+    "ink_desc": "primary text",
+    "mute": "#5B564C",
+    "mute_desc": "secondary text",
+    "alarm": "#C0282D",
+    "alarm_desc": "danger red — stats, warnings, emphasis",
+    "alarm_stroke": "#7E1317",
+    "accent": "#C0282D",
+    "accent_desc": "primary accent (same as alarm red)",
+    "yellow": "#FFD400",
+    "yellow_desc": "Vox highlighter sweep for key phrases",
+    "good": "#2F6B4F",
+    "good_desc": "supportive green for positive stats"
+  },
+
+  "typography": {
+    "display": "Georgia, 'Liberation Serif', serif",
+    "display_desc": "editorial serif for titles and prose",
+    "condensed": "Oswald",
+    "condensed_desc": "labels, eyebrows, big numbers, stat callouts",
+    "body": "Georgia, serif",
+    "weights": {
+      "display_title": 700,
+      "eyebrow": 600,
+      "stat_number": 700,
+      "body": 400
+    }
+  },
+
+  "scene_types": {
+    "PHOTO": {
+      "desc": "Full-bleed image with Ken Burns motion + lower-third caption",
+      "target_pct": 52,
+      "avg_dur_s": 3.9,
+      "dur_range_s": [2.7, 5.9],
+      "motion": {
+        "default": "ken_burns",
+        "options": ["push_in", "pull_out", "slow_pan_left", "slow_pan_right"],
+        "zoom_range_pct": [104, 114],
+        "note": "VARY these — do not repeat the same motion consecutively"
+      },
+      "lower_third": {
+        "position": "bottom_left",
+        "accent_bar": { "width": 7, "color": "$alarm", "animated_scaleY": true },
+        "caption_font": "$display",
+        "caption_size": 54,
+        "caption_color": "#F7F4EC",
+        "caption_shadow": "0 2px 16px rgba(0,0,0,0.6)",
+        "highlight_sweep": true,
+        "highlight_color": "$yellow"
+      },
+      "scrim": "linear-gradient(0deg, rgba(20,18,15,0.82) 0%, rgba(20,18,15,0.10) 46%, rgba(20,18,15,0) 72%)"
+    },
+    "KINETIC": {
+      "desc": "Bold typographic statement on warm paper background — key quote or stat callout",
+      "target_pct": 17,
+      "avg_dur_s": 6.7,
+      "dur_range_s": [3.8, 11.5],
+      "text_treatment": "large serif on $bg background with $accent color accents"
+    },
+    "MGFX": {
+      "desc": "Motion graphic — animated icon, explainer, or visual metaphor",
+      "target_pct": 16,
+      "avg_dur_s": 6.2,
+      "dur_range_s": [3.1, 12.7],
+      "min_recommended_s": 4.0,
+      "note": "Must have enough time for animation to fully play — never rush"
+    },
+    "SECTION": {
+      "desc": "Section divider card — city/town name introduction",
+      "target_pct": 3,
+      "avg_dur_s": 2.4,
+      "note": "Must appear BEFORE voiceover mentions the city name"
+    },
+    "STAT": {
+      "desc": "Animated statistic display — big number with context",
+      "target_pct": 3,
+      "avg_dur_s": 6.2,
+      "dur_range_s": [4.0, 10.2],
+      "animation": "count_up"
+    },
+    "MAP": {
+      "desc": "2D map with labeled region/county",
+      "target_pct": 2,
+      "avg_dur_s": 6.4
+    },
+    "MAP3D": {
+      "desc": "3D perspective map with terrain",
+      "target_pct": 1,
+      "avg_dur_s": 4.5,
+      "note": "Preferred over flat MAP for geographic context"
+    },
+    "LIST": {
+      "desc": "Animated bullet list — features, amenities, or comparisons",
+      "target_pct": 2,
+      "avg_dur_s": 5.7
+    },
+    "DONUT": { "desc": "Donut/pie chart", "avg_dur_s": 6.2 },
+    "BARS": { "desc": "Bar chart comparison", "avg_dur_s": 6.4 },
+    "TREND": { "desc": "Line chart showing trend over time", "avg_dur_s": 5.9 },
+    "RATIO": { "desc": "Visual ratio/proportion comparison", "avg_dur_s": 5.3 },
+    "PICTO": { "desc": "Pictogram / icon array for population or unit data", "avg_dur_s": 8.4 },
+    "QUOTE": { "desc": "Pull quote from a person or source", "avg_dur_s": 7.9 },
+    "TITLE": { "desc": "Video title card — opening", "avg_dur_s": 5.8 },
+    "CTA": { "desc": "Call to action — subscribe, like, comment prompt", "avg_dur_s": 14.9 }
+  },
+
+  "pacing": {
+    "voiceover_sync": "Scenes MUST align to voiceover sections within 0.5s — section cards appear before VO mentions the city",
+    "photo_minimum_s": 2.5,
+    "mgfx_minimum_s": 4.0,
+    "no_flash_cuts": "No scenes under 2s except SECTION cards",
+    "rhythm_variety": "Mix scene types — avoid 4+ consecutive PHOTO scenes without a KINETIC or MGFX break",
+    "section_structure": "SECTION card → PHOTOs of city → KINETIC/STAT for data → MGFX for visual metaphor → repeat"
+  },
+
+  "transitions": {
+    "primary": "hard_cut",
+    "note": "VARY the motion between scenes — alternate zoom_in, zoom_out, pan_up, pan_down, pan_left, pan_right. Do NOT repeat the same transition or photo motion consecutively.",
+    "avoid": ["repetitive fade-to-white", "same zoom-in back-to-back"],
+    "audio": "voiceover runs uninterrupted under all visual cuts"
+  },
+
+  "image_sourcing": {
+    "primary": "Wikimedia Commons (CC-licensed)",
+    "fallback": "Pexels (royalty-free)",
+    "requirements": [
+      "Images must match voiceover content at time of display",
+      "Neighborhoods and downtowns preferred over generic landscapes",
+      "No irrelevant or misleading images (e.g. no ghost houses when discussing property tax)",
+      "No duplicate images within a section",
+      "Minimize cross-section duplicates"
+    ]
+  },
+
+  "voiceover": {
+    "engine": "Kokoro ONNX",
+    "voice": "am_michael",
+    "speed": 0.9,
+    "sample_rate": 24000,
+    "gaps": {
+      "sentence": 0.12,
+      "paragraph": 0.30,
+      "section": 0.45
+    }
+  },
+
+  "common_sequences": [
+    "PHOTO -> PHOTO (vary motion between them)",
+    "PHOTO -> KINETIC (data callout after establishing shot)",
+    "KINETIC -> PHOTO (return to visuals after text)",
+    "PHOTO -> MGFX (visual metaphor after context)",
+    "MGFX -> PHOTO (ground back to reality after graphic)",
+    "SECTION -> PHOTO (city reveal after title card)",
+    "STAT -> MGFX (graphic elaboration after number)"
+  ],
+
+  "components_reference": {
+    "kit": "src/videos/{project}/kit.tsx",
+    "shots": "src/videos/{project}/shots.tsx (PHOTO scenes)",
+    "mgfx": "src/videos/{project}/mgfx.tsx (motion graphics)",
+    "maps": "src/videos/{project}/maps.tsx (MAP/MAP3D scenes)",
+    "charts": "src/videos/{project}/charts.tsx (STAT/BARS/DONUT/TREND/RATIO/PICTO)",
+    "cards": "src/videos/{project}/cards.tsx (SECTION/TITLE/CTA/KINETIC/QUOTE/LIST)",
+    "film": "src/videos/{project}/film.tsx (main composition)"
+  }
+}
