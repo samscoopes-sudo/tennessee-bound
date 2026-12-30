@@ -44,9 +44,10 @@
   },
 
   "scene_types": {
+    "_note": "Percentages below are reference points from the Tennessee video, NOT hard targets. Each video should feel organic — let the script's content dictate the mix. A data-heavy section needs more STAT/BARS/MGFX. A scenic city intro needs more PHOTOs. A dramatic revelation needs KINETIC. Follow the story, not a formula.",
     "PHOTO": {
       "desc": "Full-bleed image with Ken Burns motion + lower-third caption",
-      "target_pct": 52,
+      "reference_pct": 52,
       "avg_dur_s": 3.9,
       "dur_range_s": [2.7, 5.9],
       "motion": {
@@ -69,14 +70,14 @@
     },
     "KINETIC": {
       "desc": "Bold typographic statement on warm paper background — key quote or stat callout",
-      "target_pct": 17,
+      "reference_pct": 17,
       "avg_dur_s": 6.7,
       "dur_range_s": [3.8, 11.5],
       "text_treatment": "large serif on $bg background with $accent color accents"
     },
     "MGFX": {
       "desc": "Motion graphic — animated icon, explainer, or visual metaphor",
-      "target_pct": 16,
+      "reference_pct": 16,
       "avg_dur_s": 6.2,
       "dur_range_s": [3.1, 12.7],
       "min_recommended_s": 4.0,
@@ -84,31 +85,26 @@
     },
     "SECTION": {
       "desc": "Section divider card — city/town name introduction",
-      "target_pct": 3,
       "avg_dur_s": 2.4,
       "note": "Must appear BEFORE voiceover mentions the city name"
     },
     "STAT": {
       "desc": "Animated statistic display — big number with context",
-      "target_pct": 3,
       "avg_dur_s": 6.2,
       "dur_range_s": [4.0, 10.2],
       "animation": "count_up"
     },
     "MAP": {
       "desc": "2D map with labeled region/county",
-      "target_pct": 2,
       "avg_dur_s": 6.4
     },
     "MAP3D": {
       "desc": "3D perspective map with terrain",
-      "target_pct": 1,
       "avg_dur_s": 4.5,
       "note": "Preferred over flat MAP for geographic context"
     },
     "LIST": {
       "desc": "Animated bullet list — features, amenities, or comparisons",
-      "target_pct": 2,
       "avg_dur_s": 5.7
     },
     "DONUT": { "desc": "Donut/pie chart", "avg_dur_s": 6.2 },
@@ -126,8 +122,8 @@
     "photo_minimum_s": 2.5,
     "mgfx_minimum_s": 4.0,
     "no_flash_cuts": "No scenes under 2s except SECTION cards",
-    "rhythm_variety": "Mix scene types — avoid 4+ consecutive PHOTO scenes without a KINETIC or MGFX break",
-    "section_structure": "SECTION card → PHOTOs of city → KINETIC/STAT for data → MGFX for visual metaphor → repeat"
+    "rhythm_variety": "Mix scene types organically — the script drives the edit, not a fixed pattern",
+    "section_structure_guidance": "General flow: SECTION card → establish with visuals → data/stats → visual metaphor → but vary this per section based on what the script needs. Some sections may be map-heavy, others photo-heavy, others all infographics. No two sections should feel the same."
   },
 
   "transitions": {
