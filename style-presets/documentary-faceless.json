@@ -3,7 +3,7 @@
   "name": "Faceless Documentary (Vox Editorial Style)",
   "version": "1.0.0",
   "description": "Editing style extracted from the Tennessee Bound '10 Towns Retirees Regret' video. Warm paper/cream Vox editorial aesthetic with data-driven scene components. No talking head — entirely B-roll, maps, infographics, and kinetic typography driven by voiceover narration.",
-  "derived_from": "tennessee-bound/tn-remotion (294 scenes, 24:36, 1920x1080 @ 30fps)",
+  "derived_from": "tennessee-bound/tn-remotion (214 scenes, 24:18, 1920x1080 @ 30fps)",
 
   "resolution": { "w": 1920, "h": 1080, "fps": 30 },
 
@@ -147,9 +147,29 @@
   },
 
   "transitions": {
-    "primary": "hard_cut",
-    "note": "VARY the motion between scenes — alternate zoom_in, zoom_out, pan_up, pan_down, pan_left, pan_right. Do NOT repeat the same transition or photo motion consecutively.",
-    "avoid": ["repetitive fade-to-white", "same zoom-in back-to-back"],
+    "engine": "@remotion/transitions (TransitionSeries)",
+    "primary": "hard_cut (80% of cuts, per Vox grammar)",
+    "presentations": {
+      "slide": "from-left, from-right, from-top, from-bottom — primary directional transition",
+      "wipe": "from-left, from-right, from-top, from-bottom — data/stat scenes",
+      "fade": "soft entrance for quotes and select kinetic text",
+      "clockWipe": "CTA emphasis (requires width/height props)",
+      "springTiming": "maps and motion graphics (damping: 14, stiffness: 180)"
+    },
+    "rules": {
+      "SECTION_TITLE": "wipe from-top (dramatic reveal)",
+      "CTA": "clockWipe (12 frames)",
+      "MAP_MAP3D": "spring slide from-bottom",
+      "PHOTO_to_PHOTO": "hard cut (80%), occasional slide (20%)",
+      "PHOTO_after_data": "slide from varied directions",
+      "STAT_BARS_TREND": "wipe from rotating directions",
+      "KINETIC": "alternate slide directions and fade",
+      "MGFX_INFOGRAPHIC": "spring slide",
+      "QUOTE": "fade (12 frames)",
+      "LIST": "slide from-right"
+    },
+    "duration_frames": 8,
+    "avoid": ["fade-to-white", "dissolves", "star wipes", "zoom-blur", "3D flips", "same transition back-to-back"],
     "audio": "voiceover runs uninterrupted under all visual cuts"
   },
 
@@ -168,7 +188,8 @@
   "voiceover": {
     "engine": "Kokoro ONNX",
     "voice": "am_michael",
-    "speed": 0.9,
+    "speed": 1.0,
+    "wpm": 150,
     "sample_rate": 24000,
     "gaps": {
       "sentence": 0.12,
