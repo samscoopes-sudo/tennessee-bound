@@ -99,10 +99,11 @@ mute:    #5B564C   (secondary text)
 
 ## 4. Camera & Motion Rules
 
-### Two-Layer Frame Rate (Vox Core Principle)
-- **Camera moves** at full 30fps — smooth, deliberate.
-- **Element animations** (labels appearing, highlights sweeping, icons popping) step at 15fps equivalent (hold every other frame). This creates the handmade editorial feel.
-- In Remotion: use `Math.floor(frame / 2) * 2` for element animation progress, but let camera interpolation run on every frame.
+### Two-Layer Frame Rate (Vox Core Principle — MEASURED)
+- **Camera layer** at full 30fps — smooth, continuous easing. Never step the camera — that creates jitter, not editorial feel.
+- **Element layer** (labels, highlights, red lines, typing, pop-ins, map color fills) steps at 12fps ("one-beat-two" — 52% of motion frames showed stop-go-stop in measured Vox samples). This is the single biggest contributor to the Vox handmade feel.
+- In Remotion: use `Math.floor(frame * 12 / fps) * fps / 12` for element animation progress (quantize to 12fps). Camera interpolation runs on every frame.
+- **Common mistake #1:** Everything moving smoothly at 30fps. All-smooth = corporate video. All-stepped = jittery camera. The two layers working together is what makes it editorial.
 
 ### Camera Vocabulary
 | Move | Duration | Easing | Use |
@@ -133,24 +134,32 @@ mute:    #5B564C   (secondary text)
 
 ## 5. Transitions (Most Common to Least)
 
-1. **Hard cut** (80% of transitions): Cut on the narration sentence break. No effect. This is the Vox standard.
-2. **Push in → cut to full-frame photo:** Camera pushes into a small photo on the board (1.0-1.4s sineInOut), then hard cut to the same photo filling the frame. Reads as "let's look closer."
-3. **Camera pan along connection:** Follow a string/route/arrow from one cluster to the next (1.3-1.8s, long-tail easing). Next element slides in from the direction of travel.
-4. **Pull back → reveal:** Camera pulls out to show the full board/context (0.85s, fast start + long tail).
-5. **Color block wipe:** A full-color band (alarm red or bg) wipes across to the next section. Use only at major section boundaries. 0.5s expoInOut.
+1. **Hard cut** (vast majority): Cut point is placed on a phrase/sentence break in the narration (measured). No effect. This is the Vox standard.
+2. **Push in → cut to full-frame photo:** Camera pushes into a small photo on the board (1.0-1.4s S-curve easing), then hard cut to a high-res version of the same image filling the frame. The halftone dots change from fine to coarse, reading as "swapped for a clearer version." Reads as "let's look closer."
+3. **Pan along a red line/connection:** Camera pans horizontally along one red line (1.3-1.8s, long-tail cubic-bezier(.33,0,.2,1)). Next card slides in diagonally from the right, tilted 5-15°, leveling out over ~0.8s. Can add motion blur along direction of travel (7 stacked frames, coefficient 0.6).
+4. **Pull back → reveal:** Camera pulls out from a single photo to reveal the full collage/context (~1.0s, fast start + long tail). Used at Missing Chapter around 2:30.
+5. **Map color-block growth:** 2.5-3.5s, one-beat-two stepping (12fps), with a solid red dot at the line's leading end. For route tracing and geographic reveals.
+6. **Paper page-turn/slide:** Paper slides along an arc with changing shadow. The signature of Missing Chapter. Can be approximated in code.
 
-**Never use:** Dissolves, star wipes, zoom-blur, 3D flips, or any transition that looks like a PowerPoint template. Vox editorial transitions are either invisible (hard cut) or motivated by the story (following a connection).
+**Never use:** Dissolves, star wipes, zoom-blur, 3D flips, paper tears (template habit — appeared in ZERO of 5 measured Vox samples), fade-to-white, `@remotion/transitions` slide/wipe/clockWipe (these look like PowerPoint, not editorial). Every bouncing entrance, every drop-in, every template move makes it less Vox.
+
+**Common mistake #2:** Using template grammar and calling it Vox. Paper tears, bouncing image drops, per-frame grain jitter. Vox photos appear directly at the hard cut. Paper texture is STATIC (measured frame-difference: 0.0-0.1). Transitions are mostly hard cuts and camera pushes. The more flashy the entrances, the less it looks editorial.
 
 ---
 
 ## 6. Pacing Rules
 
-### Shot Duration
-- **Target: 3-5 seconds per shot** for the main content pace. This is the Vox "slow" documentary pace (~12-15 cuts/minute).
-- **Stat reveals:** Can hold 5-7s if the data is building.
-- **Photos:** 3-6s with Ken Burns motion.
+### Shot Duration (MEASURED from Vox)
+Two distinct pacing tiers:
+- **Slow tier** (Missing Chapter style — our default): median 3.3s, range 3-7s, ~12 cuts/min. Each card holds 3-7s, carried by in-card line drawing, highlights, and counter animations. This is for investigative/editorial content.
+- **Fast tier** (Johnny Harris / psychedelic poster): median 1.4-1.8s, ~25-33 cuts/min. Image is nearly still; rhythm comes from the cuts themselves. Use for montage/urgency moments.
+
+Scene-type targets:
+- **Photos:** 3-5s with Ken Burns push (1.05x-1.15x). Never static longer than 6s without an overlay event.
+- **Stat reveals:** 5-7s if the data is building (counter animation + hold).
 - **Kinetic text:** 2-3s (word slams, then reading time).
-- **Maps:** 4-8s (wider shots with geographic context need more time).
+- **Maps:** 4-7s (geographic context needs breathing room).
+- **Section cards:** 1.5-2.0s hold, then push into first content scene.
 
 ### Anti-Slideshow Rules
 - **No two consecutive static shots.** If a photo holds still, the next shot must have motion (a push, a data build, a highlight sweep).
@@ -158,10 +167,14 @@ mute:    #5B564C   (secondary text)
 - **Every 15-20 seconds, change the visual mode** — go from photo to data to map to kinetic text. The variety is what keeps documentary pacing alive.
 - **QA check:** If you can remove a shot and the story still works, the shot is decoration. Replace it with evidence.
 
-### Voice Alignment
-- Voiceover: Kokoro ONNX, "am_michael", 0.9 speed, ~135-140 wpm effective.
-- Visual events should land 0-1 frame BEFORE the spoken word (humans are more sensitive to sound leading than lagging — EBU R37: sound can lead by up to 40ms, lag by up to 60ms).
-- Each scene's duration = (word_count / 135 * 60) + 0.8s buffer.
+### Voice Alignment (MEASURED from Vox)
+- Voiceover: Kokoro ONNX, "am_michael", speed 1.0, ~150-155 wpm effective.
+- Highlighter sweeps, typing, and line drawing are **locked to the narrator's reading speed** — not to music beats, not arbitrary. Each word should correspond to a movement or action.
+- Camera starts **~0.30s (9 frames) before** the element appears. This means the push begins before the narrator says the word, so the highlight/stamp lands exactly on the word.
+- Visual events should land 0-1 frame BEFORE the spoken word (EBU R37: sound can lead by up to 40ms, lag by up to 60ms).
+- Numbers roll up with a **0.7-0.9s lead** before the narrator says the number, so the counter lands on the spoken word.
+- Hold at least **0.5s after a number lands** before moving on.
+- Each scene's duration = (word_count / 150 * 60) + 0.5s buffer.
 
 ---
 
@@ -219,7 +232,27 @@ For sections about price increases or diminishing affordability:
 
 ---
 
-## 9. Quality Checklist (Run Before Render)
+## 9. Rhythm & Music Alignment
+
+- **Set the BPM grid first.** Picture and music both land on the grid. 128 BPM with eighth notes at 0.234s suits speed-run and montage pieces.
+- **Acceleration = shorter segments, NOT faster tempo.** Segment sequence example: 6 eighths, then 4×5, then 3×4, then 2×3, then 1×3, then a long ending.
+- **One three-note motif.** Each section uses that style's representative instrument, transposed to follow the chord. A four-chord loop is enough.
+- **Hard attacks between segments.** No cross-fade, no whoosh sound.
+- **Transition start = grid point.** The camera impact (scene scale from 1.03→1.0 over 20 frames) lands on the same grid point, so the audible click and visual punch are one hit.
+- **Joss Fong changes the music about every 20 seconds** (measured from primary interview).
+- **Ending sequence:** stop → hang → smash → reaction → close. Concretely: ding, slide-whistle fall, shatter, cat meow, low plucked bass. Timestamps align to picture event frames.
+
+---
+
+## 10. Three Most Common Mistakes (from Measured Analysis)
+
+1. **Everything moving smoothly at 60/30fps.** Half of the Vox collage feel comes from the two-layer frame rate: camera smooth, elements stepped at 12fps. All-smooth = corporate video. All-stepped = jittery.
+2. **Using template grammar and calling it Vox.** Paper tears (appeared in ZERO of 5 Vox samples), every image bouncing/dropping, paper texture jittering per frame, `@remotion/transitions` slide/wipe effects. Vox photos appear directly at the hard cut, paper texture is static, and transitions are mostly hard cuts and camera pushes. The more flashy the entrances, the less editorial it looks.
+3. **Using the Vox logo yellow as a large background, or too many colors.** The yellow in actual Vox pieces is only the #DACF08 highlighter, used to mark key points. The base is black + paper white + one red, plus at most one accent color.
+
+---
+
+## 11. Quality Checklist (Run Before Render)
 
 - [ ] No shot holds static (no camera move, no element animation) for more than 4 seconds
 - [ ] No three consecutive PHOTO scenes without a data/kinetic/map interstitial
@@ -236,7 +269,7 @@ For sections about price increases or diminishing affordability:
 
 ---
 
-## 10. References
+## 12. References
 
 - **Vox Editorial Grammar** (huashu-art-motion/y2_vox): Collage desk metaphor, two-layer frame rate, camera easing measurements from 13 real Vox segments, six transition types, three-color system
 - **Kinetic Typography** (huashu-art-motion/y5_kinetic_type): Spring-physics word slams, beat-grid alignment, stagger timing, background micro-motion
