@@ -4,6 +4,11 @@ import { AbsoluteFill, useCurrentFrame, useVideoConfig, interpolate, spring } fr
 import { BG, LAND, STROKE, INK, MUTE, ALARM, ALARMSTROKE, YELLOW, F, SERIF, cl, Frame, useBeatFade } from "./kit";
 import geo from "./tn_geo.json";
 
+const darken = (hex: string): string => {
+  const r = parseInt(hex.slice(1, 3), 16), g = parseInt(hex.slice(3, 5), 16), b = parseInt(hex.slice(5, 7), 16);
+  return `#${[r, g, b].map(c => Math.round(c * 0.55).toString(16).padStart(2, "0")).join("")}`;
+};
+
 type Geo = {
   viewBox: string; W: number; H: number; outline: string;
   counties: Record<string, { fips: string; path: string; cx: number; cy: number }>;
@@ -19,6 +24,7 @@ export const TNMap: React.FC<{
   const f = useCurrentFrame(); const { fps } = useVideoConfig();
   const fade = useBeatFade();
   const hiSet = new Set(highlight);
+  const hiStroke = darken(highlightColor);
 
   return (
     <AbsoluteFill style={{ background: BG, opacity: fade }}>
@@ -40,7 +46,7 @@ export const TNMap: React.FC<{
               <g key={name} opacity={app}
                 transform={hi ? `translate(${c.cx} ${c.cy}) scale(${sc}) translate(${-c.cx} ${-c.cy})` : undefined}>
                 <path d={c.path} fill={hi ? highlightColor : LAND}
-                  stroke={hi ? ALARMSTROKE : STROKE} strokeWidth={hi ? 2.4 : 0.9} />
+                  stroke={hi ? hiStroke : STROKE} strokeWidth={hi ? 2.4 : 0.9} />
               </g>
             );
           })}
@@ -87,6 +93,7 @@ export const Map3D: React.FC<{
   const spin = interpolate(intro, [0, 1], [-8, 0]);
   const driftY = Math.sin(f / 70) * 4;
   const hi = new Set(highlight);
+  const hiStroke = darken(highlightColor);
   return (
     <AbsoluteFill style={{ background: BG, opacity: fade }}>
       {(title || note) && (
@@ -107,7 +114,7 @@ export const Map3D: React.FC<{
               const H2 = hi.has(name);
               const pop = H2 ? interpolate(spring({ frame: f - 10, fps, config: { damping: 120 }, durationInFrames: 30 }), [0, 1], [0, -12]) : 0;
               return <path key={name} d={c.path} transform={H2 ? `translate(0 ${pop})` : undefined}
-                fill={H2 ? highlightColor : LAND} stroke={H2 ? ALARMSTROKE : STROKE} strokeWidth={H2 ? 2 : 0.7} />;
+                fill={H2 ? highlightColor : LAND} stroke={H2 ? hiStroke : STROKE} strokeWidth={H2 ? 2 : 0.7} />;
             })}
             {pins.map((p, i) => {
               const t = G.towns[p.town]; if (!t) return null;
