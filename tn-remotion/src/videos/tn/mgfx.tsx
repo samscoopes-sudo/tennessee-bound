@@ -375,7 +375,7 @@ export const MGFX: React.FC<{ motif: string; title?: string; sub?: string; accen
   switch (p.motif) {
     case "headline": case "article": return <Headline {...p} />;
     case "road": case "traffic": return <Road {...p} />;
-    case "mountain": case "mountains": return <Mountain {...p} />;
+
     case "house": return <House {...p} />;
     case "hospital": case "heart": case "pulse": return <Hospital {...p} />;
     case "flood": case "water": return <Flood {...p} />;
@@ -388,6 +388,6 @@ export const MGFX: React.FC<{ motif: string; title?: string; sub?: string; accen
     case "quote": case "pullquote": return <PullQuote {...p} />;
     case "arrow": case "decline": case "surge": return <Arrow {...p} />;
     case "scale": case "tradeoff": return <Scale {...p} />;
-    default: return <Mountain {...p} />;
+    default: return <PullQuote {...p} />;
   }
 };

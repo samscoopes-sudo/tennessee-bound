@@ -1,14 +1,12 @@
 // film.tsx — assembles scenes.json into one film with varied transitions.
-// Virtualized: only mounts scene components near the current frame to prevent
-// the browser from decoding all 64+ images simultaneously (which causes blur).
-import React, { useMemo } from "react";
-import { AbsoluteFill, Audio, Sequence, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
+import React from "react";
+import { AbsoluteFill, Audio, staticFile, useVideoConfig } from "remotion";
 import { TransitionSeries, linearTiming, springTiming } from "@remotion/transitions";
 import { slide } from "@remotion/transitions/slide";
 import { wipe } from "@remotion/transitions/wipe";
 import { fade } from "@remotion/transitions/fade";
 import { clockWipe } from "@remotion/transitions/clock-wipe";
-import { C, BG, StandingQR, PlaceholderContext } from "./kit";
+import { C, StandingQR, PlaceholderContext } from "./kit";
 import { Photo, Kinetic } from "./shots";
 import { BigStat, BarCompare, Ratio, Pictograph, Donut, Trend, Gauge } from "./charts";
 import { MGFX } from "./mgfx";
@@ -63,27 +61,6 @@ const REG: Record<string, (s: Scene) => React.ReactNode> = {
 
 const renderScene = (s: Scene) => (REG[s.type] ?? REG.KINETIC)(s);
 
-// Lightweight stand-in for off-screen scenes (no images loaded)
-const Blank: React.FC = () => <AbsoluteFill style={{ background: BG }} />;
-
-// Precompute cumulative frame boundaries
-const BOUNDARIES: number[] = [];
-{
-  let cum = 0;
-  for (const s of SCENES) {
-    BOUNDARIES.push(cum);
-    cum += Math.max(1, s.durF || 1);
-  }
-  BOUNDARIES.push(cum);
-}
-
-function activeIndex(frame: number): number {
-  for (let i = BOUNDARIES.length - 2; i >= 0; i--) {
-    if (frame >= BOUNDARIES[i]) return i;
-  }
-  return 0;
-}
-
 // Transition picker: varies by scene index + type for visual rhythm
 type Dir = "from-left" | "from-right" | "from-top" | "from-bottom";
 const SLIDE_DIRS: Dir[] = ["from-left", "from-right", "from-top", "from-bottom"];
@@ -133,12 +110,8 @@ function pickTransition(idx: number, scene: Scene, prevScene: Scene | null, fps:
   return { transition: { timing: t, presentation: slide({ direction: SLIDE_DIRS[idx % 4] }) } };
 }
 
-const WINDOW = 3; // only mount real components ±3 scenes from active
-
 export const Film: React.FC<{ placeholder?: boolean; audio?: boolean }> = ({ placeholder = false, audio = true }) => {
   const { fps } = useVideoConfig();
-  const frame = useCurrentFrame();
-  const active = activeIndex(frame);
   const elements: React.ReactNode[] = [];
 
   SCENES.forEach((s, i) => {
@@ -155,10 +128,9 @@ export const Film: React.FC<{ placeholder?: boolean; audio?: boolean }> = ({ pla
       );
     }
 
-    const near = Math.abs(i - active) <= WINDOW;
     elements.push(
       <TransitionSeries.Sequence key={s.id} durationInFrames={Math.max(1, s.durF || 1)}>
-        {near ? renderScene(s) : <Blank />}
+        {renderScene(s)}
       </TransitionSeries.Sequence>
     );
   });
