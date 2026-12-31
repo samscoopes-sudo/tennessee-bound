@@ -13,6 +13,7 @@
     "@remotion/cli": "^4.0.0",
     "@remotion/google-fonts": "^4.0.0",
     "@remotion/renderer": "^4.0.0",
+    "@remotion/transitions": "^4.0.549",
     "d3-geo": "^3.1.1",
     "qrcode": "^1.5.4",
     "react": "^18.3.1",
