@@ -7,6 +7,8 @@ import { BigStat, BarCompare, Ratio, Pictograph, Donut, Trend, Gauge } from "./c
 import { MGFX } from "./mgfx";
 import { TNMap, Map3D } from "./maps";
 import { TitleCard, SectionCard, QuoteCard, CheckList, CTAcard } from "./cards";
+import { Article } from "./article";
+import { Infographic } from "./infographic";
 import scenesJson from "../tn-beats/scenes.json";
 
 export type Scene = {
@@ -39,6 +41,8 @@ const REG: Record<string, (s: Scene) => React.ReactNode> = {
   QUOTE: (s) => <QuoteCard user={s.user} meta={s.meta} lines={s.lines} />,
   LIST: (s) => <CheckList title={s.title} items={s.items} accent={s.accent} cross={s.cross} />,
   CTA: (s) => <CTAcard headline={s.headline} ledgers={s.ledgers} url={s.url} note={s.note} />,
+  ARTICLE: (s) => <Article motif={s.motif} title={s.title} data={s.data} />,
+  INFOGRAPHIC: (s) => <Infographic motif={s.motif} title={s.title} data={s.data} />,
 };
 
 const renderScene = (s: Scene) => (REG[s.type] ?? REG.KINETIC)(s);

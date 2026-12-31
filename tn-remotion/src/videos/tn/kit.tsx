@@ -6,9 +6,10 @@ import {
   AbsoluteFill, Img, staticFile, interpolate, spring, Easing,
   useCurrentFrame, useVideoConfig,
 } from "remotion";
-import { loadFont as loadOswald } from "@remotion/google-fonts/Oswald";
-
-export const F = loadOswald().fontFamily; // Oswald — labels, eyebrows, numbers
+// Skip Google Fonts in cloud (REMOTION_SKIP_GFONTS=1) to avoid delayRender timeout.
+export const F = process.env.REMOTION_SKIP_GFONTS
+  ? "'Oswald', 'Arial Narrow', sans-serif"
+  : (() => { const { loadFont } = require("@remotion/google-fonts/Oswald"); return loadFont().fontFamily; })();
 export const SERIF = "Georgia, 'Liberation Serif', 'Times New Roman', serif"; // titles, prose
 
 // ---- established brand palette ----
