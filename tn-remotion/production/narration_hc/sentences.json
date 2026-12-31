@@ -1,1933 +1,1989 @@
 {
  "sr": 24000,
- "duration": 1373.351,
+ "duration": 1301.903,
  "voice": "am_michael",
  "speed": 1.0,
  "sentences": [
   {
    "idx": 0,
-   "section": "intro",
-   "text": "There's a woman in Cookeville, Tennessee who posted something online a few months back that I haven't been able to stop thinking about.",
+   "section": "Intro",
+   "text": "I want to start this video with a question that is going to bother you.",
    "start": 0.0,
-   "end": 7.774
+   "end": 4.052
   },
   {
    "idx": 1,
-   "section": "intro",
-   "text": "She'd moved from Portland, Oregon.",
-   "start": 7.894,
-   "end": 9.791
+   "section": "Intro",
+   "text": "What if I told you that the home you are sitting in right now \u2014 the one you have been paying a mortgage on for fifteen or twenty years \u2014 could buy you two homes in Tennessee?",
+   "start": 4.172,
+   "end": 14.436
   },
   {
    "idx": 2,
-   "section": "intro",
-   "text": "Sold her house.",
-   "start": 9.911,
-   "end": 10.891
+   "section": "Intro",
+   "text": "Not two shacks.",
+   "start": 14.556,
+   "end": 15.607
   },
   {
    "idx": 3,
-   "section": "intro",
-   "text": "Used the equity to buy a place outright in Putnam County.",
-   "start": 11.011,
-   "end": 14.644
+   "section": "Intro",
+   "text": "Two real, livable, move-in-ready homes.",
+   "start": 15.727,
+   "end": 18.102
   },
   {
    "idx": 4,
-   "section": "intro",
-   "text": "No mortgage.",
-   "start": 14.764,
-   "end": 15.73
+   "section": "Intro",
+   "text": "In different towns.",
+   "start": 18.222,
+   "end": 19.348
   },
   {
    "idx": 5,
-   "section": "intro",
-   "text": "That was the whole point \u2014 retire debt-free in a state with no income tax and stretch every dollar as far as it could possibly go.",
-   "start": 15.85,
-   "end": 24.008
+   "section": "Intro",
+   "text": "With money left over.",
+   "start": 19.468,
+   "end": 20.713
   },
   {
    "idx": 6,
-   "section": "intro",
-   "text": "Eighteen months later she wrote four sentences in a retirement forum.",
-   "start": 24.308,
-   "end": 28.497
+   "section": "Intro",
+   "text": "That sounds ridiculous.",
+   "start": 21.013,
+   "end": 22.401
   },
   {
    "idx": 7,
-   "section": "intro",
-   "text": "I'm paraphrasing, but it was something like this.",
-   "start": 28.617,
-   "end": 31.225
+   "section": "Intro",
+   "text": "I know.",
+   "start": 22.521,
+   "end": 23.223
   },
   {
    "idx": 8,
-   "section": "intro",
-   "text": "The house is paid off.",
-   "start": 31.345,
-   "end": 32.678
+   "section": "Intro",
+   "text": "But stay with me because the numbers are about to make you angry.",
+   "start": 23.343,
+   "end": 27.017
   },
   {
    "idx": 9,
-   "section": "intro",
-   "text": "I'm still going broke.",
-   "start": 32.798,
-   "end": 34.177
+   "section": "Intro",
+   "text": "The typical home value in Tennessee right now is three hundred and thirty-four thousand dollars.",
+   "start": 27.317,
+   "end": 33.442
   },
   {
    "idx": 10,
-   "section": "intro",
-   "text": "Nobody warned me about the sales tax.",
-   "start": 34.297,
-   "end": 36.685
+   "section": "Intro",
+   "text": "The national average is three hundred and sixty-eight thousand.",
+   "start": 33.562,
+   "end": 37.149
   },
   {
    "idx": 11,
-   "section": "intro",
-   "text": "And I drive forty minutes each way to see a doctor who's booked out until March.",
-   "start": 36.805,
-   "end": 41.424
+   "section": "Intro",
+   "text": "So Tennessee is already cheaper than average.",
+   "start": 37.269,
+   "end": 39.923
   },
   {
    "idx": 12,
-   "section": "intro",
-   "text": "That post got hundreds of replies, and the thing that struck me wasn't the complaints.",
-   "start": 41.724,
-   "end": 46.637
+   "section": "Intro",
+   "text": "But that statewide number hides something wild.",
+   "start": 40.043,
+   "end": 42.588
   },
   {
    "idx": 13,
-   "section": "intro",
-   "text": "It was how many people said the same thing in different words.",
-   "start": 46.757,
-   "end": 49.917
+   "section": "Intro",
+   "text": "Because Tennessee is not one housing market.",
+   "start": 42.708,
+   "end": 45.459
   },
   {
    "idx": 14,
-   "section": "intro",
-   "text": "Same pattern.",
-   "start": 50.037,
-   "end": 51.037
+   "section": "Intro",
+   "text": "It is dozens.",
+   "start": 45.579,
+   "end": 46.595
   },
   {
    "idx": 15,
-   "section": "intro",
-   "text": "Different town.",
-   "start": 51.157,
-   "end": 52.11
+   "section": "Intro",
+   "text": "And some of them are so cheap that people from California and New Jersey literally do not believe the listings are real.",
+   "start": 46.715,
+   "end": 54.468
   },
   {
    "idx": 16,
-   "section": "intro",
-   "text": "Somebody did the math on paper, the paper looked great, they moved, and then they hit something that wasn't on the spreadsheet.",
-   "start": 52.23,
-   "end": 59.667
+   "section": "Intro",
+   "text": "I have seen the comments.",
+   "start": 54.768,
+   "end": 56.008
   },
   {
    "idx": 17,
-   "section": "intro",
-   "text": "Today I'm going to walk you through ten Tennessee towns where that pattern keeps showing up.",
-   "start": 59.967,
-   "end": 65.302
+   "section": "Intro",
+   "text": "I have read the emails.",
+   "start": 56.128,
+   "end": 57.469
   },
   {
    "idx": 18,
-   "section": "intro",
-   "text": "These aren't bad places.",
-   "start": 65.422,
-   "end": 66.908
+   "section": "Intro",
+   "text": "People think there is a catch.",
+   "start": 57.589,
+   "end": 59.225
   },
   {
    "idx": 19,
-   "section": "intro",
-   "text": "Some of them are beautiful.",
-   "start": 67.028,
-   "end": 68.515
+   "section": "Intro",
+   "text": "There is not a catch.",
+   "start": 59.345,
+   "end": 60.521
   },
   {
    "idx": 20,
-   "section": "intro",
-   "text": "Some of them are genuinely affordable.",
-   "start": 68.635,
-   "end": 70.866
+   "section": "Intro",
+   "text": "There is a clock.",
+   "start": 60.641,
+   "end": 61.643
   },
   {
    "idx": 21,
-   "section": "intro",
-   "text": "But each one has a specific problem that hits retirees harder than anyone else \u2014 and in most cases, it's a problem you won't find unless you know exactly where to look.",
-   "start": 70.986,
-   "end": 81.62
+   "section": "Intro",
+   "text": "And it is ticking.",
+   "start": 61.763,
+   "end": 62.759
   },
   {
    "idx": 22,
-   "section": "intro",
-   "text": "And I want to be clear about something up front.",
-   "start": 81.92,
-   "end": 84.299
+   "section": "Intro",
+   "text": "Here is why that clock matters and why I made this video right now instead of waiting another month.",
+   "start": 63.059,
+   "end": 69.221
   },
   {
    "idx": 23,
-   "section": "intro",
-   "text": "Tennessee has no state income tax on wages, salaries, or retirement income.",
-   "start": 84.419,
-   "end": 89.984
+   "section": "The Forecast",
+   "text": "Realtor dot com just released their twenty twenty-seven housing forecast.",
+   "start": 69.671,
+   "end": 74.471
   },
   {
    "idx": 24,
-   "section": "intro",
-   "text": "Property taxes are among the lowest in the country.",
-   "start": 90.104,
-   "end": 93.049
+   "section": "The Forecast",
+   "text": "Nashville's metro area is projected to see prices rise two point four percent.",
+   "start": 74.591,
+   "end": 80.226
   },
   {
    "idx": 25,
-   "section": "intro",
-   "text": "The scenery, the four seasons, the cost of living compared to the coasts \u2014 all of it is real.",
-   "start": 93.169,
-   "end": 98.882
+   "section": "The Forecast",
+   "text": "That does not sound scary until you realize that is roughly double what the rest of the country is expected to do.",
+   "start": 80.346,
+   "end": 87.858
   },
   {
    "idx": 26,
-   "section": "intro",
-   "text": "This video is not about whether Tennessee is a good state to retire in.",
-   "start": 99.002,
-   "end": 103.301
+   "section": "The Forecast",
+   "text": "And Nashville is not even the fastest-growing market in the state.",
+   "start": 87.978,
+   "end": 91.678
   },
   {
    "idx": 27,
-   "section": "intro",
-   "text": "It is.",
-   "start": 103.421,
-   "end": 104.137
+   "section": "The Forecast",
+   "text": "Chattanooga is climbing faster.",
+   "start": 91.798,
+   "end": 93.727
   },
   {
    "idx": 28,
-   "section": "intro",
-   "text": "This video is about the ten places inside Tennessee where that good deal has a specific crack in it.",
-   "start": 104.257,
-   "end": 110.258
+   "section": "The Forecast",
+   "text": "Knoxville is climbing faster.",
+   "start": 93.847,
+   "end": 95.557
   },
   {
    "idx": 29,
-   "section": "intro",
-   "text": "And if you don't know where the crack is before you sign, you find out after.",
-   "start": 110.378,
-   "end": 114.531
+   "section": "The Forecast",
+   "text": "Even Memphis \u2014 a city most people write off \u2014 is forecast to outpace the national average.",
+   "start": 95.677,
+   "end": 101.737
   },
   {
    "idx": 30,
-   "section": "intro",
-   "text": "Let's get into it.",
-   "start": 114.831,
-   "end": 115.847
+   "section": "The Forecast",
+   "text": "So the state that is already cheaper than where you live is about to get more expensive.",
+   "start": 102.037,
+   "end": 107.14
   },
   {
    "idx": 31,
-   "section": "1. Memphis",
-   "text": "Memphis.",
-   "start": 116.297,
-   "end": 117.027
+   "section": "The Forecast",
+   "text": "And the towns that are cheapest right now are the ones most exposed to that pressure.",
+   "start": 107.26,
+   "end": 112.187
   },
   {
    "idx": 32,
-   "section": "1. Memphis",
-   "text": "I know, everybody talks about Memphis, and the conversation usually starts and stops with crime.",
-   "start": 117.147,
-   "end": 123.223
+   "section": "The Forecast",
+   "text": "Because when Nashville hits half a million dollars \u2014 and it is almost there, the median in Davidson County is pushing four hundred and eighty thousand \u2014 buyers start driving an hour out.",
+   "start": 112.307,
+   "end": 124.106
   },
   {
    "idx": 33,
-   "section": "1. Memphis",
-   "text": "But the crime numbers are worth saying out loud because most people don't know how extreme they actually are.",
-   "start": 123.343,
-   "end": 129.702
+   "section": "The Forecast",
+   "text": "Then ninety minutes.",
+   "start": 124.226,
+   "end": 125.421
   },
   {
    "idx": 34,
-   "section": "1. Memphis",
-   "text": "Memphis has the highest violent crime rate of any major city in the United States.",
-   "start": 129.822,
-   "end": 135.381
+   "section": "The Forecast",
+   "text": "Then two hours.",
+   "start": 125.541,
+   "end": 126.639
   },
   {
    "idx": 35,
-   "section": "1. Memphis",
-   "text": "As of the most recent FBI data, it's roughly twenty-five hundred violent crimes per hundred thousand people.",
-   "start": 135.501,
-   "end": 142.842
+   "section": "The Forecast",
+   "text": "And every small town in that radius gets repriced.",
+   "start": 126.759,
+   "end": 129.793
   },
   {
    "idx": 36,
-   "section": "1. Memphis",
-   "text": "That's not a little above average.",
-   "start": 142.962,
-   "end": 144.843
+   "section": "The Forecast",
+   "text": "That is not theory.",
+   "start": 130.093,
+   "end": 131.289
   },
   {
    "idx": 37,
-   "section": "1. Memphis",
-   "text": "That's three hundred and forty-four percent above the national average.",
-   "start": 144.963,
-   "end": 148.921
+   "section": "The Forecast",
+   "text": "That is what already happened around Austin.",
+   "start": 131.409,
+   "end": 133.77
   },
   {
    "idx": 38,
-   "section": "1. Memphis",
-   "text": "In September of 2025, the governor deployed the Tennessee National Guard to Memphis to assist with public safety operations.",
-   "start": 149.041,
-   "end": 158.206
+   "section": "The Forecast",
+   "text": "Around Boise.",
+   "start": 133.89,
+   "end": 134.838
   },
   {
    "idx": 39,
-   "section": "1. Memphis",
-   "text": "The National Guard.",
-   "start": 158.326,
-   "end": 159.513
+   "section": "The Forecast",
+   "text": "Around every midsize city that became a migration magnet in the last five years.",
+   "start": 134.958,
+   "end": 140.304
   },
   {
    "idx": 40,
-   "section": "1. Memphis",
-   "text": "In a Tennessee city.",
-   "start": 159.633,
-   "end": 160.865
+   "section": "The Forecast",
+   "text": "Tennessee is next.",
+   "start": 140.424,
+   "end": 141.599
   },
   {
    "idx": 41,
-   "section": "1. Memphis",
-   "text": "That is not a normal thing.",
-   "start": 160.985,
-   "end": 162.481
+   "section": "The Forecast",
+   "text": "Some would say it is already happening.",
+   "start": 141.719,
+   "end": 143.728
   },
   {
    "idx": 42,
-   "section": "1. Memphis",
-   "text": "But here's the part that specifically hits retirees.",
-   "start": 162.781,
-   "end": 165.665
+   "section": "The Forecast",
+   "text": "But it has not happened everywhere yet.",
+   "start": 144.028,
+   "end": 145.932
   },
   {
    "idx": 43,
-   "section": "1. Memphis",
-   "text": "Memphis sits in Shelby County, which has a combined sales tax rate of nine point seven five percent.",
-   "start": 165.785,
-   "end": 172.359
+   "section": "The Forecast",
+   "text": "And that is the whole point of this video.",
+   "start": 146.052,
+   "end": 148.313
   },
   {
    "idx": 44,
-   "section": "1. Memphis",
-   "text": "That's the maximum allowed in Tennessee.",
-   "start": 172.479,
-   "end": 174.617
+   "section": "The Forecast",
+   "text": "I am going to show you where the floor is right now \u2014 the cheapest real markets in this state \u2014 and I am going to explain what is underneath those prices so you can judge for yourself whether the value is real or whether you would be buying someone else's problem.",
+   "start": 148.613,
+   "end": 165.147
   },
   {
    "idx": 45,
-   "section": "1. Memphis",
-   "text": "On a thirty-thousand-dollar annual spending budget \u2014 which is modest for a retired couple \u2014 you're paying nearly three thousand dollars a year in sales tax alone.",
-   "start": 174.737,
-   "end": 185.389
+   "section": "Three Forces",
+   "text": "Before I get into specific towns, you need to understand the force that is driving all of this.",
+   "start": 165.597,
+   "end": 171.451
   },
   {
    "idx": 46,
-   "section": "1. Memphis",
-   "text": "Combine that with the crime situation, and what you get is a city where your money disappears fast and your sense of safety disappears faster.",
-   "start": 185.509,
-   "end": 194.526
+   "section": "Three Forces",
+   "text": "Because it is not just one thing.",
+   "start": 171.571,
+   "end": 173.584
   },
   {
    "idx": 47,
-   "section": "1. Memphis",
-   "text": "Retirees who moved to Memphis for the low housing prices often find that the total cost of living, plus the stress of living in a high-crime environment, wipes out whatever they saved on the mortgage.",
-   "start": 194.646,
-   "end": 207.84
+   "section": "Three Forces",
+   "text": "It is a collision of three things happening at the same time.",
+   "start": 173.704,
+   "end": 176.917
   },
   {
    "idx": 48,
-   "section": "1. Memphis",
-   "text": "And Memphis has another problem people don't talk about.",
-   "start": 208.14,
-   "end": 211.514
+   "section": "Three Forces",
+   "text": "Number one.",
+   "start": 177.217,
+   "end": 178.035
   },
   {
    "idx": 49,
-   "section": "1. Memphis",
-   "text": "The Asthma and Allergy Foundation of America ranked Memphis as one of the top five worst allergy cities in the entire country in 2025.",
-   "start": 211.634,
-   "end": 222.338
+   "section": "Three Forces",
+   "text": "Tennessee added sixty-three thousand eight hundred new residents between twenty twenty-four and twenty twenty-five.",
+   "start": 178.155,
+   "end": 185.074
   },
   {
    "idx": 50,
-   "section": "1. Memphis",
-   "text": "If you're moving from the dry air of Arizona or Colorado, the pollen and humidity in the Memphis metro is a physical shock that doesn't go away in September.",
-   "start": 222.458,
-   "end": 233.167
+   "section": "Three Forces",
+   "text": "That is not a one-year blip.",
+   "start": 185.194,
+   "end": 186.884
   },
   {
    "idx": 51,
-   "section": "1. Memphis",
-   "text": "It starts in February with cedar and doesn't let up until November.",
-   "start": 233.287,
-   "end": 237.313
+   "section": "Three Forces",
+   "text": "The state has gained population every single year for twenty-five straight years.",
+   "start": 187.004,
+   "end": 192.021
   },
   {
    "idx": 52,
-   "section": "1. Memphis",
-   "text": "The Mississippi River valley traps moisture and pollen in a way that most people from out west have never experienced.",
-   "start": 237.433,
-   "end": 244.783
+   "section": "Three Forces",
+   "text": "The biggest feeder states are California, Florida, and Texas \u2014 places where starter homes cost four hundred to six hundred thousand dollars.",
+   "start": 192.141,
+   "end": 201.506
   },
   {
    "idx": 53,
-   "section": "1. Memphis",
-   "text": "For a retiree with any respiratory sensitivity at all, that's not a minor inconvenience.",
-   "start": 244.903,
-   "end": 250.892
+   "section": "Three Forces",
+   "text": "Those buyers arrive in Tennessee with enormous purchasing power relative to the local market.",
+   "start": 201.626,
+   "end": 207.731
   },
   {
    "idx": 54,
-   "section": "1. Memphis",
-   "text": "It's a daily quality-of-life issue that gets worse, not better, the longer you're there.",
-   "start": 251.012,
-   "end": 256.428
+   "section": "Three Forces",
+   "text": "A home that looks cheap to them looks normal to everyone already living here.",
+   "start": 207.851,
+   "end": 212.258
   },
   {
    "idx": 55,
-   "section": "2. Jellico",
-   "text": "Jellico.",
-   "start": 256.878,
-   "end": 257.649
+   "section": "Three Forces",
+   "text": "That imbalance pushes prices up.",
+   "start": 212.378,
+   "end": 214.158
   },
   {
    "idx": 56,
-   "section": "2. Jellico",
-   "text": "This is a small town in Campbell County, right on the Kentucky border.",
-   "start": 257.769,
-   "end": 262.124
+   "section": "Three Forces",
+   "text": "Every single year.",
+   "start": 214.278,
+   "end": 215.381
   },
   {
    "idx": 57,
-   "section": "2. Jellico",
-   "text": "If you've driven Interstate 75 into Tennessee from the north, you've passed through it.",
-   "start": 262.244,
-   "end": 267.553
+   "section": "Three Forces",
+   "text": "Number two.",
+   "start": 215.681,
+   "end": 216.528
   },
   {
    "idx": 58,
-   "section": "2. Jellico",
-   "text": "Jellico had a hospital.",
-   "start": 267.673,
-   "end": 269.157
+   "section": "Three Forces",
+   "text": "Tennessee has no state income tax.",
+   "start": 216.648,
+   "end": 218.933
   },
   {
    "idx": 59,
-   "section": "2. Jellico",
-   "text": "It was called Jellico Community Hospital, and it had been there for decades.",
-   "start": 269.277,
-   "end": 273.854
+   "section": "Three Forces",
+   "text": "For a retired couple living on Social Security plus a pension or a four-oh-one-k withdrawal, that is worth thousands of dollars a year compared to states like California, New York, or Illinois.",
+   "start": 219.053,
+   "end": 232.692
   },
   {
    "idx": 60,
-   "section": "2. Jellico",
-   "text": "It was small \u2014 a critical access hospital \u2014 but it served the whole area.",
-   "start": 273.974,
-   "end": 278.344
+   "section": "Three Forces",
+   "text": "That tax advantage is the single biggest magnet pulling retirees to this state and it is not going anywhere.",
+   "start": 232.812,
+   "end": 239.978
   },
   {
    "idx": 61,
-   "section": "2. Jellico",
-   "text": "ER, inpatient beds, the basics.",
-   "start": 278.464,
-   "end": 280.489
+   "section": "Three Forces",
+   "text": "Number three.",
+   "start": 240.278,
+   "end": 241.152
   },
   {
    "idx": 62,
-   "section": "2. Jellico",
-   "text": "In March of 2024, it closed.",
-   "start": 280.789,
-   "end": 283.591
+   "section": "Three Forces",
+   "text": "The twenty twenty-seven Social Security cost of living adjustment is projected at three point six percent.",
+   "start": 241.272,
+   "end": 248.405
   },
   {
    "idx": 63,
-   "section": "2. Jellico",
-   "text": "The doors locked.",
-   "start": 283.711,
-   "end": 284.806
+   "section": "Three Forces",
+   "text": "That pushes the average monthly benefit to roughly twenty-one hundred and seventy dollars.",
+   "start": 248.525,
+   "end": 254.164
   },
   {
    "idx": 64,
-   "section": "2. Jellico",
-   "text": "Three hundred jobs gone overnight in a town that couldn't afford to lose three.",
-   "start": 284.926,
-   "end": 289.438
+   "section": "Three Forces",
+   "text": "In most of coastal America, that covers rent.",
+   "start": 254.284,
+   "end": 257.247
   },
   {
    "idx": 65,
-   "section": "2. Jellico",
-   "text": "Campbell County now ranks ninetieth out of ninety-five Tennessee counties in health outcomes.",
-   "start": 289.558,
-   "end": 295.933
+   "section": "Three Forces",
+   "text": "Maybe.",
+   "start": 257.367,
+   "end": 257.987
   },
   {
    "idx": 66,
-   "section": "2. Jellico",
-   "text": "The nearest hospital is about thirty minutes south in LaFollette, but that facility is small and strained.",
-   "start": 296.053,
-   "end": 302.265
+   "section": "Three Forces",
+   "text": "In parts of Tennessee, that same check covers a mortgage payment, property taxes, homeowners insurance, and groceries.",
+   "start": 258.107,
+   "end": 265.883
   },
   {
    "idx": 67,
-   "section": "2. Jellico",
-   "text": "And Jellico isn't alone.",
-   "start": 302.565,
-   "end": 304.251
+   "section": "Three Forces",
+   "text": "When a government check that used to feel inadequate suddenly becomes a livable income just by changing your zip code \u2014 people move.",
+   "start": 266.003,
+   "end": 274.464
   },
   {
    "idx": 68,
-   "section": "2. Jellico",
-   "text": "Twenty-one Tennessee counties have zero hospitals.",
-   "start": 304.371,
-   "end": 307.742
+   "section": "Three Forces",
+   "text": "Those three forces \u2014 migration pressure, tax advantage, and rising Social Security \u2014 are all pushing in the same direction.",
+   "start": 274.764,
+   "end": 282.924
   },
   {
    "idx": 69,
-   "section": "2. Jellico",
-   "text": "Not one.",
-   "start": 307.862,
-   "end": 308.616
+   "section": "Three Forces",
+   "text": "Toward Tennessee.",
+   "start": 283.044,
+   "end": 284.143
   },
   {
    "idx": 70,
-   "section": "2. Jellico",
-   "text": "Counties like Chester, Grundy, Meigs, Polk, Sequatchie \u2014 these are places with real communities, real retirees, and no emergency room.",
-   "start": 308.736,
-   "end": 318.332
+   "section": "Three Forces",
+   "text": "And they are accelerating.",
+   "start": 284.263,
+   "end": 285.621
   },
   {
    "idx": 71,
-   "section": "2. Jellico",
-   "text": "Twelve additional rural hospitals across the state are at immediate risk of closure.",
-   "start": 318.452,
-   "end": 323.702
+   "section": "Dyersburg",
+   "text": "Now let me show you what that looks like on the ground.",
+   "start": 286.071,
+   "end": 288.821
   },
   {
    "idx": 72,
-   "section": "2. Jellico",
-   "text": "If you retire to Jellico because the land is cheap and the mountains are gorgeous \u2014 and they are \u2014 you are retiring to a place where a medical emergency means a long ride with no guarantee of a short wait at the other end.",
-   "start": 323.822,
-   "end": 338.825
+   "section": "Dyersburg",
+   "text": "And I am going to do this differently than you might expect.",
+   "start": 288.941,
+   "end": 292.228
   },
   {
    "idx": 73,
-   "section": "2. Jellico",
-   "text": "And you're making that bet in a state where the rural hospital system is actively shrinking, not growing.",
-   "start": 338.945,
-   "end": 345.041
+   "section": "Dyersburg",
+   "text": "Instead of just listing towns and prices, I want to show you the gap between what things cost here and what they cost where you probably are right now.",
+   "start": 292.348,
+   "end": 301.199
   },
   {
    "idx": 74,
-   "section": "3. Gatlinburg / Pigeon Forge",
-   "text": "Gatlinburg.",
-   "start": 345.491,
-   "end": 346.424
+   "section": "Dyersburg",
+   "text": "Because the price only matters relative to what you are leaving behind.",
+   "start": 301.319,
+   "end": 305.49
   },
   {
    "idx": 75,
-   "section": "3. Gatlinburg / Pigeon Forge",
-   "text": "People hear Gatlinburg and they think vacation.",
-   "start": 346.544,
-   "end": 349.457
+   "section": "Dyersburg",
+   "text": "Dyersburg, Tennessee.",
+   "start": 305.79,
+   "end": 307.177
   },
   {
    "idx": 76,
-   "section": "3. Gatlinburg / Pigeon Forge",
-   "text": "And that's exactly the problem.",
-   "start": 349.577,
-   "end": 351.339
+   "section": "Dyersburg",
+   "text": "Northwest corner of the state, county seat of Dyer County, about ninety minutes north of Memphis.",
+   "start": 307.297,
+   "end": 313.601
   },
   {
    "idx": 77,
-   "section": "3. Gatlinburg / Pigeon Forge",
-   "text": "Gatlinburg has roughly four thousand year-round residents.",
-   "start": 351.459,
-   "end": 354.956
+   "section": "Dyersburg",
+   "text": "The median closing price over the last twelve months \u2014 not the listing price, the actual price that buyers paid \u2014 was a hundred and thirty-five thousand dollars.",
+   "start": 313.721,
+   "end": 324.426
   },
   {
    "idx": 78,
-   "section": "3. Gatlinburg / Pigeon Forge",
-   "text": "It gets over twelve million visitors a year.",
-   "start": 355.076,
-   "end": 357.546
+   "section": "Dyersburg",
+   "text": "Across two hundred and fifty-five closed sales.",
+   "start": 324.546,
+   "end": 327.415
   },
   {
    "idx": 79,
-   "section": "3. Gatlinburg / Pigeon Forge",
-   "text": "That ratio bends everything.",
-   "start": 357.666,
-   "end": 359.345
+   "section": "Dyersburg",
+   "text": "That is real volume.",
+   "start": 327.535,
+   "end": 328.916
   },
   {
    "idx": 80,
-   "section": "3. Gatlinburg / Pigeon Forge",
-   "text": "The cost of groceries, the cost of insurance, the traffic \u2014 all of it is calibrated for tourism, not for someone living on Social Security.",
-   "start": 359.465,
-   "end": 369.3
+   "section": "Dyersburg",
+   "text": "That is not three houses in the woods skewing a number.",
+   "start": 329.036,
+   "end": 331.849
   },
   {
    "idx": 81,
-   "section": "3. Gatlinburg / Pigeon Forge",
-   "text": "Homeowners insurance in Sevier County has been climbing since the 2016 wildfire that destroyed over twenty-five hundred structures and killed fourteen people.",
-   "start": 369.6,
-   "end": 380.992
+   "section": "Dyersburg",
+   "text": "A hundred and thirty-five thousand dollars.",
+   "start": 332.149,
+   "end": 334.585
   },
   {
    "idx": 82,
-   "section": "3. Gatlinburg / Pigeon Forge",
-   "text": "If you're buying in the Gatlinburg area today, you're not just paying for a mountain house.",
-   "start": 381.112,
-   "end": 386.409
+   "section": "Dyersburg",
+   "text": "In a town with a regional medical center, a community college that offers a tuition promise scholarship for local graduates, a town square with restaurants and local shops, a Walmart, and property taxes averaging fifteen hundred dollars a year.",
+   "start": 334.705,
+   "end": 350.988
   },
   {
    "idx": 83,
-   "section": "3. Gatlinburg / Pigeon Forge",
-   "text": "You're paying a wildfire premium that can add thousands of dollars a year to your insurance bill.",
-   "start": 386.529,
-   "end": 392.786
+   "section": "Dyersburg",
+   "text": "Now think about what a hundred and thirty-five thousand dollars buys you in Sacramento.",
+   "start": 351.288,
+   "end": 356.739
   },
   {
    "idx": 84,
-   "section": "3. Gatlinburg / Pigeon Forge",
-   "text": "And many insurers now require home-hardening measures \u2014 fire-resistant siding, defensible space clearing, ember-resistant vents \u2014 that can cost upwards of twenty-five thousand dollars before you even move in.",
-   "start": 392.906,
-   "end": 407.482
+   "section": "Dyersburg",
+   "text": "It does not buy you a parking space.",
+   "start": 356.859,
+   "end": 358.93
   },
   {
    "idx": 85,
-   "section": "3. Gatlinburg / Pigeon Forge",
-   "text": "The infrastructure is built for tourists, not for residents.",
-   "start": 407.782,
-   "end": 411.395
+   "section": "Dyersburg",
+   "text": "In parts of New Jersey, it does not cover the down payment on a condo.",
+   "start": 359.05,
+   "end": 363.351
   },
   {
    "idx": 86,
-   "section": "3. Gatlinburg / Pigeon Forge",
-   "text": "During peak season you might sit in traffic for forty-five minutes to go three miles on the Parkway.",
-   "start": 411.515,
-   "end": 417.81
+   "section": "Dyersburg",
+   "text": "That gap \u2014 between what you are paying now and what you could pay here \u2014 is the entire reason this video exists.",
+   "start": 363.471,
+   "end": 370.286
   },
   {
    "idx": 87,
-   "section": "3. Gatlinburg / Pigeon Forge",
-   "text": "During the off-season, services thin out.",
-   "start": 417.93,
-   "end": 420.395
+   "section": "Dyersburg",
+   "text": "The honest part about Dyersburg.",
+   "start": 370.586,
+   "end": 372.578
   },
   {
    "idx": 88,
-   "section": "3. Gatlinburg / Pigeon Forge",
-   "text": "The nearest full-service hospital is in Sevierville, about twenty minutes down a winding mountain road.",
-   "start": 420.515,
-   "end": 426.715
+   "section": "Dyersburg",
+   "text": "It is flat.",
+   "start": 372.698,
+   "end": 373.521
   },
   {
    "idx": 89,
-   "section": "3. Gatlinburg / Pigeon Forge",
-   "text": "And Pigeon Forge, right next door, has the same problems at a slightly larger scale \u2014 about six thousand year-round residents absorbing millions of annual visitors.",
-   "start": 426.835,
-   "end": 438.041
+   "section": "Dyersburg",
+   "text": "It is delta agricultural country.",
+   "start": 373.641,
+   "end": 376.011
   },
   {
    "idx": 90,
-   "section": "3. Gatlinburg / Pigeon Forge",
-   "text": "The sales tax in Sevier County is nine point seven five percent, and the grocery prices reflect a tourist economy, not a residential one.",
-   "start": 438.161,
-   "end": 447.87
+   "section": "Dyersburg",
+   "text": "No mountains, no lake, no trendy downtown with craft breweries.",
+   "start": 376.131,
+   "end": 380.34
   },
   {
    "idx": 91,
-   "section": "3. Gatlinburg / Pigeon Forge",
-   "text": "Retirees who move to Gatlinburg or Pigeon Forge often discover that living in a tourist town full-time feels nothing like visiting one for a week.",
-   "start": 448.17,
-   "end": 458.115
+   "section": "Dyersburg",
+   "text": "The nearest major city is Memphis, ninety minutes south.",
+   "start": 380.46,
+   "end": 383.889
   },
   {
    "idx": 92,
-   "section": "3. Gatlinburg / Pigeon Forge",
-   "text": "The charm wears off fast when every trip to the hardware store takes you through bumper-to-bumper traffic behind rental cars from Ohio.",
-   "start": 458.235,
-   "end": 466.899
+   "section": "Dyersburg",
+   "text": "If your idea of retirement involves hiking and boutique coffee, keep scrolling.",
+   "start": 384.009,
+   "end": 388.924
   },
   {
    "idx": 93,
-   "section": "4. Clarksville",
-   "text": "Clarksville.",
-   "start": 467.349,
-   "end": 468.113
+   "section": "Dyersburg",
+   "text": "But if your idea of retirement involves owning your home free and clear, keeping total monthly expenses under twelve hundred dollars, and not waking up in a cold sweat about whether your savings will last \u2014 Dyersburg is a serious option that almost nobody is talking about.",
+   "start": 389.044,
+   "end": 407.156
   },
   {
    "idx": 94,
-   "section": "4. Clarksville",
-   "text": "On paper, Clarksville looks like a slam dunk for retirees.",
-   "start": 468.233,
-   "end": 471.989
+   "section": "Dyersburg",
+   "text": "Let me break down what twelve hundred dollars actually means.",
+   "start": 407.456,
+   "end": 411.07
   },
   {
    "idx": 95,
-   "section": "4. Clarksville",
-   "text": "It's affordable.",
-   "start": 472.109,
-   "end": 473.114
+   "section": "Dyersburg",
+   "text": "At a purchase price of a hundred and fifty thousand, a thirty-year fixed mortgage at current rates puts your monthly payment around nine hundred dollars including taxes and insurance.",
+   "start": 411.19,
+   "end": 422.988
   },
   {
    "idx": 96,
-   "section": "4. Clarksville",
-   "text": "It's growing.",
-   "start": 473.234,
-   "end": 474.052
+   "section": "Dyersburg",
+   "text": "If you are paying cash \u2014 and a lot of retirees selling coastal homes are paying cash \u2014 your monthly fixed costs drop to about three hundred dollars.",
+   "start": 423.108,
+   "end": 432.742
   },
   {
    "idx": 97,
-   "section": "4. Clarksville",
-   "text": "It's got Fort Campbell nearby, which means military families, steady economic activity, and a Costco on the way.",
-   "start": 474.172,
-   "end": 481.786
+   "section": "Dyersburg",
+   "text": "Taxes, insurance, that is it.",
+   "start": 432.862,
+   "end": 434.677
   },
   {
    "idx": 98,
-   "section": "4. Clarksville",
-   "text": "But Clarksville is growing so fast that its own infrastructure can't keep up.",
-   "start": 481.906,
-   "end": 486.427
+   "section": "Dyersburg",
+   "text": "The rest goes to utilities, groceries, gas.",
+   "start": 434.797,
+   "end": 437.683
   },
   {
    "idx": 99,
-   "section": "4. Clarksville",
-   "text": "The city's population is approaching a hundred and ninety thousand, and it's on pace to pass Chattanooga as Tennessee's fourth-largest city.",
-   "start": 486.727,
-   "end": 495.744
+   "section": "Dyersburg",
+   "text": "The average rent in Dyersburg is under nine hundred a month for context.",
+   "start": 437.803,
+   "end": 442.465
   },
   {
    "idx": 100,
-   "section": "4. Clarksville",
-   "text": "That growth sounds good until you're sitting on Wilma Rudolph Boulevard in traffic that residents compare to Nashville.",
-   "start": 495.864,
-   "end": 503.366
+   "section": "Dyersburg",
+   "text": "If you are paying two thousand or three thousand in rent or mortgage right now, you can literally cut your housing cost by seventy percent without downgrading your living space.",
+   "start": 442.585,
+   "end": 453.778
   },
   {
    "idx": 101,
-   "section": "4. Clarksville",
-   "text": "The city council has actually paused new housing development in some corridors because the roads can't handle more cars.",
-   "start": 503.486,
-   "end": 511.13
+   "section": "Dyersburg",
+   "text": "The typical home value on Zillow is a hundred and sixty-nine thousand, which tells you there is a gap between what sellers are asking and what the market is actually willing to pay.",
+   "start": 454.078,
+   "end": 465.308
   },
   {
    "idx": 102,
-   "section": "4. Clarksville",
-   "text": "Sewer systems in some neighborhoods have hit capacity.",
-   "start": 511.25,
-   "end": 514.774
+   "section": "Dyersburg",
+   "text": "That gap is your leverage.",
+   "start": 465.428,
+   "end": 466.961
   },
   {
    "idx": 103,
-   "section": "4. Clarksville",
-   "text": "And Montgomery County's combined sales tax rate is nine point seven five percent \u2014 again, the maximum.",
-   "start": 514.894,
-   "end": 522.014
+   "section": "Dyersburg",
+   "text": "And that leverage exists right now because inventory is high and buyers are still scarce in this part of the state.",
+   "start": 467.081,
+   "end": 474.405
   },
   {
    "idx": 104,
-   "section": "4. Clarksville",
-   "text": "In April of 2025, Clarksville had serious flooding that exposed unresolved stormwater problems \u2014 drainage systems that were designed for a city half this size.",
-   "start": 522.314,
-   "end": 534.438
+   "section": "Dyersburg",
+   "text": "That will not last.",
+   "start": 474.705,
+   "end": 475.859
   },
   {
    "idx": 105,
-   "section": "4. Clarksville",
-   "text": "The governor declared a state of emergency.",
-   "start": 534.558,
-   "end": 536.997
+   "section": "Dyersburg",
+   "text": "Dyersburg's values are up two point two percent year over year.",
+   "start": 475.979,
+   "end": 479.958
   },
   {
    "idx": 106,
-   "section": "4. Clarksville",
-   "text": "And the stretch of Interstate 24 between Clarksville and Nashville, which is the commute corridor for the entire metro, is one of the most congested and dangerous highways in the state.",
-   "start": 537.117,
-   "end": 548.902
+   "section": "Dyersburg",
+   "text": "That feels slow.",
+   "start": 480.078,
+   "end": 481.134
   },
   {
    "idx": 107,
-   "section": "4. Clarksville",
-   "text": "For a retiree, Clarksville's growth means rising property assessments, increasing traffic, construction noise that doesn't stop, and a city that's building itself in real-time around you.",
-   "start": 549.202,
-   "end": 561.539
+   "section": "Dyersburg",
+   "text": "But look at what happened east of here.",
+   "start": 481.254,
+   "end": 483.129
   },
   {
    "idx": 108,
-   "section": "4. Clarksville",
-   "text": "If you wanted peace and quiet and a small-town pace, Clarksville was that place fifteen years ago.",
-   "start": 561.659,
-   "end": 567.635
+   "section": "CTA 1",
+   "text": "If those numbers surprised you \u2014 if the gap between what you are paying now and what a home costs in Dyersburg made you do a double take \u2014 hit the like button right now.",
+   "start": 483.579,
+   "end": 494.058
   },
   {
    "idx": 109,
-   "section": "4. Clarksville",
-   "text": "It's not that place anymore.",
-   "start": 567.755,
-   "end": 569.286
+   "section": "CTA 1",
+   "text": "Not for me.",
+   "start": 494.178,
+   "end": 495.085
   },
   {
    "idx": 110,
-   "section": "5. Linden",
-   "text": "Linden.",
-   "start": 569.736,
-   "end": 570.364
+   "section": "CTA 1",
+   "text": "Because when you like this video, the algorithm shows it to other people who are stuck paying three thousand a month in rent and have no idea this option exists.",
+   "start": 495.205,
+   "end": 504.979
   },
   {
    "idx": 111,
-   "section": "5. Linden",
-   "text": "This is a town in Perry County, in the rural heart of Middle Tennessee.",
-   "start": 570.484,
-   "end": 574.925
+   "section": "CTA 1",
+   "text": "You are literally putting this information in front of someone who needs it.",
+   "start": 505.099,
+   "end": 508.879
   },
   {
    "idx": 112,
-   "section": "5. Linden",
-   "text": "Perry County is one of the poorest counties in the state.",
-   "start": 575.045,
-   "end": 578.382
+   "section": "Cleveland",
+   "text": "Cleveland, Tennessee.",
+   "start": 509.329,
+   "end": 510.588
   },
   {
    "idx": 113,
-   "section": "5. Linden",
-   "text": "The town has fewer than a thousand people.",
-   "start": 578.502,
-   "end": 580.922
+   "section": "Cleveland",
+   "text": "Southeast corner of the state.",
+   "start": 510.708,
+   "end": 512.415
   },
   {
    "idx": 114,
-   "section": "5. Linden",
-   "text": "And until recently, it had no hospital at all.",
-   "start": 581.042,
-   "end": 584.019
+   "section": "Cleveland",
+   "text": "Thirty-five minutes north of Chattanooga in the Appalachian foothills.",
+   "start": 512.535,
+   "end": 516.637
   },
   {
    "idx": 115,
-   "section": "5. Linden",
-   "text": "Perry County Hospital closed in 2020.",
-   "start": 584.139,
-   "end": 587.37
+   "section": "Cleveland",
+   "text": "Now the city of Cleveland itself has gotten expensive \u2014 the typical home value is over three hundred thousand and median sale prices jumped almost eighty percent since twenty nineteen.",
+   "start": 516.757,
+   "end": 529.125
   },
   {
    "idx": 116,
-   "section": "5. Linden",
-   "text": "For five years, the nearest emergency room was a long drive away.",
-   "start": 587.49,
-   "end": 591.865
+   "section": "Cleveland",
+   "text": "So Cleveland proper is not your under-two-hundred-thousand play.",
+   "start": 529.245,
+   "end": 533.424
   },
   {
    "idx": 117,
-   "section": "5. Linden",
-   "text": "A replacement facility opened in September of 2025, but it's small and new and serving a county with deep poverty and limited tax base.",
-   "start": 591.985,
-   "end": 602.427
+   "section": "Cleveland",
+   "text": "But the metro around it is a different story.",
+   "start": 533.724,
+   "end": 536.348
   },
   {
    "idx": 118,
-   "section": "5. Linden",
-   "text": "Here's the retirement trap.",
-   "start": 602.727,
-   "end": 604.211
+   "section": "Cleveland",
+   "text": "Within the Bradley County metro there are smaller communities still accessible.",
+   "start": 536.468,
+   "end": 540.913
   },
   {
    "idx": 119,
-   "section": "5. Linden",
-   "text": "Linden and Perry County show up on those affordable-living lists because the housing prices are genuinely low.",
-   "start": 604.331,
-   "end": 611.7
+   "section": "Cleveland",
+   "text": "Copperhill sits at around two hundred thirteen thousand.",
+   "start": 541.033,
+   "end": 544.268
   },
   {
    "idx": 120,
-   "section": "5. Linden",
-   "text": "You can find houses for well under a hundred thousand dollars.",
-   "start": 611.82,
-   "end": 615.598
+   "section": "Cleveland",
+   "text": "Turtletown at two twenty-eight.",
+   "start": 544.388,
+   "end": 546.035
   },
   {
    "idx": 121,
-   "section": "5. Linden",
-   "text": "But the reason prices are low is the same reason the hospital couldn't stay open \u2014 there's not enough economic activity to support basic services.",
-   "start": 615.718,
-   "end": 625.348
+   "section": "Cleveland",
+   "text": "Benton at two seventy-one and climbing.",
+   "start": 546.155,
+   "end": 548.494
   },
   {
    "idx": 122,
-   "section": "5. Linden",
-   "text": "When you retire to a place where the hospital already closed once, you're betting that it won't happen again.",
-   "start": 625.468,
-   "end": 631.632
+   "section": "Cleveland",
+   "text": "These are mountain-adjacent towns with values that are rising fast but have not yet crossed the threshold where most retirees get priced out.",
+   "start": 548.614,
+   "end": 558.109
   },
   {
    "idx": 123,
-   "section": "5. Linden",
-   "text": "And in Perry County, that's a bet with long odds.",
-   "start": 631.752,
-   "end": 634.689
+   "section": "Cleveland",
+   "text": "Here is why Cleveland matters even if you are not buying there.",
+   "start": 558.409,
+   "end": 562.0
   },
   {
    "idx": 124,
-   "section": "6. Nashville",
-   "text": "Nashville.",
-   "start": 635.139,
-   "end": 635.858
+   "section": "Cleveland",
+   "text": "Chattanooga is one of the hottest mid-size cities in the entire Southeast.",
+   "start": 562.12,
+   "end": 566.751
   },
   {
    "idx": 125,
-   "section": "6. Nashville",
-   "text": "I know this one might surprise you.",
-   "start": 635.978,
-   "end": 637.89
+   "section": "Cleveland",
+   "text": "It has the fastest municipal fiber internet in the country, a growing tech sector, and prices that are still a fraction of comparably sized cities like Austin or Raleigh.",
+   "start": 566.871,
+   "end": 577.967
   },
   {
    "idx": 126,
-   "section": "6. Nashville",
-   "text": "Nashville is a major city.",
-   "start": 638.01,
-   "end": 639.709
+   "section": "Cleveland",
+   "text": "As Chattanooga gets more expensive, buyers spill north into Bradley County.",
+   "start": 578.087,
+   "end": 583.171
   },
   {
    "idx": 127,
-   "section": "6. Nashville",
-   "text": "It has hospitals, doctors, culture, restaurants, everything a retiree could want.",
-   "start": 639.829,
-   "end": 645.089
+   "section": "Cleveland",
+   "text": "That wave is not theoretical.",
+   "start": 583.291,
+   "end": 585.136
   },
   {
    "idx": 128,
-   "section": "6. Nashville",
-   "text": "So what's the problem?",
-   "start": 645.209,
-   "end": 646.461
+   "section": "Cleveland",
+   "text": "It is happening right now.",
+   "start": 585.256,
+   "end": 586.759
   },
   {
    "idx": 129,
-   "section": "6. Nashville",
-   "text": "The price.",
-   "start": 646.761,
-   "end": 647.549
+   "section": "Cleveland",
+   "text": "Home prices in some Cleveland-area pockets jumped seven to ten percent in a single year.",
+   "start": 586.879,
+   "end": 592.66
   },
   {
    "idx": 130,
-   "section": "6. Nashville",
-   "text": "Nashville's median home price is hovering around four hundred and eighty-five thousand dollars.",
-   "start": 647.669,
-   "end": 653.661
+   "section": "Cleveland",
+   "text": "If you want to be near mountains and near a real city and you want to stay anywhere close to two hundred thousand, the window in this part of the state is maybe eighteen months.",
+   "start": 592.96,
+   "end": 603.828
   },
   {
    "idx": 131,
-   "section": "6. Nashville",
-   "text": "That's not San Francisco money, but it's not what most people picture when they think Tennessee.",
-   "start": 653.781,
-   "end": 659.294
+   "section": "Cleveland",
+   "text": "After that, you are competing with the Chattanooga overflow crowd, and they have already seen what two hundred thousand buys them back home.",
+   "start": 603.948,
+   "end": 612.051
   },
   {
    "idx": 132,
-   "section": "6. Nashville",
-   "text": "The cost of living is roughly nine percent above the state average and rising.",
-   "start": 659.414,
-   "end": 664.303
+   "section": "Cleveland",
+   "text": "They will not flinch at two fifty.",
+   "start": 612.171,
+   "end": 614.086
   },
   {
    "idx": 133,
-   "section": "6. Nashville",
-   "text": "And remember \u2014 Tennessee has the second-highest average combined sales tax rate in the entire country.",
-   "start": 664.423,
-   "end": 671.218
+   "section": "McMinnville",
+   "text": "Now let me take you somewhere that most Tennessee channels completely ignore.",
+   "start": 614.536,
+   "end": 618.867
   },
   {
    "idx": 134,
-   "section": "6. Nashville",
-   "text": "In Davidson County, that rate is nine point seven five percent.",
-   "start": 671.338,
-   "end": 675.677
+   "section": "McMinnville",
+   "text": "McMinnville.",
+   "start": 618.987,
+   "end": 619.772
   },
   {
    "idx": 135,
-   "section": "6. Nashville",
-   "text": "So you're paying top-dollar housing and near-maximum sales tax in a state that people move to specifically because they think it's cheap.",
-   "start": 675.797,
-   "end": 684.132
+   "section": "McMinnville",
+   "text": "Central Tennessee.",
+   "start": 619.892,
+   "end": 621.074
   },
   {
    "idx": 136,
-   "section": "6. Nashville",
-   "text": "For a lot of retirees \u2014 especially the ones who sold a house in a mid-priced market and expected Tennessee prices to feel cheap \u2014 Nashville eats through that equity fast.",
-   "start": 684.252,
-   "end": 695.604
+   "section": "McMinnville",
+   "text": "Sits on the Cumberland Plateau about an hour southeast of Nashville.",
+   "start": 621.194,
+   "end": 625.341
   },
   {
    "idx": 137,
-   "section": "6. Nashville",
-   "text": "Davidson County's property tax rate is one of the higher ones in the state, and the county just went through a reappraisal cycle that pushed assessed values up significantly.",
-   "start": 695.724,
-   "end": 706.781
+   "section": "McMinnville",
+   "text": "This is the nursery capital of the country \u2014 actual plant nurseries, not daycare \u2014 producing more ornamental trees and shrubs than anywhere else in America.",
+   "start": 625.461,
+   "end": 635.869
   },
   {
    "idx": 138,
-   "section": "6. Nashville",
-   "text": "Some neighborhoods saw increases of thirty to forty percent.",
-   "start": 706.901,
-   "end": 710.376
+   "section": "McMinnville",
+   "text": "The town is green, quiet, and the cost of living sits well below the state average.",
+   "start": 635.989,
+   "end": 641.653
   },
   {
    "idx": 139,
-   "section": "6. Nashville",
-   "text": "The retirees who get stung by Nashville aren't the ones who can't afford it today.",
-   "start": 710.676,
-   "end": 715.5
+   "section": "McMinnville",
+   "text": "What makes McMinnville interesting from a timing standpoint is that it has not been discovered yet.",
+   "start": 641.953,
+   "end": 647.672
   },
   {
    "idx": 140,
-   "section": "6. Nashville",
-   "text": "It's the ones who could afford it in 2021 and built their entire retirement budget around those numbers.",
-   "start": 715.62,
-   "end": 722.884
+   "section": "McMinnville",
+   "text": "The median listing prices in the McMinnville metro have been relatively flat while everything around it climbs.",
+   "start": 647.792,
+   "end": 654.757
   },
   {
    "idx": 141,
-   "section": "6. Nashville",
-   "text": "Nashville's costs didn't stay still.",
-   "start": 723.004,
-   "end": 724.958
+   "section": "McMinnville",
+   "text": "That flat line is a neon sign that says this market has not absorbed the migration wave yet.",
+   "start": 654.877,
+   "end": 661.067
   },
   {
    "idx": 142,
-   "section": "6. Nashville",
-   "text": "They moved \u2014 fast.",
-   "start": 725.078,
-   "end": 726.161
+   "section": "McMinnville",
+   "text": "But McMinnville is close enough to Nashville that remote workers are starting to find it.",
+   "start": 661.367,
+   "end": 666.411
   },
   {
    "idx": 143,
-   "section": "6. Nashville",
-   "text": "Property assessments jumped.",
-   "start": 726.281,
-   "end": 727.848
+   "section": "McMinnville",
+   "text": "And once a town gets on the radar of the Nashville spillover crowd, prices move fast.",
+   "start": 666.531,
+   "end": 672.076
   },
   {
    "idx": 144,
-   "section": "6. Nashville",
-   "text": "Insurance went up.",
-   "start": 727.968,
-   "end": 729.119
+   "section": "McMinnville",
+   "text": "That is exactly what happened to Murfreesboro.",
+   "start": 672.196,
+   "end": 674.728
   },
   {
    "idx": 145,
-   "section": "6. Nashville",
-   "text": "And the neighborhoods that used to be affordable got redeveloped into something that isn't.",
-   "start": 729.239,
-   "end": 734.095
+   "section": "McMinnville",
+   "text": "It happened to Lebanon.",
+   "start": 674.848,
+   "end": 676.312
   },
   {
    "idx": 146,
-   "section": "6. Nashville",
-   "text": "If you locked in a retirement budget based on Nashville prices from three or four years ago, that math no longer works.",
-   "start": 734.215,
-   "end": 741.563
+   "section": "McMinnville",
+   "text": "It happened to Spring Hill.",
+   "start": 676.432,
+   "end": 677.791
   },
   {
    "idx": 147,
-   "section": "6. Nashville",
-   "text": "And on a fixed income, there's no way to make it work again.",
-   "start": 741.683,
-   "end": 745.143
+   "section": "McMinnville",
+   "text": "McMinnville is earlier in that cycle, which is why I am flagging it now instead of after it has already popped.",
+   "start": 677.911,
+   "end": 684.638
   },
   {
    "idx": 148,
-   "section": "7. Erwin",
-   "text": "Erwin.",
-   "start": 745.593,
-   "end": 746.157
+   "section": "The Price Ripple Pattern",
+   "text": "There is a pattern that plays out in every growing state and I want you to burn this into your brain because it will save you money if you understand it.",
+   "start": 685.088,
+   "end": 693.572
   },
   {
    "idx": 149,
-   "section": "7. Erwin",
-   "text": "This is a small town in Unicoi County in the mountains of East Tennessee.",
-   "start": 746.277,
-   "end": 751.055
+   "section": "The Price Ripple Pattern",
+   "text": "Prices start low in the outer towns.",
+   "start": 693.872,
+   "end": 696.115
   },
   {
    "idx": 150,
-   "section": "7. Erwin",
-   "text": "It made national news in September of 2024 when catastrophic flooding hit the region.",
-   "start": 751.175,
-   "end": 757.678
+   "section": "The Price Ripple Pattern",
+   "text": "People discover the state and flood into the biggest cities first.",
+   "start": 696.235,
+   "end": 700.055
   },
   {
    "idx": 151,
-   "section": "7. Erwin",
-   "text": "Erwin was one of the hardest hit.",
-   "start": 757.798,
-   "end": 759.579
+   "section": "The Price Ripple Pattern",
+   "text": "Nashville.",
+   "start": 700.175,
+   "end": 700.893
   },
   {
    "idx": 152,
-   "section": "7. Erwin",
-   "text": "The flooding killed twelve people across Unicoi, Washington, and Johnson counties.",
-   "start": 759.699,
-   "end": 765.0
+   "section": "The Price Ripple Pattern",
+   "text": "Chattanooga.",
+   "start": 701.013,
+   "end": 701.872
   },
   {
    "idx": 153,
-   "section": "7. Erwin",
-   "text": "Homes were destroyed.",
-   "start": 765.12,
-   "end": 766.385
+   "section": "The Price Ripple Pattern",
+   "text": "Knoxville.",
+   "start": 701.992,
+   "end": 702.759
   },
   {
    "idx": 154,
-   "section": "7. Erwin",
-   "text": "Roads were washed out.",
-   "start": 766.505,
-   "end": 767.846
+   "section": "The Price Ripple Pattern",
+   "text": "Those cities get expensive.",
+   "start": 702.879,
+   "end": 704.489
   },
   {
    "idx": 155,
-   "section": "7. Erwin",
-   "text": "The damage was severe enough that FEMA declared it a major disaster area.",
-   "start": 767.966,
-   "end": 772.805
+   "section": "The Price Ripple Pattern",
+   "text": "Then buyers start looking at the next ring out \u2014 the towns that are forty-five minutes away, an hour away.",
+   "start": 704.609,
+   "end": 711.311
   },
   {
    "idx": 156,
-   "section": "7. Erwin",
-   "text": "And Erwin wasn't an isolated event.",
-   "start": 773.105,
-   "end": 775.449
+   "section": "The Price Ripple Pattern",
+   "text": "Those places go through the exact same price cycle, just delayed by two or three years.",
+   "start": 711.431,
+   "end": 717.015
   },
   {
    "idx": 157,
-   "section": "7. Erwin",
-   "text": "In August of 2021, flash flooding in Humphreys County \u2014 that's west of Nashville, near Waverly \u2014 killed twenty people.",
-   "start": 775.569,
-   "end": 784.532
+   "section": "The Price Ripple Pattern",
+   "text": "Then the ring after that.",
+   "start": 717.135,
+   "end": 718.491
   },
   {
    "idx": 158,
-   "section": "7. Erwin",
-   "text": "Tennessee has had forty-nine federal disaster declarations since the year 2000.",
-   "start": 784.652,
-   "end": 790.158
+   "section": "The Price Ripple Pattern",
+   "text": "And so on.",
+   "start": 718.611,
+   "end": 719.464
   },
   {
    "idx": 159,
-   "section": "7. Erwin",
-   "text": "Thirty-eight of those were major disasters.",
-   "start": 790.278,
-   "end": 792.798
+   "section": "The Price Ripple Pattern",
+   "text": "Tennessee is in the middle of this pattern right now.",
+   "start": 719.764,
+   "end": 722.683
   },
   {
    "idx": 160,
-   "section": "7. Erwin",
-   "text": "The state has more flood risk than most people from outside the region realize.",
-   "start": 792.918,
-   "end": 797.956
+   "section": "The Price Ripple Pattern",
+   "text": "Nashville has already gone through the full cycle.",
+   "start": 722.803,
+   "end": 725.327
   },
   {
    "idx": 161,
-   "section": "7. Erwin",
-   "text": "As of 2020, over three hundred and eighty thousand Tennessee properties had substantial flood risk, and that number is projected to grow to nearly five hundred thousand by 2050.",
-   "start": 798.076,
-   "end": 811.311
+   "section": "The Price Ripple Pattern",
+   "text": "The median home in Davidson County is pushing four hundred and eighty thousand.",
+   "start": 725.447,
+   "end": 730.682
   },
   {
    "idx": 162,
-   "section": "7. Erwin",
-   "text": "The mountains of East Tennessee are stunning.",
-   "start": 811.611,
-   "end": 813.731
+   "section": "The Price Ripple Pattern",
+   "text": "Chattanooga is mid-cycle.",
+   "start": 730.802,
+   "end": 732.634
   },
   {
    "idx": 163,
-   "section": "7. Erwin",
-   "text": "They are also prone to flash flooding in ways that people from other parts of the country don't expect.",
-   "start": 813.851,
-   "end": 820.301
+   "section": "The Price Ripple Pattern",
+   "text": "And the small towns \u2014 the Dyersburgs, the McMinnvilles, the towns in Polk County \u2014 they are right at the beginning.",
+   "start": 732.754,
+   "end": 739.935
   },
   {
    "idx": 164,
-   "section": "7. Erwin",
-   "text": "The terrain funnels water into narrow valleys fast.",
-   "start": 820.421,
-   "end": 823.443
+   "section": "The Price Ripple Pattern",
+   "text": "That means if you are looking at this right now, you are early.",
+   "start": 740.235,
+   "end": 743.621
   },
   {
    "idx": 165,
-   "section": "7. Erwin",
-   "text": "A heavy rain event can turn a quiet creek into a wall of water in less than an hour.",
-   "start": 823.563,
-   "end": 828.818
+   "section": "The Price Ripple Pattern",
+   "text": "Not late.",
+   "start": 743.741,
+   "end": 744.553
   },
   {
    "idx": 166,
-   "section": "7. Erwin",
-   "text": "And standard homeowner's insurance doesn't cover flood damage.",
-   "start": 828.938,
-   "end": 832.629
+   "section": "The Price Ripple Pattern",
+   "text": "But you will not be early for long.",
+   "start": 744.853,
+   "end": 746.592
   },
   {
    "idx": 167,
-   "section": "7. Erwin",
-   "text": "You need a separate flood policy, and in some of these mountain communities, the cost of that policy \u2014 if you can even get one \u2014 changes the entire budget equation.",
-   "start": 832.749,
-   "end": 843.598
+   "section": "Memphis",
+   "text": "One more market and then I need to talk about the mistake that costs people more money than anything else in this whole process.",
+   "start": 747.042,
+   "end": 754.712
   },
   {
    "idx": 168,
-   "section": "7. Erwin",
-   "text": "If you're looking at affordable mountain property in East Tennessee, the flood question is not optional.",
-   "start": 843.898,
-   "end": 850.076
+   "section": "Memphis",
+   "text": "Memphis.",
+   "start": 755.012,
+   "end": 755.742
   },
   {
    "idx": 169,
-   "section": "7. Erwin",
-   "text": "It's the first question you ask, not the last.",
-   "start": 850.196,
-   "end": 852.792
+   "section": "Memphis",
+   "text": "I know the name carries baggage.",
+   "start": 755.862,
+   "end": 757.682
   },
   {
    "idx": 170,
-   "section": "8. Cookeville",
-   "text": "Cookeville.",
-   "start": 853.242,
-   "end": 853.831
+   "section": "Memphis",
+   "text": "Crime statistics.",
+   "start": 757.802,
+   "end": 758.973
   },
   {
    "idx": 171,
-   "section": "8. Cookeville",
-   "text": "Remember the woman from the beginning of this video?",
-   "start": 853.951,
-   "end": 856.453
+   "section": "Memphis",
+   "text": "Rough neighborhoods.",
+   "start": 759.093,
+   "end": 760.233
   },
   {
    "idx": 172,
-   "section": "8. Cookeville",
-   "text": "Putnam County.",
-   "start": 856.573,
-   "end": 857.619
+   "section": "Memphis",
+   "text": "I am not going to pretend those problems do not exist.",
+   "start": 760.353,
+   "end": 763.612
   },
   {
    "idx": 173,
-   "section": "8. Cookeville",
-   "text": "Cookeville is the county seat, and it's actually a nice town.",
-   "start": 857.739,
-   "end": 861.276
+   "section": "Memphis",
+   "text": "They do.",
+   "start": 763.732,
+   "end": 764.415
   },
   {
    "idx": 174,
-   "section": "8. Cookeville",
-   "text": "It's got a university, a decent downtown, and a location right on Interstate 40 between Nashville and Knoxville.",
-   "start": 861.396,
-   "end": 868.937
+   "section": "Memphis",
+   "text": "But Memphis is not one neighborhood.",
+   "start": 764.535,
+   "end": 766.791
   },
   {
    "idx": 175,
-   "section": "8. Cookeville",
-   "text": "It's one of those places that checks a lot of boxes.",
-   "start": 869.057,
-   "end": 871.962
+   "section": "Memphis",
+   "text": "It is a massive metro area, and within it there are communities \u2014 in Tipton County, in Fayette County, in parts of Shelby County \u2014 that feel nothing like the headlines.",
+   "start": 766.911,
+   "end": 777.956
   },
   {
    "idx": 176,
-   "section": "8. Cookeville",
-   "text": "The problem is specific to retirees on fixed incomes.",
-   "start": 872.262,
-   "end": 875.746
+   "section": "Memphis",
+   "text": "Quiet streets.",
+   "start": 778.076,
+   "end": 779.053
   },
   {
    "idx": 177,
-   "section": "8. Cookeville",
-   "text": "Putnam County has a combined sales tax rate of nine point five percent.",
-   "start": 875.866,
-   "end": 880.824
+   "section": "Memphis",
+   "text": "Established neighborhoods.",
+   "start": 779.173,
+   "end": 780.535
   },
   {
    "idx": 178,
-   "section": "8. Cookeville",
-   "text": "Tennessee taxes groceries \u2014 not at the full rate, but at a reduced rate that still adds up week after week.",
-   "start": 880.944,
-   "end": 887.904
+   "section": "Memphis",
+   "text": "Homes under two hundred thousand.",
+   "start": 780.655,
+   "end": 782.573
   },
   {
    "idx": 179,
-   "section": "8. Cookeville",
-   "text": "When you're living on Social Security and a modest pension, that sales tax hits every single purchase you make.",
-   "start": 888.024,
-   "end": 895.137
+   "section": "Memphis",
+   "text": "The median home price in Memphis proper is around a hundred and eighty-six thousand dollars.",
+   "start": 782.873,
+   "end": 788.99
   },
   {
    "idx": 180,
-   "section": "8. Cookeville",
-   "text": "There is no break.",
-   "start": 895.257,
-   "end": 896.38
+   "section": "Memphis",
+   "text": "That alone makes it one of the cheapest major cities in the South.",
+   "start": 789.11,
+   "end": 792.752
   },
   {
    "idx": 181,
-   "section": "8. Cookeville",
-   "text": "There is no exemption for being retired.",
-   "start": 896.5,
-   "end": 898.884
+   "section": "Memphis",
+   "text": "But what Memphis gives you that the smaller towns on this list cannot is infrastructure.",
+   "start": 792.872,
+   "end": 798.018
   },
   {
    "idx": 182,
-   "section": "8. Cookeville",
-   "text": "And Putnam County has not adopted the property tax freeze program for seniors.",
-   "start": 899.004,
-   "end": 904.118
+   "section": "Memphis",
+   "text": "A major international airport with direct flights to most of the country.",
+   "start": 798.138,
+   "end": 802.566
   },
   {
    "idx": 183,
-   "section": "8. Cookeville",
-   "text": "So your property taxes can rise with every reappraisal cycle, and there's no mechanism to lock them in place.",
-   "start": 904.238,
-   "end": 911.064
+   "section": "Memphis",
+   "text": "World-class hospitals through the Methodist Le Bonheur system.",
+   "start": 802.686,
+   "end": 806.525
   },
   {
    "idx": 184,
-   "section": "8. Cookeville",
-   "text": "The woman from Portland did her math based on no income tax and a paid-off house.",
-   "start": 911.364,
-   "end": 916.751
+   "section": "Memphis",
+   "text": "A job market anchored by FedEx's global headquarters.",
+   "start": 806.645,
+   "end": 810.314
   },
   {
    "idx": 185,
-   "section": "8. Cookeville",
-   "text": "She didn't factor in nine point five percent sales tax on everything she buys, rising property taxes with no freeze, and healthcare access that requires a forty-minute drive for most specialists.",
-   "start": 916.871,
-   "end": 930.447
+   "section": "Memphis",
+   "text": "If you have grandkids scattered across the country and you are going to be on a plane six or eight times a year, that airport matters.",
+   "start": 810.614,
+   "end": 818.634
   },
   {
    "idx": 186,
-   "section": "8. Cookeville",
-   "text": "Any one of those is manageable.",
-   "start": 930.567,
-   "end": 932.327
+   "section": "Memphis",
+   "text": "Nashville's airport is great but the median home price around it is pushing half a million.",
+   "start": 818.754,
+   "end": 824.425
   },
   {
    "idx": 187,
-   "section": "8. Cookeville",
-   "text": "All three together on a fixed income is a slow squeeze that gets tighter every year.",
-   "start": 932.447,
-   "end": 937.748
+   "section": "Memphis",
+   "text": "Memphis gives you airport access at a hundred eighty-six thousand.",
+   "start": 824.545,
+   "end": 828.794
   },
   {
    "idx": 188,
-   "section": "8. Cookeville",
-   "text": "This is exactly the gap that the Tax Ledger was built to close.",
-   "start": 938.048,
-   "end": 942.044
+   "section": "Memphis",
+   "text": "That spread is massive and it is one of the most undervalued aspects of the Memphis metro for retirees.",
+   "start": 828.914,
+   "end": 835.519
   },
   {
    "idx": 189,
-   "section": "8. Cookeville",
-   "text": "I mapped all twenty-seven Tennessee counties that have adopted the property tax freeze, plus the thirty-six cities that run their own freeze programs.",
-   "start": 942.164,
-   "end": 951.804
+   "section": "Memphis",
+   "text": "And there is another angle to Memphis that people miss.",
+   "start": 835.819,
+   "end": 838.828
   },
   {
    "idx": 190,
-   "section": "8. Cookeville",
-   "text": "It includes the income limits, the application deadlines, and the specific steps to make sure you actually qualify before you pick your county.",
-   "start": 951.924,
-   "end": 960.8
+   "section": "Memphis",
+   "text": "The healthcare.",
+   "start": 838.948,
+   "end": 839.838
   },
   {
    "idx": 191,
-   "section": "8. Cookeville",
-   "text": "If you're making a list of where to retire, knowing which counties have the freeze and which ones don't changes that list overnight.",
-   "start": 960.92,
-   "end": 968.745
+   "section": "Memphis",
+   "text": "If you are over sixty and you are choosing where to spend the next twenty or thirty years of your life, hospital quality is not optional.",
+   "start": 839.958,
+   "end": 848.295
   },
   {
    "idx": 192,
-   "section": "8. Cookeville",
-   "text": "It's at tennesseebound.it.com \u2014 link in the description.",
-   "start": 968.865,
-   "end": 972.156
+   "section": "Memphis",
+   "text": "It is essential.",
+   "start": 848.415,
+   "end": 849.452
   },
   {
    "idx": 193,
-   "section": "9. Crossville",
-   "text": "Crossville.",
-   "start": 972.606,
-   "end": 973.373
+   "section": "Memphis",
+   "text": "Memphis has one of the most concentrated medical corridors in the entire South.",
+   "start": 849.572,
+   "end": 854.577
   },
   {
    "idx": 194,
-   "section": "9. Crossville",
-   "text": "Up on the Cumberland Plateau, about an hour west of Knoxville.",
-   "start": 973.493,
-   "end": 977.303
+   "section": "Memphis",
+   "text": "You are not driving ninety minutes to see a specialist.",
+   "start": 854.697,
+   "end": 857.719
   },
   {
    "idx": 195,
-   "section": "9. Crossville",
-   "text": "Crossville has marketed itself as a retirement destination for years.",
-   "start": 977.423,
-   "end": 982.173
+   "section": "Memphis",
+   "text": "You are driving fifteen.",
+   "start": 857.839,
+   "end": 859.214
   },
   {
    "idx": 196,
-   "section": "9. Crossville",
-   "text": "It has golf courses, a temperate summer climate because of the elevation, and genuinely affordable housing.",
-   "start": 982.293,
-   "end": 989.246
+   "section": "Memphis",
+   "text": "For a lot of retirees, especially those managing ongoing health conditions, that proximity is worth more than a mountain view.",
+   "start": 859.334,
+   "end": 867.813
   },
   {
    "idx": 197,
-   "section": "9. Crossville",
-   "text": "The local chamber of commerce has actively recruited retirees.",
-   "start": 989.366,
-   "end": 993.602
+   "section": "The Tax Mistake",
+   "text": "Alright.",
+   "start": 868.263,
+   "end": 868.959
   },
   {
    "idx": 198,
-   "section": "9. Crossville",
-   "text": "Here's the catch.",
-   "start": 993.902,
-   "end": 994.901
+   "section": "The Tax Mistake",
+   "text": "Here is the mistake.",
+   "start": 869.079,
+   "end": 870.271
   },
   {
    "idx": 199,
-   "section": "9. Crossville",
-   "text": "Cumberland County's health outcomes rank in the bottom third of Tennessee counties.",
-   "start": 995.021,
-   "end": 999.939
+   "section": "The Tax Mistake",
+   "text": "This is the part that most people skip over and it costs them real money.",
+   "start": 870.391,
+   "end": 874.765
   },
   {
    "idx": 200,
-   "section": "9. Crossville",
-   "text": "Nearly ninety-seven percent of Tennessee counties are designated primary care shortage areas, and Cumberland County is no exception.",
-   "start": 1000.059,
-   "end": 1009.172
+   "section": "The Tax Mistake",
+   "text": "Tennessee does not have a state income tax.",
+   "start": 875.065,
+   "end": 877.572
   },
   {
    "idx": 201,
-   "section": "9. Crossville",
-   "text": "Access to specialists is limited.",
-   "start": 1009.292,
-   "end": 1011.27
+   "section": "The Tax Mistake",
+   "text": "Everyone knows that.",
+   "start": 877.692,
+   "end": 878.811
   },
   {
    "idx": 202,
-   "section": "9. Crossville",
-   "text": "And the Plateau, while beautiful, is isolated.",
-   "start": 1011.39,
-   "end": 1014.167
+   "section": "The Tax Mistake",
+   "text": "It is the headline that gets people on the plane.",
+   "start": 878.931,
+   "end": 881.605
   },
   {
    "idx": 203,
-   "section": "9. Crossville",
-   "text": "You're at two thousand feet of elevation on a flat-topped mountain, and getting down to the valley \u2014 to Knoxville or Cookeville, where the major hospitals and specialist offices are \u2014 takes time.",
-   "start": 1014.287,
-   "end": 1026.32
+   "section": "The Tax Mistake",
+   "text": "But what people do not realize is that Tennessee replaces that income tax revenue at the county level, and the way it works varies dramatically from one county to the next.",
+   "start": 881.725,
+   "end": 892.882
   },
   {
    "idx": 204,
-   "section": "9. Crossville",
-   "text": "In winter, the Plateau gets ice and fog that the valley floor doesn't see, which means that forty-minute drive to a cardiologist can become a two-hour ordeal or not happen at all.",
-   "start": 1026.44,
-   "end": 1038.636
+   "section": "The Tax Mistake",
+   "text": "Property tax rates are set individually by all ninety-five counties.",
+   "start": 893.182,
+   "end": 897.993
   },
   {
    "idx": 205,
-   "section": "9. Crossville",
-   "text": "Crossville also sits in a part of the state where allergies are significant.",
-   "start": 1038.936,
-   "end": 1043.446
+   "section": "The Tax Mistake",
+   "text": "Two homes with the exact same appraised value sitting in neighboring counties can have tax bills that are hundreds of dollars apart.",
+   "start": 898.113,
+   "end": 906.261
   },
   {
    "idx": 206,
-   "section": "9. Crossville",
-   "text": "Knoxville, the nearest major city, has been ranked the number one worst allergy city in America by the Asthma and Allergy Foundation multiple years running.",
-   "start": 1043.566,
-   "end": 1054.05
+   "section": "The Tax Mistake",
+   "text": "Some counties offer a property tax freeze for homeowners sixty-five and older.",
+   "start": 906.381,
+   "end": 911.62
   },
   {
    "idx": 207,
-   "section": "9. Crossville",
-   "text": "The Plateau doesn't escape that pollen \u2014 the Great Smoky Mountains region has over sixteen hundred species of flowering plants, and the allergens drift across the entire Cumberland Plateau.",
-   "start": 1054.17,
-   "end": 1066.707
+   "section": "The Tax Mistake",
+   "text": "But only twenty-seven out of ninety-five counties participate.",
+   "start": 911.74,
+   "end": 915.954
   },
   {
    "idx": 208,
-   "section": "9. Crossville",
-   "text": "Retirees who move to Crossville for the affordable golf-community lifestyle often don't realize how isolated the Plateau feels when you need something the Plateau doesn't have.",
-   "start": 1067.007,
-   "end": 1077.907
+   "section": "The Tax Mistake",
+   "text": "And the income thresholds to qualify differ in every one of those twenty-seven.",
+   "start": 916.074,
+   "end": 921.0
   },
   {
    "idx": 209,
-   "section": "9. Crossville",
-   "text": "And as you get older, the list of things you need that the Plateau doesn't have tends to grow.",
-   "start": 1078.027,
-   "end": 1083.323
+   "section": "The Tax Mistake",
+   "text": "What does that mean practically?",
+   "start": 921.3,
+   "end": 922.831
   },
   {
    "idx": 210,
-   "section": "10. Morristown",
-   "text": "Morristown.",
-   "start": 1083.773,
-   "end": 1084.669
+   "section": "The Tax Mistake",
+   "text": "It means you can pick the perfect house in the perfect town and still get burned because you did not check whether that county offers the freeze.",
+   "start": 922.951,
+   "end": 931.583
   },
   {
    "idx": 211,
-   "section": "10. Morristown",
-   "text": "Hamblen County, in the foothills of East Tennessee.",
-   "start": 1084.789,
-   "end": 1087.863
+   "section": "The Tax Mistake",
+   "text": "Over a twenty-year retirement, the wrong county can cost you forty to sixty thousand dollars in taxes you did not need to pay.",
+   "start": 931.703,
+   "end": 940.047
   },
   {
    "idx": 212,
-   "section": "10. Morristown",
-   "text": "Morristown has affordable housing, proximity to the Smokies, and a lower cost of living than Knoxville.",
-   "start": 1087.983,
-   "end": 1094.853
+   "section": "The Tax Mistake",
+   "text": "This is the kind of detail that does not show up on Zillow.",
+   "start": 940.347,
+   "end": 943.733
   },
   {
    "idx": 213,
-   "section": "10. Morristown",
-   "text": "It's the kind of place that shows up when you search for affordable Tennessee towns near the mountains.",
-   "start": 1094.973,
-   "end": 1100.911
+   "section": "The Tax Mistake",
+   "text": "It does not show up in a Redfin search.",
+   "start": 943.853,
+   "end": 946.045
   },
   {
    "idx": 214,
-   "section": "10. Morristown",
-   "text": "The challenge for retirees is that Hamblen County has struggled with economic stagnation for years.",
-   "start": 1101.211,
-   "end": 1107.766
+   "section": "The Tax Mistake",
+   "text": "And most real estate agents in Tennessee will not bring it up because they are focused on closing the sale, not optimizing your twenty-year tax picture.",
+   "start": 946.165,
+   "end": 956.065
   },
   {
    "idx": 215,
-   "section": "10. Morristown",
-   "text": "Manufacturing jobs have left and haven't been replaced.",
-   "start": 1107.886,
-   "end": 1111.372
+   "section": "The Tax Mistake",
+   "text": "That is exactly why I built the Tax Ledger.",
+   "start": 956.365,
+   "end": 958.952
   },
   {
    "idx": 216,
-   "section": "10. Morristown",
-   "text": "The poverty rate is well above the state average.",
-   "start": 1111.492,
-   "end": 1114.618
+   "section": "The Tax Mistake",
+   "text": "Every county's property tax rate.",
+   "start": 959.072,
+   "end": 961.0
   },
   {
    "idx": 217,
-   "section": "10. Morristown",
-   "text": "And when the economic base weakens, the services that retirees depend on \u2014 healthcare, infrastructure, public safety \u2014 get stretched thinner.",
-   "start": 1114.738,
-   "end": 1123.928
+   "section": "The Tax Mistake",
+   "text": "Which twenty-seven counties offer the senior freeze.",
+   "start": 961.12,
+   "end": 964.17
   },
   {
    "idx": 218,
-   "section": "10. Morristown",
-   "text": "Hamblen County's health outcomes are in the bottom half of the state.",
-   "start": 1124.048,
-   "end": 1128.014
+   "section": "The Tax Mistake",
+   "text": "What the income limits are in each one.",
+   "start": 964.29,
+   "end": 966.294
   },
   {
    "idx": 219,
-   "section": "10. Morristown",
-   "text": "The area has above-average rates of chronic disease.",
-   "start": 1128.134,
-   "end": 1131.363
+   "section": "The Tax Mistake",
+   "text": "How to actually apply.",
+   "start": 966.414,
+   "end": 967.835
   },
   {
    "idx": 220,
-   "section": "10. Morristown",
-   "text": "And the social fabric can be hard to break into.",
-   "start": 1131.483,
-   "end": 1134.232
+   "section": "The Tax Mistake",
+   "text": "Twenty-seven dollars at tennesseebound dot it dot com.",
+   "start": 967.955,
+   "end": 971.579
   },
   {
    "idx": 221,
-   "section": "10. Morristown",
-   "text": "Tennessee's smaller towns, especially in the east, have tight-knit communities that go back generations.",
-   "start": 1134.352,
-   "end": 1141.052
+   "section": "The Tax Mistake",
+   "text": "If you are comparing counties \u2014 and you absolutely should be comparing counties before you compare houses \u2014 it condenses about forty hours of research into something you can read in an afternoon.",
+   "start": 971.699,
+   "end": 984.123
   },
   {
    "idx": 222,
-   "section": "10. Morristown",
-   "text": "If you didn't grow up there, you're an outsider.",
-   "start": 1141.172,
-   "end": 1143.702
+   "section": "The Window",
+   "text": "Now I want to bring something up that nobody else is talking about and it ties everything together.",
+   "start": 984.573,
+   "end": 990.595
   },
   {
    "idx": 223,
-   "section": "10. Morristown",
-   "text": "That's not hostility \u2014 it's just the reality of a place where most people have known each other since elementary school.",
-   "start": 1143.822,
-   "end": 1150.842
+   "section": "The Window",
+   "text": "Right now, today, more than half of all homes listed for sale in Tennessee have had at least one price reduction.",
+   "start": 990.895,
+   "end": 998.274
   },
   {
    "idx": 224,
-   "section": "10. Morristown",
-   "text": "For a retiree moving from out of state with no existing connections, that social wall can be deeply isolating.",
-   "start": 1150.962,
-   "end": 1158.237
+   "section": "The Window",
+   "text": "Fifty-three point six percent.",
+   "start": 998.394,
+   "end": 1000.081
   },
   {
    "idx": 225,
-   "section": "10. Morristown",
-   "text": "One transplant in Cookeville posted that she'd lived there nearly five years and still had no real friends.",
-   "start": 1158.357,
-   "end": 1165.0
+   "section": "The Window",
+   "text": "There are nearly twelve thousand price-reduced listings across the state.",
+   "start": 1000.201,
+   "end": 1004.077
   },
   {
    "idx": 226,
-   "section": "10. Morristown",
-   "text": "That's not an exaggeration.",
-   "start": 1165.12,
-   "end": 1166.774
+   "section": "The Window",
+   "text": "In Nashville, more than a third of all listings are sitting with price cuts and the median time on market has stretched to sixty-seven days.",
+   "start": 1004.197,
+   "end": 1012.683
   },
   {
    "idx": 227,
-   "section": "10. Morristown",
-   "text": "That's a pattern.",
-   "start": 1166.894,
-   "end": 1167.899
+   "section": "The Window",
+   "text": "What that means is you are living in a rare moment where two opposing forces overlap.",
+   "start": 1012.983,
+   "end": 1018.262
   },
   {
    "idx": 228,
-   "section": "10. Morristown",
-   "text": "And isolation for a retiree living alone isn't just lonely \u2014 it's a health risk that the research is very clear about.",
-   "start": 1168.019,
-   "end": 1176.012
+   "section": "The Window",
+   "text": "On one side, you have forty-two thousand net domestic migrants pouring into the state every year \u2014 a force that pushes prices up long-term.",
+   "start": 1018.382,
+   "end": 1027.538
   },
   {
    "idx": 229,
-   "section": "10. Morristown",
-   "text": "That outsider dynamic is real across much of rural Tennessee, and it's the one problem that doesn't show up on any spreadsheet or ranking.",
-   "start": 1176.312,
-   "end": 1185.141
+   "section": "The Window",
+   "text": "On the other side, you have sellers who overshot on their listing prices, inventory that has built up, and buyers who have more negotiating room than they have had in years.",
+   "start": 1027.658,
+   "end": 1038.714
   },
   {
    "idx": 230,
-   "section": "10. Morristown",
-   "text": "You can research taxes, healthcare, weather, crime \u2014 all of it.",
-   "start": 1185.261,
-   "end": 1188.828
+   "section": "The Window",
+   "text": "Those two forces cannot coexist forever.",
+   "start": 1039.014,
+   "end": 1041.647
   },
   {
    "idx": 231,
-   "section": "10. Morristown",
-   "text": "But whether you'll feel like you belong somewhere?",
-   "start": 1188.948,
-   "end": 1191.116
+   "section": "The Window",
+   "text": "The migration eats the inventory.",
+   "start": 1041.767,
+   "end": 1043.918
   },
   {
    "idx": 232,
-   "section": "10. Morristown",
-   "text": "That takes a different kind of homework.",
-   "start": 1191.236,
-   "end": 1193.157
+   "section": "The Window",
+   "text": "The price cuts disappear.",
+   "start": 1044.038,
+   "end": 1045.521
   },
   {
    "idx": 233,
-   "section": "10. Morristown",
-   "text": "And it's one of the reasons the Landing Ledger includes a ninety-day integration sequence \u2014 specific steps for the first three months after your move to build connections before isolation sets in.",
-   "start": 1193.277,
-   "end": 1205.955
+   "section": "The Window",
+   "text": "And then you are back to multiple offers and waived inspections and all the insanity that Nashville went through between twenty twenty and twenty twenty-two.",
+   "start": 1045.641,
+   "end": 1054.745
   },
   {
    "idx": 234,
-   "section": "10. Morristown",
-   "text": "That's at tennesseebound.it.com as well.",
-   "start": 1206.075,
-   "end": 1208.433
+   "section": "The Window",
+   "text": "That cycle will repeat in the smaller markets.",
+   "start": 1054.865,
+   "end": 1057.395
   },
   {
    "idx": 235,
-   "section": "Close / CTA",
-   "text": "Alright.",
-   "start": 1208.883,
-   "end": 1209.579
+   "section": "The Window",
+   "text": "It just has not started yet in most of them.",
+   "start": 1057.515,
+   "end": 1060.199
   },
   {
    "idx": 236,
-   "section": "Close / CTA",
-   "text": "Ten towns.",
-   "start": 1209.699,
-   "end": 1210.559
+   "section": "The Window",
+   "text": "I want to tell you something that a subscriber wrote to me last month that stuck with me.",
+   "start": 1060.499,
+   "end": 1065.499
   },
   {
    "idx": 237,
-   "section": "Close / CTA",
-   "text": "Ten different problems.",
-   "start": 1210.679,
-   "end": 1212.0
+   "section": "The Window",
+   "text": "She said she had been watching Tennessee videos for two years.",
+   "start": 1065.619,
+   "end": 1068.975
   },
   {
    "idx": 238,
-   "section": "Close / CTA",
-   "text": "And if you've been paying attention, you'll notice something.",
-   "start": 1212.12,
-   "end": 1215.149
+   "section": "The Window",
+   "text": "Two years.",
+   "start": 1069.095,
+   "end": 1069.875
   },
   {
    "idx": 239,
-   "section": "Close / CTA",
-   "text": "Not a single one of these problems is about whether Tennessee is a good state to retire in.",
-   "start": 1215.269,
-   "end": 1221.007
+   "section": "The Window",
+   "text": "She finally flew out, toured three towns, and found a home she loved in one of the areas I had covered.",
+   "start": 1069.995,
+   "end": 1076.341
   },
   {
    "idx": 240,
-   "section": "Close / CTA",
-   "text": "It is.",
-   "start": 1221.127,
-   "end": 1221.842
+   "section": "The Window",
+   "text": "When she went to make an offer, the seller told her they had already received two others \u2014 both from out-of-state buyers.",
+   "start": 1076.461,
+   "end": 1083.678
   },
   {
    "idx": 241,
-   "section": "Close / CTA",
-   "text": "For the right person, in the right county, Tennessee is one of the best deals in the country.",
-   "start": 1221.962,
-   "end": 1227.327
+   "section": "The Window",
+   "text": "She had to bid fifteen thousand over asking.",
+   "start": 1083.798,
+   "end": 1086.388
   },
   {
    "idx": 242,
-   "section": "Close / CTA",
-   "text": "No income tax on retirement income.",
-   "start": 1227.447,
-   "end": 1229.718
+   "section": "The Window",
+   "text": "The home she had been watching for two years \u2014 the one she could have bought at list price eighteen months earlier \u2014 cost her fifteen thousand dollars more because she waited.",
+   "start": 1086.508,
+   "end": 1096.341
   },
   {
    "idx": 243,
-   "section": "Close / CTA",
-   "text": "Property taxes that are among the lowest in the nation.",
-   "start": 1229.838,
-   "end": 1232.851
+   "section": "The Window",
+   "text": "Fifteen thousand dollars is real money on a two-hundred-thousand-dollar house.",
+   "start": 1096.641,
+   "end": 1102.035
   },
   {
    "idx": 244,
-   "section": "Close / CTA",
-   "text": "Four seasons.",
-   "start": 1232.971,
-   "end": 1233.966
+   "section": "The Window",
+   "text": "That is a year of property taxes.",
+   "start": 1102.155,
+   "end": 1104.068
   },
   {
    "idx": 245,
-   "section": "Close / CTA",
-   "text": "Gorgeous scenery from one end of the state to the other.",
-   "start": 1234.086,
-   "end": 1237.231
+   "section": "The Window",
+   "text": "That is six months of living expenses in a low-cost Tennessee town.",
+   "start": 1104.188,
+   "end": 1108.565
   },
   {
    "idx": 246,
-   "section": "Close / CTA",
-   "text": "The issue is never the state.",
-   "start": 1237.531,
-   "end": 1239.265
+   "section": "The Window",
+   "text": "And she is not the exception.",
+   "start": 1108.685,
+   "end": 1110.259
   },
   {
    "idx": 247,
-   "section": "Close / CTA",
-   "text": "It's always the specific place within the state.",
-   "start": 1239.385,
-   "end": 1241.838
+   "section": "The Window",
+   "text": "She is the pattern.",
+   "start": 1110.379,
+   "end": 1111.48
   },
   {
    "idx": 248,
-   "section": "Close / CTA",
-   "text": "And the gap between getting it right and getting it wrong is not small.",
-   "start": 1241.958,
-   "end": 1245.825
+   "section": "The Window",
+   "text": "So when I say the window is closing, I am not being dramatic for a thumbnail.",
+   "start": 1111.78,
+   "end": 1116.612
   },
   {
    "idx": 249,
-   "section": "Close / CTA",
-   "text": "It's the difference between a retirement that works and one that slowly falls apart \u2014 not because you made a bad decision, but because you made a decision based on incomplete information.",
-   "start": 1245.945,
-   "end": 1258.031
+   "section": "The Window",
+   "text": "I am telling you that the specific combination of cheap prices, motivated sellers, and high inventory will not survive another two or three years of forty-two thousand people arriving annually.",
+   "start": 1116.732,
+   "end": 1129.833
   },
   {
    "idx": 250,
-   "section": "Close / CTA",
-   "text": "Every town on this list has retirees who are happy there.",
-   "start": 1258.331,
-   "end": 1261.921
+   "section": "The Math / Close",
+   "text": "Let me bottom-line this.",
+   "start": 1130.283,
+   "end": 1131.696
   },
   {
    "idx": 251,
-   "section": "Close / CTA",
-   "text": "And every town on this list has retirees who wish someone had told them what I just told you.",
-   "start": 1262.041,
-   "end": 1267.703
+   "section": "The Math / Close",
+   "text": "You can still buy a home in Tennessee for a hundred and thirty-five thousand dollars.",
+   "start": 1131.996,
+   "end": 1137.283
   },
   {
    "idx": 252,
-   "section": "Close / CTA",
-   "text": "The difference between those two groups, almost every single time, is the depth of research they did before they signed.",
-   "start": 1267.823,
-   "end": 1275.333
+   "section": "The Math / Close",
+   "text": "You can live in a state with no income tax.",
+   "start": 1137.403,
+   "end": 1139.884
   },
   {
    "idx": 253,
-   "section": "Close / CTA",
-   "text": "And look \u2014 I get it.",
-   "start": 1275.633,
-   "end": 1276.703
+   "section": "The Math / Close",
+   "text": "You can pay property taxes that are a fraction of what coastal states charge.",
+   "start": 1140.004,
+   "end": 1144.774
   },
   {
    "idx": 254,
-   "section": "Close / CTA",
-   "text": "When you visit a place on vacation and it feels right, the temptation is to move fast.",
-   "start": 1276.823,
-   "end": 1282.119
+   "section": "The Math / Close",
+   "text": "And your Social Security check \u2014 the one that barely covers rent where you are right now \u2014 can actually function as a retirement income here.",
+   "start": 1144.894,
+   "end": 1153.497
   },
   {
    "idx": 255,
-   "section": "Close / CTA",
-   "text": "Lock in the house.",
-   "start": 1282.239,
-   "end": 1283.282
+   "section": "The Math / Close",
+   "text": "That is real.",
+   "start": 1153.797,
+   "end": 1154.702
   },
   {
    "idx": 256,
-   "section": "Close / CTA",
-   "text": "Get ahead of rising prices.",
-   "start": 1283.402,
-   "end": 1285.201
+   "section": "The Math / Close",
+   "text": "That is not a gimmick.",
+   "start": 1154.822,
+   "end": 1156.062
   },
   {
    "idx": 257,
-   "section": "Close / CTA",
-   "text": "But the things that make a vacation spot feel right are not the things that make a retirement work.",
-   "start": 1285.321,
-   "end": 1291.158
+   "section": "The Math / Close",
+   "text": "It is math.",
+   "start": 1156.182,
+   "end": 1157.025
   },
   {
    "idx": 258,
-   "section": "Close / CTA",
-   "text": "A vacation is a week.",
-   "start": 1291.278,
-   "end": 1292.787
+   "section": "The Math / Close",
+   "text": "And let me put that math in perspective one more way because I think this is the number that actually convinces people.",
+   "start": 1157.325,
+   "end": 1164.34
   },
   {
    "idx": 259,
-   "section": "Close / CTA",
-   "text": "Retirement is twenty years.",
-   "start": 1292.907,
-   "end": 1294.642
+   "section": "The Math / Close",
+   "text": "If you sell a home in California for six hundred thousand dollars \u2014 which is below the state median there \u2014 and you buy a home in Dyersburg for a hundred and fifty thousand, you pocket four hundred and fifty thousand in equity.",
+   "start": 1164.46,
+   "end": 1179.204
   },
   {
    "idx": 260,
-   "section": "Close / CTA",
-   "text": "The sales tax doesn't matter on vacation.",
-   "start": 1294.762,
-   "end": 1297.247
+   "section": "The Math / Close",
+   "text": "Put that in a basic high-yield savings account at four percent and you are earning eighteen thousand dollars a year in interest alone.",
+   "start": 1179.324,
+   "end": 1187.362
   },
   {
    "idx": 261,
-   "section": "Close / CTA",
-   "text": "The hospital doesn't matter on vacation.",
-   "start": 1297.367,
-   "end": 1299.874
+   "section": "The Math / Close",
+   "text": "Add your Social Security on top of that.",
+   "start": 1187.482,
+   "end": 1190.032
   },
   {
    "idx": 262,
-   "section": "Close / CTA",
-   "text": "The social fabric doesn't matter on vacation.",
-   "start": 1299.994,
-   "end": 1302.855
+   "section": "The Math / Close",
+   "text": "You are now making close to forty-five thousand a year in a town where the median household income is about thirty-five thousand.",
+   "start": 1190.152,
+   "end": 1199.02
   },
   {
    "idx": 263,
-   "section": "Close / CTA",
-   "text": "All three of those matter every single day when you live there.",
-   "start": 1302.975,
-   "end": 1306.403
+   "section": "The Math / Close",
+   "text": "You go from barely scraping by in California to being above the local median income in Tennessee without working a single day.",
+   "start": 1199.14,
+   "end": 1207.722
   },
   {
    "idx": 264,
-   "section": "Close / CTA",
-   "text": "If this video filled in a gap you didn't know existed, hit the like button.",
-   "start": 1306.703,
-   "end": 1311.19
+   "section": "The Math / Close",
+   "text": "That is not a lifestyle downgrade.",
+   "start": 1208.022,
+   "end": 1210.03
   },
   {
    "idx": 265,
-   "section": "Close / CTA",
-   "text": "It takes one second, and it helps this reach someone who's about to sign a contract on a house in one of these towns without knowing what they're walking into.",
-   "start": 1311.31,
-   "end": 1320.399
+   "section": "The Math / Close",
+   "text": "That is a lifestyle inversion.",
+   "start": 1210.15,
+   "end": 1211.866
   },
   {
    "idx": 266,
-   "section": "Close / CTA",
-   "text": "Subscribe if you want the rest of the series.",
-   "start": 1320.699,
-   "end": 1323.289
+   "section": "The Math / Close",
+   "text": "But math changes.",
+   "start": 1212.166,
+   "end": 1213.354
   },
   {
    "idx": 267,
-   "section": "Close / CTA",
-   "text": "We cover individual counties, the tax freeze system, the healthcare situation, and the full six-variable scorecard you can run yourself before you pick a county.",
-   "start": 1323.409,
-   "end": 1334.067
+   "section": "The Math / Close",
+   "text": "And it is changing in one direction.",
+   "start": 1213.474,
+   "end": 1215.431
   },
   {
    "idx": 268,
-   "section": "Close / CTA",
-   "text": "All of it is free on this channel, and we put out new research regularly.",
-   "start": 1334.187,
-   "end": 1338.391
+   "section": "The Math / Close",
+   "text": "The people who are going to come out ahead are not the ones who researched the longest.",
+   "start": 1215.731,
+   "end": 1220.408
   },
   {
    "idx": 269,
-   "section": "Close / CTA",
-   "text": "And if you want the complete framework in one place \u2014 the freeze maps, the county-by-county scorecards, the worked budget examples, the stress tests, and the ninety-day landing plan for your first three months after you move \u2014 all three volumes of the Tennessee Bound guide are at tennesseebound.it.com.",
-   "start": 1338.691,
-   "end": 1358.121
+   "section": "The Math / Close",
+   "text": "They are the ones who did the right research and then moved.",
+   "start": 1220.528,
+   "end": 1223.7
   },
   {
    "idx": 270,
-   "section": "Close / CTA",
-   "text": "The Tax Ledger covers the money side.",
-   "start": 1358.241,
-   "end": 1360.502
+   "section": "The Math / Close",
+   "text": "If you want the shortcut for that research \u2014 county tax data, side-by-side town comparisons, and a step-by-step checklist for actually making the move \u2014 I put everything into three guides at tennesseebound dot it dot com.",
+   "start": 1223.82,
+   "end": 1238.777
   },
   {
    "idx": 271,
-   "section": "Close / CTA",
-   "text": "The Town Ledger covers the county-by-county breakdown.",
-   "start": 1360.622,
-   "end": 1364.071
+   "section": "The Math / Close",
+   "text": "The Tax Ledger covers taxes for twenty-seven dollars.",
+   "start": 1238.897,
+   "end": 1242.335
   },
   {
    "idx": 272,
-   "section": "Close / CTA",
-   "text": "And the Landing Ledger covers everything that happens after you get the keys.",
-   "start": 1364.191,
-   "end": 1368.612
+   "section": "The Math / Close",
+   "text": "The Town Ledger breaks down over thirty towns side by side for forty-seven.",
+   "start": 1242.455,
+   "end": 1247.566
   },
   {
    "idx": 273,
-   "section": "Close / CTA",
-   "text": "The link is in the description below this video.",
-   "start": 1368.732,
-   "end": 1371.52
+   "section": "The Math / Close",
+   "text": "And the Landing Ledger bundles all of it with a full moving checklist for ninety-seven.",
+   "start": 1247.686,
+   "end": 1252.519
   },
   {
    "idx": 274,
-   "section": "Close / CTA",
-   "text": "We'll see you in the next one.",
-   "start": 1371.82,
-   "end": 1373.351
+   "section": "The Math / Close",
+   "text": "They exist because I got tired of answering the same questions in the comments that could be solved with the right data in one place.",
+   "start": 1252.639,
+   "end": 1260.569
+  },
+  {
+   "idx": 275,
+   "section": "CTA Final",
+   "text": "Now before you close this video I need you to do two things.",
+   "start": 1261.019,
+   "end": 1264.637
+  },
+  {
+   "idx": 276,
+   "section": "CTA Final",
+   "text": "First, drop a comment and tell me what state you are sitting in right now and what your biggest hesitation is about Tennessee.",
+   "start": 1264.757,
+   "end": 1272.154
+  },
+  {
+   "idx": 277,
+   "section": "CTA Final",
+   "text": "I read every single comment and some of the best videos on this channel have come directly from those conversations.",
+   "start": 1272.274,
+   "end": 1279.189
+  },
+  {
+   "idx": 278,
+   "section": "CTA Final",
+   "text": "Second \u2014 if you have not subscribed yet, do it now.",
+   "start": 1279.489,
+   "end": 1282.295
+  },
+  {
+   "idx": 279,
+   "section": "CTA Final",
+   "text": "Next week I am releasing a breakdown of the five Tennessee counties with the absolute lowest total cost of retirement.",
+   "start": 1282.415,
+   "end": 1290.238
+  },
+  {
+   "idx": 280,
+   "section": "CTA Final",
+   "text": "Two of them are going to surprise you because they almost never get mentioned on other channels.",
+   "start": 1290.358,
+   "end": 1296.006
+  },
+  {
+   "idx": 281,
+   "section": "CTA Final",
+   "text": "If you are serious about this move, you do not want to miss that one.",
+   "start": 1296.126,
+   "end": 1300.111
+  },
+  {
+   "idx": 282,
+   "section": "CTA Final",
+   "text": "I will see you in that video.",
+   "start": 1300.411,
+   "end": 1301.903
   }
  ]
 }
