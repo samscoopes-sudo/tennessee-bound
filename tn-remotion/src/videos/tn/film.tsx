@@ -29,7 +29,7 @@ const REG: Record<string, (s: Scene) => React.ReactNode> = {
   FOOTAGE: (s) => <Photo slot={s.src} cap={s.cap} hi={s.hi} sub={s.sub} zoom={s.zoom} pan={s.pan} />,
   KINETIC: (s) => <Kinetic text={s.text} accent={s.accent} eye={s.eye} hi={s.hi} />,
   STAT: (s) => <BigStat prefix={s.prefix} value={s.value} decimals={s.decimals} suffix={s.suffix} label={s.label} sub={s.sub} color={s.color} />,
-  BARS: (s) => <BarCompare title={s.title} unit={s.unit} bars={s.bars} />,
+  BARS: (s) => <BarCompare title={s.title} prefix={s.prefix} unit={s.unit} bars={s.bars} />,
   RATIO: (s) => <Ratio title={s.title} left={s.left} right={s.right} />,
   MAP: (s) => <TNMap title={s.title} highlight={s.highlight} highlightColor={s.highlightColor} pins={s.pins} route={s.route} note={s.note} />,
   MAP3D: (s) => <Map3D title={s.title} highlight={s.highlight} highlightColor={s.highlightColor} pins={s.pins} note={s.note} />,

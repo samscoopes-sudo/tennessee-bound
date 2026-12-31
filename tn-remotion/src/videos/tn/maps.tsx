@@ -135,4 +135,6 @@ export const COUNTY_OF: Record<string, string> = {
   Clarksville: "Montgomery", Linden: "Perry", Nashville: "Davidson", Erwin: "Unicoi",
   Cookeville: "Putnam", Crossville: "Cumberland", Morristown: "Hamblen",
   Knoxville: "Knox", Chattanooga: "Hamilton", Waverly: "Humphreys",
+  Dyersburg: "Dyer", Cleveland: "Bradley", McMinnville: "Warren",
+  Copperhill: "Polk", Turtletown: "Polk", Benton: "Polk",
 };

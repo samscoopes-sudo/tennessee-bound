@@ -30,9 +30,9 @@ export const BigStat: React.FC<{
 };
 
 export const BarCompare: React.FC<{
-  title?: string; unit?: string; bars: { label: string; value: number; color?: string }[];
+  title?: string; prefix?: string; unit?: string; bars: { label: string; value: number; color?: string }[];
   valueFmt?: (n: number) => string;
-}> = ({ title, unit = "", bars, valueFmt }) => {
+}> = ({ title, prefix = "", unit = "", bars, valueFmt }) => {
   const frame = useCurrentFrame();
   const max = Math.max(...bars.map((b) => b.value)) * 1.08;
   const fmtv = valueFmt ?? ((n: number) => fmt(n));
@@ -49,7 +49,7 @@ export const BarCompare: React.FC<{
             <div key={i}>
               <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline", marginBottom: 8 }}>
                 <span style={{ fontFamily: FONT_COND, fontSize: 38, letterSpacing: 1, color: C.ink, textTransform: "uppercase" }}>{b.label}</span>
-                <span style={{ fontFamily: FONT_COND, fontWeight: 700, fontSize: 48, color: col }}>{fmtv(shownVal)}{unit}</span>
+                <span style={{ fontFamily: FONT_COND, fontWeight: 700, fontSize: 48, color: col }}>{prefix}{fmtv(shownVal)}{unit}</span>
               </div>
               <div style={{ height: 40, background: "#E3DED3", border: "1px solid #CFC7B6", overflow: "hidden" }}>
                 <div style={{ width: `${grow * 100}%`, height: "100%", background: col }} />
