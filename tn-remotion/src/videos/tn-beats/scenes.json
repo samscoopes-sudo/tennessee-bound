@@ -9,17 +9,19 @@
     {
       "type": "TITLE",
       "id": "s000",
-      "durF": 149,
+      "durF": 104,
       "_sec": "intro",
       "kicker": "TENNESSEE BOUND",
       "title": "Your Home Could Buy Two in Tennessee",
       "sub": "The math. The towns. The clock.",
-      "_t": 0
+      "_t": 0,
+      "vo_start_s": 0,
+      "vo_end_s": 3.467
     },
     {
       "type": "PHOTO",
       "id": "s001",
-      "durF": 202,
+      "durF": 141,
       "_sec": "intro",
       "src": "tn_suburb_inviting",
       "cap": "Tennessee",
@@ -27,23 +29,27 @@
       "zoom": 108,
       "pan": "slow_pan_right",
       "_vo": "I want to start this video with a question that is going to bother you.",
-      "_t": 4.967
+      "_t": 4.967,
+      "vo_start_s": 3.467,
+      "vo_end_s": 8.167
     },
     {
       "type": "KINETIC",
       "id": "s002",
-      "durF": 274,
+      "durF": 191,
       "_sec": "intro",
       "text": "What if your home could buy you two homes in Tennessee?",
       "accent": "#C0282D",
       "eye": "THE QUESTION",
       "_vo": "What if I told you that the home you are sitting in right now could buy you two homes in Tennessee?",
-      "_t": 11.7
+      "_t": 11.7,
+      "vo_start_s": 8.167,
+      "vo_end_s": 14.533
     },
     {
       "type": "MGFX",
       "id": "s003",
-      "durF": 202,
+      "durF": 141,
       "_sec": "intro",
       "motif": "house_split",
       "title": "One Home → Two Homes",
@@ -55,47 +61,55 @@
         "leftover": true
       },
       "_vo": "Not two shacks. Two real, livable, move-in-ready homes. In different towns. With money left over.",
-      "_t": 20.833
+      "_t": 20.833,
+      "vo_start_s": 14.533,
+      "vo_end_s": 19.233
     },
     {
       "type": "PHOTO",
       "id": "s004",
-      "durF": 118,
+      "durF": 82,
       "_sec": "intro",
       "src": "tn_porch_swing",
       "cap": "Move-in ready",
       "zoom": 106,
       "pan": "push_in",
       "_vo": "Not two shacks. Two real, livable, move-in-ready homes.",
-      "_t": 27.567
+      "_t": 27.567,
+      "vo_start_s": 19.233,
+      "vo_end_s": 21.967
     },
     {
       "type": "PHOTO",
       "id": "s005",
-      "durF": 105,
+      "durF": 73,
       "_sec": "intro",
       "src": "tn_mailbox_row",
       "cap": "A second home — different town",
       "zoom": 110,
       "pan": "slow_pan_left",
       "_vo": "In different towns. With money left over.",
-      "_t": 31.5
+      "_t": 31.5,
+      "vo_start_s": 21.967,
+      "vo_end_s": 24.4
     },
     {
       "type": "KINETIC",
       "id": "s006",
-      "durF": 238,
+      "durF": 166,
       "_sec": "intro",
       "text": "The numbers are about to make you angry.",
       "accent": "#C0282D",
       "eye": "STAY WITH ME",
       "_vo": "That sounds ridiculous. I know. But stay with me because the numbers are about to make you angry.",
-      "_t": 35
+      "_t": 35,
+      "vo_start_s": 24.4,
+      "vo_end_s": 29.933
     },
     {
       "type": "STAT",
       "id": "s007",
-      "durF": 202,
+      "durF": 141,
       "_sec": "intro",
       "prefix": "$",
       "value": 334000,
@@ -104,12 +118,14 @@
       "sub": "Statewide median",
       "color": "#C0282D",
       "_vo": "The typical home value in Tennessee right now is three hundred and thirty-four thousand dollars.",
-      "_t": 42.933
+      "_t": 42.933,
+      "vo_start_s": 29.933,
+      "vo_end_s": 34.633
     },
     {
       "type": "BARS",
       "id": "s008",
-      "durF": 213,
+      "durF": 149,
       "_sec": "intro",
       "title": "Tennessee vs. National Average",
       "unit": "",
@@ -127,24 +143,28 @@
       ],
       "_vo": "The national average is three hundred and sixty-eight thousand. So Tennessee is already cheaper than average.",
       "_t": 49.667,
-      "prefix": "$"
+      "prefix": "$",
+      "vo_start_s": 34.633,
+      "vo_end_s": 39.6
     },
     {
       "type": "PHOTO",
       "id": "s009",
-      "durF": 105,
+      "durF": 73,
       "_sec": "intro",
       "src": "tennessee_welcome",
       "cap": "Welcome to Tennessee",
       "zoom": 104,
       "pan": "slow_pan_right",
       "_vo": "But that statewide number hides something wild.",
-      "_t": 56.767
+      "_t": 56.767,
+      "vo_start_s": 39.6,
+      "vo_end_s": 42.033
     },
     {
       "type": "MAP3D",
       "id": "s010",
-      "durF": 149,
+      "durF": 104,
       "_sec": "intro",
       "title": "Tennessee Housing Markets",
       "highlight": [
@@ -171,23 +191,27 @@
       ],
       "note": "Dozens of distinct markets",
       "_vo": "Because Tennessee is not one housing market. It is dozens.",
-      "_t": 60.267
+      "_t": 60.267,
+      "vo_start_s": 42.033,
+      "vo_end_s": 45.5
     },
     {
       "type": "KINETIC",
       "id": "s011",
-      "durF": 285,
+      "durF": 199,
       "_sec": "intro",
       "text": "People literally do not believe the listings are real.",
       "accent": "#C0282D",
       "eye": "FROM CALIFORNIA & NEW JERSEY",
       "_vo": "And some of them are so cheap that people from California and New Jersey literally do not believe the listings are real.",
-      "_t": 65.233
+      "_t": 65.233,
+      "vo_start_s": 45.5,
+      "vo_end_s": 52.133
     },
     {
       "type": "MGFX",
       "id": "s012",
-      "durF": 213,
+      "durF": 149,
       "_sec": "intro",
       "motif": "comments",
       "title": "The Comments",
@@ -202,23 +226,27 @@
         ]
       },
       "_vo": "I have seen the comments. I have read the emails. People think there is a catch.",
-      "_t": 74.733
+      "_t": 74.733,
+      "vo_start_s": 52.133,
+      "vo_end_s": 57.1
     },
     {
       "type": "KINETIC",
       "id": "s013",
-      "durF": 177,
+      "durF": 124,
       "_sec": "intro",
       "text": "There is not a catch. There is a clock.",
       "accent": "#C0282D",
       "hi": "a clock",
       "_vo": "There is not a catch. There is a clock. And it is ticking.",
-      "_t": 81.833
+      "_t": 81.833,
+      "vo_start_s": 57.1,
+      "vo_end_s": 61.233
     },
     {
       "type": "MGFX",
       "id": "s014",
-      "durF": 249,
+      "durF": 174,
       "_sec": "intro",
       "motif": "clock",
       "title": "The Clock Is Ticking",
@@ -227,24 +255,28 @@
         "type": "countdown"
       },
       "_vo": "Here is why that clock matters and why I made this video right now instead of waiting another month.",
-      "_t": 87.733
+      "_t": 87.733,
+      "vo_start_s": 61.233,
+      "vo_end_s": 67.033
     },
     {
       "type": "PHOTO",
       "id": "s015",
-      "durF": 95,
+      "durF": 66,
       "_sec": "intro",
       "src": "rock_city_barn",
       "cap": "Small-town Tennessee",
       "zoom": 108,
       "pan": "pull_out",
       "_vo": "Here is why that clock matters.",
-      "_t": 96.033
+      "_t": 96.033,
+      "vo_start_s": 67.033,
+      "vo_end_s": 69.233
     },
     {
       "type": "ARTICLE",
       "id": "s016",
-      "durF": 149,
+      "durF": 134,
       "_sec": "forecast",
       "motif": "newspaper_headline",
       "data": {
@@ -254,12 +286,14 @@
         "date": "2027"
       },
       "_vo": "Realtor dot com just released their twenty twenty-seven housing forecast.",
-      "_t": 99.2
+      "_t": 99.2,
+      "vo_start_s": 69.233,
+      "vo_end_s": 73.7
     },
     {
       "type": "STAT",
       "id": "s017",
-      "durF": 177,
+      "durF": 144,
       "_sec": "forecast",
       "prefix": "+",
       "value": 2.4,
@@ -269,12 +303,14 @@
       "sub": "2027 Projection",
       "color": "#C0282D",
       "_vo": "Nashville's metro area is projected to see prices rise two point four percent.",
-      "_t": 104.167
+      "_t": 104.167,
+      "vo_start_s": 73.7,
+      "vo_end_s": 78.5
     },
     {
       "type": "BARS",
       "id": "s018",
-      "durF": 285,
+      "durF": 231,
       "_sec": "forecast",
       "title": "Projected Price Growth — 2027",
       "unit": "%",
@@ -291,12 +327,14 @@
         }
       ],
       "_vo": "That does not sound scary until you realize that is roughly double what the rest of the country is expected to do.",
-      "_t": 110.067
+      "_t": 110.067,
+      "vo_start_s": 78.5,
+      "vo_end_s": 86.2
     },
     {
       "type": "MAP3D",
       "id": "s019",
-      "durF": 154,
+      "durF": 125,
       "_sec": "forecast",
       "title": "Tennessee's Hot Markets",
       "highlight": [
@@ -321,12 +359,14 @@
       ],
       "note": "All outpacing national average",
       "_vo": "And Nashville is not even the fastest-growing market in the state.",
-      "_t": 119.567
+      "_t": 119.567,
+      "vo_start_s": 86.2,
+      "vo_end_s": 90.367
     },
     {
       "type": "TREND",
       "id": "s020",
-      "durF": 176,
+      "durF": 143,
       "_sec": "forecast",
       "eye": "CLIMBING",
       "title": "TN City Price Trends",
@@ -361,35 +401,41 @@
       "prefix": "Median Home",
       "note": "Nashville leading, Chattanooga and Knoxville following",
       "_vo": "Chattanooga is climbing faster. Knoxville is climbing faster.",
-      "_t": 124.7
+      "_t": 124.7,
+      "vo_start_s": 90.367,
+      "vo_end_s": 95.133
     },
     {
       "type": "PHOTO",
       "id": "s021",
-      "durF": 226,
+      "durF": 184,
       "_sec": "forecast",
       "src": "knoxville_skyline",
       "cap": "Chattanooga, Tennessee",
       "zoom": 106,
       "pan": "slow_pan_left",
       "_vo": "Even Memphis — a city most people write off — is forecast to outpace the national average.",
-      "_t": 130.567
+      "_t": 130.567,
+      "vo_start_s": 95.133,
+      "vo_end_s": 101.267
     },
     {
       "type": "KINETIC",
       "id": "s022",
-      "durF": 226,
+      "durF": 184,
       "_sec": "forecast",
       "text": "Already cheaper. About to get more expensive.",
       "accent": "#C0282D",
       "eye": "THE SQUEEZE",
       "_vo": "So the state that is already cheaper than where you live is about to get more expensive.",
-      "_t": 138.1
+      "_t": 138.1,
+      "vo_start_s": 101.267,
+      "vo_end_s": 107.4
     },
     {
       "type": "STAT",
       "id": "s023",
-      "durF": 334,
+      "durF": 271,
       "_sec": "forecast",
       "prefix": "$",
       "value": 480000,
@@ -398,12 +444,14 @@
       "sub": "Nashville metro — approaching $500K",
       "color": "#C0282D",
       "_vo": "Because when Nashville hits half a million dollars — and it is almost there, the median in Davidson County is pushing four hundred and eighty thousand",
-      "_t": 145.633
+      "_t": 145.633,
+      "vo_start_s": 107.4,
+      "vo_end_s": 116.433
     },
     {
       "type": "MAP3D",
       "id": "s024",
-      "durF": 274,
+      "durF": 223,
       "_sec": "forecast",
       "title": "The Radius Effect",
       "highlight": [
@@ -418,12 +466,14 @@
       ],
       "note": "Buyers drive 1hr → 90min → 2hrs out",
       "_vo": "buyers start driving an hour out. Then ninety minutes. Then two hours. And every small town in that radius gets repriced.",
-      "_t": 156.767
+      "_t": 156.767,
+      "vo_start_s": 116.433,
+      "vo_end_s": 123.867
     },
     {
       "type": "MGFX",
       "id": "s025",
-      "durF": 149,
+      "durF": 121,
       "_sec": "forecast",
       "motif": "ripple",
       "title": "Repricing Ripple",
@@ -438,12 +488,14 @@
         ]
       },
       "_vo": "And every small town in that radius gets repriced.",
-      "_t": 165.9
+      "_t": 165.9,
+      "vo_start_s": 123.867,
+      "vo_end_s": 127.9
     },
     {
       "type": "ARTICLE",
       "id": "s026",
-      "durF": 177,
+      "durF": 144,
       "_sec": "forecast",
       "motif": "source_citation",
       "data": {
@@ -452,47 +504,55 @@
         "date": "2024-2026"
       },
       "_vo": "That is not theory. That is what already happened around Austin. Around Boise.",
-      "_t": 170.867
+      "_t": 170.867,
+      "vo_start_s": 127.9,
+      "vo_end_s": 132.7
     },
     {
       "type": "PHOTO",
       "id": "s027",
-      "durF": 190,
+      "durF": 154,
       "_sec": "forecast",
       "src": "nashville_construction",
       "cap": "Nashville metro growth",
       "zoom": 108,
       "pan": "push_in",
       "_vo": "Around every midsize city that became a migration magnet in the last five years.",
-      "_t": 176.767
+      "_t": 176.767,
+      "vo_start_s": 132.7,
+      "vo_end_s": 137.833
     },
     {
       "type": "KINETIC",
       "id": "s028",
-      "durF": 141,
+      "durF": 115,
       "_sec": "forecast",
       "text": "Tennessee is next.",
       "accent": "#C0282D",
       "eye": "ALREADY HAPPENING",
       "_vo": "Tennessee is next. Some would say it is already happening.",
-      "_t": 183.1
+      "_t": 183.1,
+      "vo_start_s": 137.833,
+      "vo_end_s": 141.667
     },
     {
       "type": "PHOTO",
       "id": "s029",
-      "durF": 213,
+      "durF": 173,
       "_sec": "forecast",
       "src": "tn_growing_town",
       "cap": "Small-town Tennessee",
       "zoom": 104,
       "pan": "slow_pan_right",
       "_vo": "But it has not happened everywhere yet. And that is the whole point of this video.",
-      "_t": 187.8
+      "_t": 187.8,
+      "vo_start_s": 141.667,
+      "vo_end_s": 147.433
     },
     {
       "type": "MAP3D",
       "id": "s030",
-      "durF": 262,
+      "durF": 213,
       "_sec": "forecast",
       "title": "Where the Floor Is — Right Now",
       "highlight": [
@@ -518,24 +578,28 @@
       ],
       "note": "The cheapest real markets in the state",
       "_vo": "I am going to show you where the floor is right now — the cheapest real markets in this state",
-      "_t": 194.9
+      "_t": 194.9,
+      "vo_start_s": 147.433,
+      "vo_end_s": 154.533
     },
     {
       "type": "PHOTO",
       "id": "s031",
-      "durF": 216,
+      "durF": 175,
       "_sec": "forecast",
       "src": "nashville_skyline_park",
       "cap": "Real value. Real towns.",
       "zoom": 106,
       "pan": "pull_out",
       "_vo": "and I am going to explain what is underneath those prices so you can judge for yourself whether the value is real or whether you would be buying someone else's problem.",
-      "_t": 203.633
+      "_t": 203.633,
+      "vo_start_s": 154.533,
+      "vo_end_s": 160.367
     },
     {
       "type": "PHOTO",
       "id": "s032",
-      "durF": 177,
+      "durF": 143,
       "_sec": "forecast",
       "src": "nashville_aerial",
       "cap": "Real value. Real towns.",
@@ -543,23 +607,27 @@
       "pan": "push_in",
       "_vo": "and I am going to explain what is underneath those prices so you can judge for yourself whether the value is real or whether you would be buying someone else's problem.",
       "_split": "auto-split from s031",
-      "_t": 210.833
+      "_t": 210.833,
+      "vo_start_s": 160.367,
+      "vo_end_s": 165.133
     },
     {
       "type": "KINETIC",
       "id": "s033",
-      "durF": 238,
+      "durF": 209,
       "_sec": "three_forces",
       "text": "Three forces. One direction.",
       "accent": "#C0282D",
       "eye": "WHAT'S DRIVING THIS",
       "_vo": "Before I get into specific towns, you need to understand the force that is driving all of this.",
-      "_t": 216.733
+      "_t": 216.733,
+      "vo_start_s": 165.133,
+      "vo_end_s": 172.1
     },
     {
       "type": "MGFX",
       "id": "s034",
-      "durF": 249,
+      "durF": 204,
       "_sec": "three_forces",
       "motif": "three_arrows",
       "title": "Three Forces Converging",
@@ -573,23 +641,27 @@
         "direction": "Tennessee"
       },
       "_vo": "Because it is not just one thing. It is a collision of three things happening at the same time.",
-      "_t": 224.667
+      "_t": 224.667,
+      "vo_start_s": 172.1,
+      "vo_end_s": 178.9
     },
     {
       "type": "KINETIC",
       "id": "s035",
-      "durF": 95,
+      "durF": 78,
       "_sec": "three_forces",
       "text": "Force #1",
       "accent": "#C0282D",
       "eye": "MIGRATION PRESSURE",
       "_vo": "Number one.",
-      "_t": 232.967
+      "_t": 232.967,
+      "vo_start_s": 178.9,
+      "vo_end_s": 181.5
     },
     {
       "type": "STAT",
       "id": "s036",
-      "durF": 190,
+      "durF": 155,
       "_sec": "three_forces",
       "prefix": "+",
       "value": 63800,
@@ -598,12 +670,14 @@
       "sub": "2024–2025 — one year",
       "color": "#C0282D",
       "_vo": "Tennessee added sixty-three thousand eight hundred new residents between twenty twenty-four and twenty twenty-five.",
-      "_t": 236.133
+      "_t": 236.133,
+      "vo_start_s": 181.5,
+      "vo_end_s": 186.667
     },
     {
       "type": "TREND",
       "id": "s037",
-      "durF": 238,
+      "durF": 195,
       "_sec": "three_forces",
       "eye": "25 STRAIGHT YEARS",
       "title": "Tennessee Population Growth",
@@ -638,12 +712,14 @@
       "prefix": "Population",
       "note": "Every single year for 25 years",
       "_vo": "That is not a one-year blip. The state has gained population every single year for twenty-five straight years.",
-      "_t": 242.467
+      "_t": 242.467,
+      "vo_start_s": 186.667,
+      "vo_end_s": 193.167
     },
     {
       "type": "MGFX",
       "id": "s038",
-      "durF": 149,
+      "durF": 122,
       "_sec": "three_forces",
       "motif": "migration_arrows",
       "title": "Feeder States",
@@ -658,12 +734,14 @@
         "to": "Tennessee"
       },
       "_vo": "The biggest feeder states are California, Florida, and Texas",
-      "_t": 250.4
+      "_t": 250.4,
+      "vo_start_s": 193.167,
+      "vo_end_s": 197.233
     },
     {
       "type": "BARS",
       "id": "s039",
-      "durF": 176,
+      "durF": 144,
       "_sec": "three_forces",
       "title": "Starter Home Prices by State",
       "unit": "K",
@@ -691,12 +769,14 @@
       ],
       "_vo": "places where starter homes cost four hundred to six hundred thousand dollars.",
       "_t": 255.367,
-      "prefix": "$"
+      "prefix": "$",
+      "vo_start_s": 197.233,
+      "vo_end_s": 202.033
     },
     {
       "type": "INFOGRAPHIC",
       "id": "s040",
-      "durF": 357,
+      "durF": 292,
       "_sec": "three_forces",
       "motif": "purchasing_power",
       "title": "Purchasing Power Imbalance",
@@ -707,35 +787,41 @@
         "gap": "$400K surplus purchasing power"
       },
       "_vo": "Those buyers arrive in Tennessee with enormous purchasing power relative to the local market. A home that looks cheap to them looks normal to everyone already living here.",
-      "_t": 261.233
+      "_t": 261.233,
+      "vo_start_s": 202.033,
+      "vo_end_s": 211.767
     },
     {
       "type": "PHOTO",
       "id": "s041",
-      "durF": 118,
+      "durF": 97,
       "_sec": "three_forces",
       "src": "tn_for_sale_sign",
       "cap": "Sold over asking",
       "zoom": 110,
       "pan": "push_in",
       "_vo": "That imbalance pushes prices up. Every single year.",
-      "_t": 273.133
+      "_t": 273.133,
+      "vo_start_s": 211.767,
+      "vo_end_s": 215
     },
     {
       "type": "KINETIC",
       "id": "s042",
-      "durF": 95,
+      "durF": 78,
       "_sec": "three_forces",
       "text": "Force #2",
       "accent": "#2F6B4F",
       "eye": "TAX ADVANTAGE",
       "_vo": "Number two.",
-      "_t": 277.067
+      "_t": 277.067,
+      "vo_start_s": 215,
+      "vo_end_s": 217.6
     },
     {
       "type": "STAT",
       "id": "s043",
-      "durF": 149,
+      "durF": 122,
       "_sec": "three_forces",
       "prefix": "",
       "value": 0,
@@ -744,12 +830,14 @@
       "sub": "Tennessee — zero",
       "color": "#2F6B4F",
       "_vo": "Tennessee has no state income tax.",
-      "_t": 280.233
+      "_t": 280.233,
+      "vo_start_s": 217.6,
+      "vo_end_s": 221.667
     },
     {
       "type": "BARS",
       "id": "s044",
-      "durF": 223,
+      "durF": 183,
       "_sec": "three_forces",
       "title": "State Income Tax Comparison",
       "unit": "%",
@@ -776,56 +864,66 @@
         }
       ],
       "_vo": "For a retired couple living on Social Security plus a pension or a four-oh-one-k withdrawal, that is worth thousands of dollars a year compared to states like California, New York, or Illinois.",
-      "_t": 285.2
+      "_t": 285.2,
+      "vo_start_s": 221.667,
+      "vo_end_s": 227.767
     },
     {
       "type": "KINETIC",
       "id": "s045",
-      "durF": 183,
+      "durF": 150,
       "_sec": "three_forces",
       "text": "State Income Tax Comparison",
       "accent": "#C0282D",
       "_split": "auto-split from s043",
-      "_t": 292.633
+      "_t": 292.633,
+      "vo_start_s": 227.767,
+      "vo_end_s": 232.767
     },
     {
       "type": "KINETIC",
       "id": "s046",
-      "durF": 249,
+      "durF": 204,
       "_sec": "three_forces",
       "text": "The single biggest magnet pulling retirees to this state.",
       "accent": "#2F6B4F",
       "hi": "biggest magnet",
       "_vo": "That tax advantage is the single biggest magnet pulling retirees to this state and it is not going anywhere.",
-      "_t": 298.733
+      "_t": 298.733,
+      "vo_start_s": 232.767,
+      "vo_end_s": 239.567
     },
     {
       "type": "PHOTO",
       "id": "s047",
-      "durF": 118,
+      "durF": 97,
       "_sec": "three_forces",
       "src": "tn_retirees_porch",
       "cap": "Retirement in Tennessee",
       "zoom": 104,
       "pan": "slow_pan_right",
       "_vo": "That tax advantage is the single biggest magnet.",
-      "_t": 307.033
+      "_t": 307.033,
+      "vo_start_s": 239.567,
+      "vo_end_s": 242.8
     },
     {
       "type": "KINETIC",
       "id": "s048",
-      "durF": 95,
+      "durF": 78,
       "_sec": "three_forces",
       "text": "Force #3",
       "accent": "#C0282D",
       "eye": "SOCIAL SECURITY",
       "_vo": "Number three.",
-      "_t": 310.967
+      "_t": 310.967,
+      "vo_start_s": 242.8,
+      "vo_end_s": 245.4
     },
     {
       "type": "ARTICLE",
       "id": "s049",
-      "durF": 213,
+      "durF": 174,
       "_sec": "three_forces",
       "motif": "source_citation",
       "data": {
@@ -834,12 +932,14 @@
         "date": "2027 Projection"
       },
       "_vo": "The twenty twenty-seven Social Security cost of living adjustment is projected at three point six percent.",
-      "_t": 314.133
+      "_t": 314.133,
+      "vo_start_s": 245.4,
+      "vo_end_s": 251.2
     },
     {
       "type": "STAT",
       "id": "s050",
-      "durF": 177,
+      "durF": 145,
       "_sec": "three_forces",
       "prefix": "$",
       "value": 2170,
@@ -848,12 +948,14 @@
       "sub": "After 3.6% COLA — 2027",
       "color": "#C0282D",
       "_vo": "That pushes the average monthly benefit to roughly twenty-one hundred and seventy dollars.",
-      "_t": 321.233
+      "_t": 321.233,
+      "vo_start_s": 251.2,
+      "vo_end_s": 256.033
     },
     {
       "type": "MGFX",
       "id": "s051",
-      "durF": 149,
+      "durF": 122,
       "_sec": "three_forces",
       "motif": "money_stack",
       "title": "$2,170/mo in Coastal America",
@@ -864,12 +966,14 @@
         "location": "coastal"
       },
       "_vo": "In most of coastal America, that covers rent. Maybe.",
-      "_t": 327.133
+      "_t": 327.133,
+      "vo_start_s": 256.033,
+      "vo_end_s": 260.1
     },
     {
       "type": "INFOGRAPHIC",
       "id": "s052",
-      "durF": 226,
+      "durF": 185,
       "_sec": "three_forces",
       "motif": "budget_breakdown",
       "title": "$2,170/mo in Tennessee",
@@ -903,23 +1007,27 @@
         ]
       },
       "_vo": "In parts of Tennessee, that same check covers a mortgage payment, property taxes, homeowners insurance, and groceries.",
-      "_t": 332.1
+      "_t": 332.1,
+      "vo_start_s": 260.1,
+      "vo_end_s": 266.267
     },
     {
       "type": "KINETIC",
       "id": "s053",
-      "durF": 298,
+      "durF": 244,
       "_sec": "three_forces",
       "text": "Change your zip code — change your income.",
       "accent": "#C0282D",
       "hi": "change your income",
       "_vo": "When a government check that used to feel inadequate suddenly becomes a livable income just by changing your zip code — people move.",
-      "_t": 339.633
+      "_t": 339.633,
+      "vo_start_s": 266.267,
+      "vo_end_s": 274.4
     },
     {
       "type": "MGFX",
       "id": "s054",
-      "durF": 334,
+      "durF": 273,
       "_sec": "three_forces",
       "motif": "three_arrows_converge",
       "title": "All Three → Tennessee",
@@ -933,35 +1041,41 @@
         "label": "Accelerating"
       },
       "_vo": "Those three forces — migration pressure, tax advantage, and rising Social Security — are all pushing in the same direction. Toward Tennessee. And they are accelerating.",
-      "_t": 349.567
+      "_t": 349.567,
+      "vo_start_s": 274.4,
+      "vo_end_s": 283.5
     },
     {
       "type": "PHOTO",
       "id": "s055",
-      "durF": 81,
+      "durF": 64,
       "_sec": "three_forces",
       "src": "tn_moving_scene",
       "cap": "Tennessee's growth",
       "zoom": 106,
       "pan": "pull_out",
       "_vo": "And they are accelerating.",
-      "_t": 360.7
+      "_t": 360.7,
+      "vo_start_s": 283.5,
+      "vo_end_s": 285.633
     },
     {
       "type": "SECTION",
       "id": "s056",
-      "durF": 65,
+      "durF": 74,
       "_sec": "dyersburg",
       "n": "01",
       "town": "Dyersburg",
       "county": "Dyer County",
       "region": "Northwest Tennessee",
-      "_t": 363.4
+      "_t": 363.4,
+      "vo_start_s": 285.633,
+      "vo_end_s": 288.1
     },
     {
       "type": "MAP3D",
       "id": "s057",
-      "durF": 238,
+      "durF": 225,
       "_sec": "dyersburg",
       "title": "Dyer County",
       "highlight": [
@@ -979,12 +1093,14 @@
       ],
       "note": "90 minutes north of Memphis",
       "_vo": "Dyersburg, Tennessee. Northwest corner of the state, county seat of Dyer County, about ninety minutes north of Memphis.",
-      "_t": 365.567
+      "_t": 365.567,
+      "vo_start_s": 288.1,
+      "vo_end_s": 295.6
     },
     {
       "type": "PHOTO",
       "id": "s058",
-      "durF": 108,
+      "durF": 102,
       "_sec": "dyersburg",
       "src": "dyersburg_riverboat",
       "cap": "Dyersburg, Tennessee",
@@ -992,12 +1108,14 @@
       "zoom": 108,
       "pan": "slow_pan_right",
       "_vo": "Dyersburg, Tennessee.",
-      "_t": 373.5
+      "_t": 373.5,
+      "vo_start_s": 295.6,
+      "vo_end_s": 299
     },
     {
       "type": "STAT",
       "id": "s059",
-      "durF": 357,
+      "durF": 337,
       "_sec": "dyersburg",
       "prefix": "$",
       "value": 135000,
@@ -1006,12 +1124,14 @@
       "sub": "Last 12 months — actual sale prices",
       "color": "#C0282D",
       "_vo": "The median closing price over the last twelve months — not the listing price, the actual price that buyers paid — was a hundred and thirty-five thousand dollars.",
-      "_t": 377.1
+      "_t": 377.1,
+      "vo_start_s": 299,
+      "vo_end_s": 310.233
     },
     {
       "type": "STAT",
       "id": "s060",
-      "durF": 154,
+      "durF": 146,
       "_sec": "dyersburg",
       "prefix": "",
       "value": 255,
@@ -1020,35 +1140,41 @@
       "sub": "12-month volume",
       "color": "#5B564C",
       "_vo": "Across two hundred and fifty-five closed sales. That is real volume.",
-      "_t": 389
+      "_t": 389,
+      "vo_start_s": 310.233,
+      "vo_end_s": 315.1
     },
     {
       "type": "PHOTO",
       "id": "s061",
-      "durF": 154,
+      "durF": 146,
       "_sec": "dyersburg",
       "src": "dyersburg_rural_home",
       "cap": "Dyersburg neighborhood",
       "zoom": 106,
       "pan": "push_in",
       "_vo": "That is not three houses in the woods skewing a number.",
-      "_t": 394.133
+      "_t": 394.133,
+      "vo_start_s": 315.1,
+      "vo_end_s": 319.967
     },
     {
       "type": "KINETIC",
       "id": "s062",
-      "durF": 122,
+      "durF": 115,
       "_sec": "dyersburg",
       "text": "$135,000",
       "accent": "#C0282D",
       "eye": "MEDIAN HOME PRICE",
       "_vo": "A hundred and thirty-five thousand dollars.",
-      "_t": 399.267
+      "_t": 399.267,
+      "vo_start_s": 319.967,
+      "vo_end_s": 323.8
     },
     {
       "type": "LIST",
       "id": "s063",
-      "durF": 210,
+      "durF": 199,
       "_sec": "dyersburg",
       "title": "What Dyersburg Has",
       "accent": "#2F6B4F",
@@ -1058,12 +1184,14 @@
         "Town square — restaurants & shops"
       ],
       "_vo": "In a town with a regional medical center, a community college, a town square with restaurants and local shops, a Walmart, and property taxes averaging fifteen hundred dollars a year.",
-      "_t": 403.333
+      "_t": 403.333,
+      "vo_start_s": 323.8,
+      "vo_end_s": 330.433
     },
     {
       "type": "LIST",
       "id": "s064",
-      "durF": 172,
+      "durF": 163,
       "_sec": "dyersburg",
       "title": "What Dyersburg Has",
       "accent": "#2F6B4F",
@@ -1073,24 +1201,28 @@
       ],
       "_vo": "In a town with a regional medical center, a community college, a town square with restaurants and local shops, a Walmart, and property taxes averaging fifteen hundred dollars a year.",
       "_t": 410.333,
-      "_split": "auto-split from s061"
+      "_split": "auto-split from s061",
+      "vo_start_s": 330.433,
+      "vo_end_s": 335.867
     },
     {
       "type": "PHOTO",
       "id": "s065",
-      "durF": 118,
+      "durF": 112,
       "_sec": "dyersburg",
       "src": "lake_county_courthouse",
       "cap": "Dyer County Courthouse",
       "zoom": 104,
       "pan": "slow_pan_left",
       "_vo": "In a town with a regional medical center.",
-      "_t": 416.067
+      "_t": 416.067,
+      "vo_start_s": 335.867,
+      "vo_end_s": 339.6
     },
     {
       "type": "BARS",
       "id": "s066",
-      "durF": 285,
+      "durF": 269,
       "_sec": "dyersburg",
       "title": "$135K Buys You...",
       "unit": "",
@@ -1115,22 +1247,26 @@
         }
       ],
       "_vo": "Now think about what a hundred and thirty-five thousand dollars buys you in Sacramento. It does not buy you a parking space.",
-      "_t": 420
+      "_t": 420,
+      "vo_start_s": 339.6,
+      "vo_end_s": 348.567
     },
     {
       "type": "KINETIC",
       "id": "s067",
-      "durF": 298,
+      "durF": 282,
       "_sec": "dyersburg",
       "text": "Not even a parking space.",
       "accent": "#C0282D",
       "_vo": "It does not buy you a parking space. In parts of New Jersey, it does not cover the down payment on a condo.",
-      "_t": 429.5
+      "_t": 429.5,
+      "vo_start_s": 348.567,
+      "vo_end_s": 357.967
     },
     {
       "type": "INFOGRAPHIC",
       "id": "s068",
-      "durF": 298,
+      "durF": 282,
       "_sec": "dyersburg",
       "motif": "gap_visual",
       "title": "The Gap",
@@ -1146,12 +1282,14 @@
         "savings": "$1,600/mo"
       },
       "_vo": "That gap — between what you are paying now and what you could pay here — is the entire reason this video exists.",
-      "_t": 439.433
+      "_t": 439.433,
+      "vo_start_s": 357.967,
+      "vo_end_s": 367.367
     },
     {
       "type": "PHOTO",
       "id": "s069",
-      "durF": 177,
+      "durF": 167,
       "_sec": "dyersburg",
       "src": "dyer_county_farmland",
       "cap": "Dyer County, Tennessee",
@@ -1159,24 +1297,28 @@
       "zoom": 110,
       "pan": "slow_pan_right",
       "_vo": "The honest part about Dyersburg. It is flat. It is delta agricultural country.",
-      "_t": 449.367
+      "_t": 449.367,
+      "vo_start_s": 367.367,
+      "vo_end_s": 372.933
     },
     {
       "type": "PHOTO",
       "id": "s070",
-      "durF": 141,
+      "durF": 133,
       "_sec": "dyersburg",
       "src": "dyersburg_flat_sunset",
       "cap": "Northwest Tennessee",
       "zoom": 104,
       "pan": "pull_out",
       "_vo": "No mountains, no lake, no trendy downtown with craft breweries.",
-      "_t": 455.267
+      "_t": 455.267,
+      "vo_start_s": 372.933,
+      "vo_end_s": 377.367
     },
     {
       "type": "MAP3D",
       "id": "s071",
-      "durF": 135,
+      "durF": 128,
       "_sec": "dyersburg",
       "title": "Dyersburg → Memphis",
       "highlight": [
@@ -1195,23 +1337,27 @@
       ],
       "note": "90 minutes south",
       "_vo": "The nearest major city is Memphis, ninety minutes south.",
-      "_t": 459.967
+      "_t": 459.967,
+      "vo_start_s": 377.367,
+      "vo_end_s": 381.633
     },
     {
       "type": "KINETIC",
       "id": "s072",
-      "durF": 166,
+      "durF": 157,
       "_sec": "dyersburg",
       "text": "If hiking and boutique coffee — keep scrolling.",
       "accent": "#5B564C",
       "eye": "THE HONEST PART",
       "_vo": "If your idea of retirement involves hiking and boutique coffee, keep scrolling.",
-      "_t": 464.467
+      "_t": 464.467,
+      "vo_start_s": 381.633,
+      "vo_end_s": 386.867
     },
     {
       "type": "INFOGRAPHIC",
       "id": "s073",
-      "durF": 346,
+      "durF": 327,
       "_sec": "dyersburg",
       "motif": "retirement_comparison",
       "title": "What $1,200/mo Looks Like",
@@ -1235,24 +1381,28 @@
         }
       },
       "_vo": "But if your idea of retirement involves owning your home free and clear, keeping total monthly expenses under twelve hundred dollars — Dyersburg is a serious option.",
-      "_t": 470
+      "_t": 470,
+      "vo_start_s": 386.867,
+      "vo_end_s": 397.767
     },
     {
       "type": "PHOTO",
       "id": "s074",
-      "durF": 95,
+      "durF": 90,
       "_sec": "dyersburg",
       "src": "dyersburg_farm_road",
       "cap": "Dyersburg homes",
       "zoom": 106,
       "pan": "slow_pan_left",
       "_vo": "that almost nobody is talking about.",
-      "_t": 481.533
+      "_t": 481.533,
+      "vo_start_s": 397.767,
+      "vo_end_s": 400.767
     },
     {
       "type": "MGFX",
       "id": "s075",
-      "durF": 149,
+      "durF": 141,
       "_sec": "dyersburg",
       "motif": "dollar_breakdown",
       "title": "Breaking Down $1,200/mo",
@@ -1262,12 +1412,14 @@
         "total": 1200
       },
       "_vo": "Let me break down what twelve hundred dollars actually means.",
-      "_t": 484.7
+      "_t": 484.7,
+      "vo_start_s": 400.767,
+      "vo_end_s": 405.467
     },
     {
       "type": "STAT",
       "id": "s076",
-      "durF": 204,
+      "durF": 193,
       "_sec": "dyersburg",
       "prefix": "~$",
       "value": 900,
@@ -1276,24 +1428,28 @@
       "sub": "$150K purchase — 30yr fixed with taxes & insurance",
       "color": "#C0282D",
       "_vo": "At a purchase price of a hundred and fifty thousand, a thirty-year fixed mortgage at current rates puts your monthly payment around nine hundred dollars including taxes and insurance.",
-      "_t": 489.667
+      "_t": 489.667,
+      "vo_start_s": 405.467,
+      "vo_end_s": 411.9
     },
     {
       "type": "PHOTO",
       "id": "s077",
-      "durF": 166,
+      "durF": 157,
       "_sec": "dyersburg",
       "src": "dyersburg_downtown",
       "cap": "Mortgage Payment",
       "zoom": 108,
       "pan": "push_in",
       "_split": "auto-split from s073",
-      "_t": 496.467
+      "_t": 496.467,
+      "vo_start_s": 411.9,
+      "vo_end_s": 417.133
     },
     {
       "type": "STAT",
       "id": "s078",
-      "durF": 357,
+      "durF": 337,
       "_sec": "dyersburg",
       "prefix": "$",
       "value": 300,
@@ -1302,12 +1458,14 @@
       "sub": "Taxes + insurance only",
       "color": "#2F6B4F",
       "_vo": "If you are paying cash — and a lot of retirees selling coastal homes are paying cash — your monthly fixed costs drop to about three hundred dollars.",
-      "_t": 502
+      "_t": 502,
+      "vo_start_s": 417.133,
+      "vo_end_s": 428.367
     },
     {
       "type": "INFOGRAPHIC",
       "id": "s079",
-      "durF": 176,
+      "durF": 166,
       "_sec": "dyersburg",
       "motif": "cash_buyer_budget",
       "title": "Cash Buyer Monthly Budget",
@@ -1336,12 +1494,14 @@
         ]
       },
       "_vo": "Taxes, insurance, that is it. The rest goes to utilities, groceries, gas.",
-      "_t": 513.9
+      "_t": 513.9,
+      "vo_start_s": 428.367,
+      "vo_end_s": 433.9
     },
     {
       "type": "BARS",
       "id": "s080",
-      "durF": 321,
+      "durF": 303,
       "_sec": "dyersburg",
       "title": "Housing Cost Comparison",
       "unit": "/mo",
@@ -1364,12 +1524,14 @@
       ],
       "_vo": "If you are paying two thousand or three thousand in rent or mortgage right now, you can literally cut your housing cost by seventy percent.",
       "_t": 519.767,
-      "prefix": "$"
+      "prefix": "$",
+      "vo_start_s": 433.9,
+      "vo_end_s": 444
     },
     {
       "type": "STAT",
       "id": "s081",
-      "durF": 202,
+      "durF": 191,
       "_sec": "dyersburg",
       "prefix": "-",
       "value": 70,
@@ -1378,12 +1540,14 @@
       "sub": "Without downgrading your living space",
       "color": "#2F6B4F",
       "_vo": "you can literally cut your housing cost by seventy percent without downgrading your living space.",
-      "_t": 530.467
+      "_t": 530.467,
+      "vo_start_s": 444,
+      "vo_end_s": 450.367
     },
     {
       "type": "BARS",
       "id": "s082",
-      "durF": 230,
+      "durF": 217,
       "_sec": "dyersburg",
       "title": "Zillow vs. Actual Market",
       "unit": "K",
@@ -1401,33 +1565,39 @@
       ],
       "_vo": "The typical home value on Zillow is a hundred and sixty-nine thousand, which tells you there is a gap between what sellers are asking and what the market is actually willing to pay.",
       "_t": 537.2,
-      "prefix": "$"
+      "prefix": "$",
+      "vo_start_s": 450.367,
+      "vo_end_s": 457.6
     },
     {
       "type": "KINETIC",
       "id": "s083",
-      "durF": 188,
+      "durF": 178,
       "_sec": "dyersburg",
       "text": "Zillow vs. Actual Market",
       "accent": "#C0282D",
       "_split": "auto-split from s078",
-      "_t": 544.867
+      "_t": 544.867,
+      "vo_start_s": 457.6,
+      "vo_end_s": 463.533
     },
     {
       "type": "KINETIC",
       "id": "s084",
-      "durF": 262,
+      "durF": 248,
       "_sec": "dyersburg",
       "text": "That gap is your leverage.",
       "accent": "#2F6B4F",
       "hi": "leverage",
       "_vo": "That gap is your leverage. And that leverage exists right now because inventory is high and buyers are still scarce.",
-      "_t": 551.133
+      "_t": 551.133,
+      "vo_start_s": 463.533,
+      "vo_end_s": 471.8
     },
     {
       "type": "TREND",
       "id": "s085",
-      "durF": 238,
+      "durF": 225,
       "_sec": "dyersburg",
       "eye": "+2.2% YoY",
       "title": "Dyersburg Home Values",
@@ -1453,12 +1623,14 @@
       "unit": "$K",
       "note": "Slow but steady — look east",
       "_vo": "That will not last. Dyersburg's values are up two point two percent year over year. That feels slow.",
-      "_t": 559.867
+      "_t": 559.867,
+      "vo_start_s": 471.8,
+      "vo_end_s": 479.3
     },
     {
       "type": "MAP3D",
       "id": "s086",
-      "durF": 122,
+      "durF": 115,
       "_sec": "dyersburg",
       "title": "Look East →",
       "highlight": [
@@ -1473,57 +1645,67 @@
       ],
       "note": "But look at what happened east of here",
       "_vo": "But look at what happened east of here.",
-      "_t": 567.8
+      "_t": 567.8,
+      "vo_start_s": 479.3,
+      "vo_end_s": 483.133
     },
     {
       "type": "PHOTO",
       "id": "s087",
-      "durF": 215,
+      "durF": 262,
       "_sec": "cta_1",
       "src": "tn_landscape_golden",
       "cap": "",
       "zoom": 106,
       "pan": "push_in",
       "_split": "auto-split from s082",
-      "_t": 571.867
+      "_t": 571.867,
+      "vo_start_s": 483.133,
+      "vo_end_s": 491.867
     },
     {
       "type": "CTA",
       "id": "s088",
-      "durF": 263,
+      "durF": 305,
       "_sec": "cta_1",
       "headline": "Hit the Like Button",
       "note": "The algorithm shows this to people who need it",
       "_vo": "If those numbers surprised you — hit the like button right now. Not for me. Because when you like this video, the algorithm shows it to other people who are stuck paying three thousand a month in rent.",
-      "_t": 579.033
+      "_t": 579.033,
+      "vo_start_s": 491.867,
+      "vo_end_s": 502.033
     },
     {
       "type": "PHOTO",
       "id": "s089",
-      "durF": 177,
+      "durF": 205,
       "_sec": "cta_1",
       "src": "nashville_broadway",
       "cap": "Share the information",
       "zoom": 104,
       "pan": "slow_pan_left",
       "_vo": "You are literally putting this information in front of someone who needs it.",
-      "_t": 587.8
+      "_t": 587.8,
+      "vo_start_s": 502.033,
+      "vo_end_s": 508.867
     },
     {
       "type": "SECTION",
       "id": "s090",
-      "durF": 65,
+      "durF": 67,
       "_sec": "cleveland",
       "n": "02",
       "town": "Cleveland",
       "county": "Bradley County",
       "region": "Southeast Tennessee",
-      "_t": 593.7
+      "_t": 593.7,
+      "vo_start_s": 508.867,
+      "vo_end_s": 511.1
     },
     {
       "type": "MAP3D",
       "id": "s091",
-      "durF": 213,
+      "durF": 175,
       "_sec": "cleveland",
       "title": "Bradley County",
       "highlight": [
@@ -1541,24 +1723,28 @@
       ],
       "note": "35 min north of Chattanooga — Appalachian foothills",
       "_vo": "Cleveland, Tennessee. Southeast corner of the state. Thirty-five minutes north of Chattanooga in the Appalachian foothills.",
-      "_t": 595.867
+      "_t": 595.867,
+      "vo_start_s": 511.1,
+      "vo_end_s": 516.933
     },
     {
       "type": "PHOTO",
       "id": "s092",
-      "durF": 130,
+      "durF": 107,
       "_sec": "cleveland",
       "src": "cleveland_aerial_town",
       "cap": "Cleveland, Tennessee",
       "zoom": 108,
       "pan": "slow_pan_right",
       "_vo": "Now the city of Cleveland itself has gotten expensive.",
-      "_t": 602.967
+      "_t": 602.967,
+      "vo_start_s": 516.933,
+      "vo_end_s": 520.5
     },
     {
       "type": "STAT",
       "id": "s093",
-      "durF": 135,
+      "durF": 111,
       "_sec": "cleveland",
       "prefix": "$",
       "value": 300000,
@@ -1567,12 +1753,14 @@
       "sub": "Typical home value",
       "color": "#C0282D",
       "_vo": "the typical home value is over three hundred thousand",
-      "_t": 607.3
+      "_t": 607.3,
+      "vo_start_s": 520.5,
+      "vo_end_s": 524.2
     },
     {
       "type": "STAT",
       "id": "s094",
-      "durF": 154,
+      "durF": 126,
       "_sec": "cleveland",
       "prefix": "+",
       "value": 80,
@@ -1581,23 +1769,27 @@
       "sub": "Median sale prices",
       "color": "#C0282D",
       "_vo": "and median sale prices jumped almost eighty percent since twenty nineteen.",
-      "_t": 611.8
+      "_t": 611.8,
+      "vo_start_s": 524.2,
+      "vo_end_s": 528.4
     },
     {
       "type": "KINETIC",
       "id": "s095",
-      "durF": 118,
+      "durF": 97,
       "_sec": "cleveland",
       "text": "Not your sub-$200K play.",
       "accent": "#C0282D",
       "eye": "CLEVELAND PROPER",
       "_vo": "So Cleveland proper is not your under-two-hundred-thousand play.",
-      "_t": 616.933
+      "_t": 616.933,
+      "vo_start_s": 528.4,
+      "vo_end_s": 531.633
     },
     {
       "type": "MAP3D",
       "id": "s096",
-      "durF": 262,
+      "durF": 215,
       "_sec": "cleveland",
       "title": "Bradley County Communities",
       "highlight": [
@@ -1622,12 +1814,14 @@
       ],
       "note": "Surrounding communities still accessible",
       "_vo": "But the metro around it is a different story. Within the Bradley County metro there are smaller communities still accessible.",
-      "_t": 620.867
+      "_t": 620.867,
+      "vo_start_s": 531.633,
+      "vo_end_s": 538.8
     },
     {
       "type": "BARS",
       "id": "s097",
-      "durF": 238,
+      "durF": 195,
       "_sec": "cleveland",
       "title": "Cleveland Area — Home Prices",
       "unit": "K",
@@ -1655,12 +1849,14 @@
       ],
       "_vo": "Copperhill sits at around two hundred thirteen thousand. Turtletown at two twenty-eight. Benton at two seventy-one and climbing.",
       "_t": 629.6,
-      "prefix": "$"
+      "prefix": "$",
+      "vo_start_s": 538.8,
+      "vo_end_s": 545.3
     },
     {
       "type": "PHOTO",
       "id": "s098",
-      "durF": 298,
+      "durF": 245,
       "_sec": "cleveland",
       "src": "cleveland_foothill_field",
       "cap": "Appalachian Foothills",
@@ -1668,35 +1864,41 @@
       "zoom": 110,
       "pan": "push_in",
       "_vo": "These are mountain-adjacent towns with values that are rising fast but have not yet crossed the threshold where most retirees get priced out.",
-      "_t": 637.533
+      "_t": 637.533,
+      "vo_start_s": 545.3,
+      "vo_end_s": 553.467
     },
     {
       "type": "PHOTO",
       "id": "s099",
-      "durF": 95,
+      "durF": 78,
       "_sec": "cleveland",
       "src": "cleveland_mountain_view",
       "cap": "Bradley County",
       "zoom": 104,
       "pan": "slow_pan_left",
       "_vo": "These are mountain-adjacent towns.",
-      "_t": 647.467
+      "_t": 647.467,
+      "vo_start_s": 553.467,
+      "vo_end_s": 556.067
     },
     {
       "type": "KINETIC",
       "id": "s100",
-      "durF": 166,
+      "durF": 136,
       "_sec": "cleveland",
       "text": "Why Cleveland matters.",
       "accent": "#C0282D",
       "eye": "EVEN IF YOU'RE NOT BUYING THERE",
       "_vo": "Here is why Cleveland matters even if you are not buying there.",
-      "_t": 650.633
+      "_t": 650.633,
+      "vo_start_s": 556.067,
+      "vo_end_s": 560.6
     },
     {
       "type": "PHOTO",
       "id": "s101",
-      "durF": 166,
+      "durF": 136,
       "_sec": "cleveland",
       "src": "cleveland_viaduct",
       "cap": "Chattanooga, Tennessee",
@@ -1704,12 +1906,14 @@
       "zoom": 106,
       "pan": "slow_pan_right",
       "_vo": "Chattanooga is one of the hottest mid-size cities in the entire Southeast.",
-      "_t": 656.167
+      "_t": 656.167,
+      "vo_start_s": 560.6,
+      "vo_end_s": 565.133
     },
     {
       "type": "LIST",
       "id": "s102",
-      "durF": 321,
+      "durF": 263,
       "_sec": "cleveland",
       "title": "Chattanooga's Draw",
       "accent": "#2F6B4F",
@@ -1719,24 +1923,28 @@
         "Fraction of Austin/Raleigh prices"
       ],
       "_vo": "It has the fastest municipal fiber internet in the country, a growing tech sector, and prices that are still a fraction of comparably sized cities.",
-      "_t": 661.7
+      "_t": 661.7,
+      "vo_start_s": 565.133,
+      "vo_end_s": 573.9
     },
     {
       "type": "PHOTO",
       "id": "s103",
-      "durF": 118,
+      "durF": 97,
       "_sec": "cleveland",
       "src": "cleveland_river_valley",
       "cap": "Chattanooga downtown",
       "zoom": 108,
       "pan": "pull_out",
       "_vo": "Chattanooga is one of the hottest mid-size cities.",
-      "_t": 672.4
+      "_t": 672.4,
+      "vo_start_s": 573.9,
+      "vo_end_s": 577.133
     },
     {
       "type": "MAP3D",
       "id": "s104",
-      "durF": 274,
+      "durF": 225,
       "_sec": "cleveland",
       "title": "Chattanooga Spillover",
       "highlight": [
@@ -1755,12 +1963,14 @@
       ],
       "note": "Buyers spilling north into Bradley County",
       "_vo": "As Chattanooga gets more expensive, buyers spill north into Bradley County. That wave is not theoretical. It is happening right now.",
-      "_t": 676.333
+      "_t": 676.333,
+      "vo_start_s": 577.133,
+      "vo_end_s": 584.633
     },
     {
       "type": "STAT",
       "id": "s105",
-      "durF": 202,
+      "durF": 166,
       "_sec": "cleveland",
       "prefix": "+",
       "value": 10,
@@ -1769,46 +1979,54 @@
       "sub": "Some Cleveland-area pockets",
       "color": "#C0282D",
       "_vo": "Home prices in some Cleveland-area pockets jumped seven to ten percent in a single year.",
-      "_t": 685.467
+      "_t": 685.467,
+      "vo_start_s": 584.633,
+      "vo_end_s": 590.167
     },
     {
       "type": "KINETIC",
       "id": "s106",
-      "durF": 243,
+      "durF": 199,
       "_sec": "cleveland",
       "text": "Eighteen months.",
       "accent": "#C0282D",
       "eye": "THE WINDOW",
       "_vo": "If you want to be near mountains and near a real city and you want to stay anywhere close to two hundred thousand, the window in this part of the state is maybe eighteen months.",
-      "_t": 692.2
+      "_t": 692.2,
+      "vo_start_s": 590.167,
+      "vo_end_s": 596.8
     },
     {
       "type": "KINETIC",
       "id": "s107",
-      "durF": 199,
+      "durF": 163,
       "_sec": "cleveland",
       "text": "",
       "accent": "#C0282D",
       "eye": "THE WINDOW",
       "_split": "auto-split from s100",
-      "_t": 700.3
+      "_t": 700.3,
+      "vo_start_s": 596.8,
+      "vo_end_s": 602.233
     },
     {
       "type": "PHOTO",
       "id": "s108",
-      "durF": 298,
+      "durF": 245,
       "_sec": "cleveland",
       "src": "cleveland_mountain_road",
       "cap": "Mountain towns near Cleveland",
       "zoom": 106,
       "pan": "slow_pan_left",
       "_vo": "After that, you are competing with the Chattanooga overflow crowd, and they have already seen what two hundred thousand buys them back home.",
-      "_t": 706.933
+      "_t": 706.933,
+      "vo_start_s": 602.233,
+      "vo_end_s": 610.4
     },
     {
       "type": "MGFX",
       "id": "s109",
-      "durF": 135,
+      "durF": 111,
       "_sec": "cleveland",
       "motif": "price_threshold",
       "title": "$250K Threshold",
@@ -1820,23 +2038,27 @@
         "label": "They will not flinch at $250K"
       },
       "_vo": "They will not flinch at two fifty.",
-      "_t": 716.867
+      "_t": 716.867,
+      "vo_start_s": 610.4,
+      "vo_end_s": 614.1
     },
     {
       "type": "SECTION",
       "id": "s110",
-      "durF": 65,
+      "durF": 69,
       "_sec": "mcminnville",
       "n": "03",
       "town": "McMinnville",
       "county": "Warren County",
       "region": "Central Tennessee",
-      "_t": 721.367
+      "_t": 721.367,
+      "vo_start_s": 614.1,
+      "vo_end_s": 616.4
     },
     {
       "type": "MAP3D",
       "id": "s111",
-      "durF": 190,
+      "durF": 165,
       "_sec": "mcminnville",
       "title": "Warren County",
       "highlight": [
@@ -1854,24 +2076,28 @@
       ],
       "note": "1 hour SE of Nashville — Cumberland Plateau",
       "_vo": "McMinnville. Central Tennessee. Sits on the Cumberland Plateau about an hour southeast of Nashville.",
-      "_t": 723.533
+      "_t": 723.533,
+      "vo_start_s": 616.4,
+      "vo_end_s": 621.9
     },
     {
       "type": "PHOTO",
       "id": "s112",
-      "durF": 118,
+      "durF": 102,
       "_sec": "mcminnville",
       "src": "mcminnville_green",
       "cap": "McMinnville, Tennessee",
       "zoom": 108,
       "pan": "slow_pan_right",
       "_vo": "This is the nursery capital of the country.",
-      "_t": 729.867
+      "_t": 729.867,
+      "vo_start_s": 621.9,
+      "vo_end_s": 625.3
     },
     {
       "type": "PHOTO",
       "id": "s113",
-      "durF": 226,
+      "durF": 196,
       "_sec": "mcminnville",
       "src": "mcminnville_stone_bridge",
       "cap": "Nursery Capital of America",
@@ -1879,12 +2105,14 @@
       "zoom": 106,
       "pan": "push_in",
       "_vo": "actual plant nurseries, not daycare — producing more ornamental trees and shrubs than anywhere else in America.",
-      "_t": 733.8
+      "_t": 733.8,
+      "vo_start_s": 625.3,
+      "vo_end_s": 631.833
     },
     {
       "type": "ARTICLE",
       "id": "s114",
-      "durF": 154,
+      "durF": 133,
       "_sec": "mcminnville",
       "motif": "source_citation",
       "data": {
@@ -1893,35 +2121,41 @@
         "date": "Ongoing"
       },
       "_vo": "producing more ornamental trees and shrubs than anywhere else in America.",
-      "_t": 741.333
+      "_t": 741.333,
+      "vo_start_s": 631.833,
+      "vo_end_s": 636.267
     },
     {
       "type": "PHOTO",
       "id": "s115",
-      "durF": 213,
+      "durF": 185,
       "_sec": "mcminnville",
       "src": "mcminnville_residential",
       "cap": "McMinnville homes",
       "zoom": 104,
       "pan": "slow_pan_left",
       "_vo": "The town is green, quiet, and the cost of living sits well below the state average.",
-      "_t": 746.467
+      "_t": 746.467,
+      "vo_start_s": 636.267,
+      "vo_end_s": 642.433
     },
     {
       "type": "KINETIC",
       "id": "s116",
-      "durF": 213,
+      "durF": 185,
       "_sec": "mcminnville",
       "text": "It has not been discovered yet.",
       "accent": "#2F6B4F",
       "hi": "discovered",
       "_vo": "What makes McMinnville interesting from a timing standpoint is that it has not been discovered yet.",
-      "_t": 753.567
+      "_t": 753.567,
+      "vo_start_s": 642.433,
+      "vo_end_s": 648.6
     },
     {
       "type": "TREND",
       "id": "s117",
-      "durF": 226,
+      "durF": 196,
       "_sec": "mcminnville",
       "eye": "FLAT LINE = OPPORTUNITY",
       "title": "McMinnville vs. Surrounding Areas",
@@ -1947,12 +2181,14 @@
       "unit": "$K",
       "note": "Flat while neighbors climb",
       "_vo": "The median listing prices in the McMinnville metro have been relatively flat while everything around it climbs.",
-      "_t": 760.667
+      "_t": 760.667,
+      "vo_start_s": 648.6,
+      "vo_end_s": 655.133
     },
     {
       "type": "MGFX",
       "id": "s118",
-      "durF": 238,
+      "durF": 206,
       "_sec": "mcminnville",
       "motif": "neon_sign",
       "title": "UNDISCOVERED",
@@ -1962,12 +2198,14 @@
         "text": "UNDISCOVERED"
       },
       "_vo": "That flat line is a neon sign that says this market has not absorbed the migration wave yet.",
-      "_t": 768.2
+      "_t": 768.2,
+      "vo_start_s": 655.133,
+      "vo_end_s": 662
     },
     {
       "type": "MAP3D",
       "id": "s119",
-      "durF": 202,
+      "durF": 175,
       "_sec": "mcminnville",
       "title": "Nashville → McMinnville",
       "highlight": [
@@ -1986,12 +2224,14 @@
       ],
       "note": "Remote workers finding it",
       "_vo": "But McMinnville is close enough to Nashville that remote workers are starting to find it.",
-      "_t": 776.133
+      "_t": 776.133,
+      "vo_start_s": 662,
+      "vo_end_s": 667.833
     },
     {
       "type": "BARS",
       "id": "s120",
-      "durF": 213,
+      "durF": 185,
       "_sec": "mcminnville",
       "title": "Nashville Spillover — Before & After",
       "unit": "K",
@@ -2019,57 +2259,67 @@
       ],
       "_vo": "That is exactly what happened to Murfreesboro. It happened to Lebanon. It happened to Spring Hill.",
       "_t": 782.867,
-      "prefix": "$"
+      "prefix": "$",
+      "vo_start_s": 667.833,
+      "vo_end_s": 674
     },
     {
       "type": "KINETIC",
       "id": "s121",
-      "durF": 274,
+      "durF": 237,
       "_sec": "mcminnville",
       "text": "Earlier in the cycle.",
       "accent": "#2F6B4F",
       "eye": "WHY I'M FLAGGING IT NOW",
       "_vo": "McMinnville is earlier in that cycle, which is why I am flagging it now instead of after it has already popped.",
-      "_t": 789.967
+      "_t": 789.967,
+      "vo_start_s": 674,
+      "vo_end_s": 681.9
     },
     {
       "type": "PHOTO",
       "id": "s122",
-      "durF": 95,
+      "durF": 82,
       "_sec": "mcminnville",
       "src": "cumberland_plateau",
       "cap": "Cumberland Plateau",
       "zoom": 108,
       "pan": "pull_out",
       "_vo": "McMinnville is earlier in that cycle.",
-      "_t": 799.1
+      "_t": 799.1,
+      "vo_start_s": 681.9,
+      "vo_end_s": 684.633
     },
     {
       "type": "KINETIC",
       "id": "s123",
-      "durF": 216,
+      "durF": 189,
       "_sec": "price_ripple",
       "text": "Burn this into",
       "accent": "#C0282D",
       "eye": "THE PATTERN",
       "_vo": "There is a pattern that plays out in every growing state and I want you to burn this into your brain because it will save you money if you understand it.",
-      "_t": 802.267
+      "_t": 802.267,
+      "vo_start_s": 684.633,
+      "vo_end_s": 690.933
     },
     {
       "type": "KINETIC",
       "id": "s124",
-      "durF": 177,
+      "durF": 143,
       "_sec": "price_ripple",
       "text": "your brain.",
       "accent": "#C0282D",
       "eye": "THE PATTERN",
       "_split": "auto-split from s116",
-      "_t": 809.467
+      "_t": 809.467,
+      "vo_start_s": 690.933,
+      "vo_end_s": 695.7
     },
     {
       "type": "MGFX",
       "id": "s125",
-      "durF": 238,
+      "durF": 193,
       "_sec": "price_ripple",
       "motif": "ripple_rings",
       "title": "The Price Ripple Pattern",
@@ -2097,12 +2347,14 @@
         ]
       },
       "_vo": "Prices start low in the outer towns. People discover the state and flood into the biggest cities first.",
-      "_t": 815.367
+      "_t": 815.367,
+      "vo_start_s": 695.7,
+      "vo_end_s": 702.133
     },
     {
       "type": "MAP3D",
       "id": "s126",
-      "durF": 149,
+      "durF": 121,
       "_sec": "price_ripple",
       "title": "Tennessee's Big Three",
       "highlight": [
@@ -2127,12 +2379,14 @@
       ],
       "note": "Nashville → Chattanooga → Knoxville",
       "_vo": "Nashville. Chattanooga. Knoxville. Those cities get expensive.",
-      "_t": 823.3
+      "_t": 823.3,
+      "vo_start_s": 702.133,
+      "vo_end_s": 706.167
     },
     {
       "type": "MGFX",
       "id": "s127",
-      "durF": 250,
+      "durF": 203,
       "_sec": "price_ripple",
       "motif": "ring_expansion",
       "title": "Then the Next Ring Out",
@@ -2142,24 +2396,28 @@
         "delay": "2-3 years per ring"
       },
       "_vo": "Then buyers start looking at the next ring out — the towns that are forty-five minutes away, an hour away. Those places go through the exact same price cycle, just delayed by two or three years.",
-      "_t": 828.267
+      "_t": 828.267,
+      "vo_start_s": 706.167,
+      "vo_end_s": 712.933
     },
     {
       "type": "PHOTO",
       "id": "s128",
-      "durF": 204,
+      "durF": 165,
       "_sec": "price_ripple",
       "src": "tn_landscape_golden",
       "cap": "Then the Next Ring Out",
       "zoom": 108,
       "pan": "slow_pan_right",
       "_split": "auto-split from s119",
-      "_t": 836.6
+      "_t": 836.6,
+      "vo_start_s": 712.933,
+      "vo_end_s": 718.433
     },
     {
       "type": "TREND",
       "id": "s129",
-      "durF": 189,
+      "durF": 153,
       "_sec": "price_ripple",
       "eye": "STAGGERED CYCLES",
       "title": "Price Cycles — Staggered",
@@ -2198,12 +2456,14 @@
       "prefix": "Nashville",
       "note": "Then Ring 1... then Ring 2...",
       "_vo": "Then the ring after that. And so on.",
-      "_t": 843.4
+      "_t": 843.4,
+      "vo_start_s": 718.433,
+      "vo_end_s": 723.533
     },
     {
       "type": "MAP3D",
       "id": "s130",
-      "durF": 238,
+      "durF": 193,
       "_sec": "price_ripple",
       "title": "Where Tennessee Is Right Now",
       "highlight": [
@@ -2232,12 +2492,14 @@
       ],
       "note": "Nashville: full cycle | Chattanooga: mid-cycle | Small towns: beginning",
       "_vo": "Tennessee is in the middle of this pattern right now. Nashville has already gone through the full cycle.",
-      "_t": 849.7
+      "_t": 849.7,
+      "vo_start_s": 723.533,
+      "vo_end_s": 729.967
     },
     {
       "type": "STAT",
       "id": "s131",
-      "durF": 177,
+      "durF": 143,
       "_sec": "price_ripple",
       "prefix": "$",
       "value": 480000,
@@ -2246,67 +2508,79 @@
       "sub": "Nashville — full cycle complete",
       "color": "#C0282D",
       "_vo": "The median home in Davidson County is pushing four hundred and eighty thousand.",
-      "_t": 857.633
+      "_t": 857.633,
+      "vo_start_s": 729.967,
+      "vo_end_s": 734.733
     },
     {
       "type": "KINETIC",
       "id": "s132",
-      "durF": 202,
+      "durF": 164,
       "_sec": "price_ripple",
       "text": "You are early. Not late.",
       "accent": "#2F6B4F",
       "hi": "early",
       "_vo": "That means if you are looking at this right now, you are early. Not late.",
-      "_t": 863.533
+      "_t": 863.533,
+      "vo_start_s": 734.733,
+      "vo_end_s": 740.2
     },
     {
       "type": "KINETIC",
       "id": "s133",
-      "durF": 118,
+      "durF": 96,
       "_sec": "price_ripple",
       "text": "But you will not be early for long.",
       "accent": "#C0282D",
       "_vo": "But you will not be early for long.",
-      "_t": 870.267
+      "_t": 870.267,
+      "vo_start_s": 740.2,
+      "vo_end_s": 743.4
     },
     {
       "type": "PHOTO",
       "id": "s134",
-      "durF": 118,
+      "durF": 96,
       "_sec": "price_ripple",
       "src": "tn_outer_town",
       "cap": "Small-town Tennessee",
       "zoom": 106,
       "pan": "slow_pan_right",
       "_vo": "But you will not be early for long.",
-      "_t": 874.2
+      "_t": 874.2,
+      "vo_start_s": 743.4,
+      "vo_end_s": 746.6
     },
     {
       "type": "SECTION",
       "id": "s135",
-      "durF": 65,
+      "durF": 69,
       "_sec": "memphis",
       "n": "04",
       "town": "Memphis",
       "county": "Shelby County",
       "region": "Southwest Tennessee",
-      "_t": 878.133
+      "_t": 878.133,
+      "vo_start_s": 746.6,
+      "vo_end_s": 748.9
     },
     {
       "type": "KINETIC",
       "id": "s136",
-      "durF": 310,
+      "durF": 266,
       "_sec": "memphis",
       "text": "One more market.",
       "accent": "#C0282D",
       "eye": "THEN THE MISTAKE",
       "_vo": "One more market and then I need to talk about the mistake that costs people more money than anything else in this whole process.",
-      "_t": 880.3
+      "_t": 880.3,
+      "vo_start_s": 748.9,
+      "vo_end_s": 757.767
     },
     {
       "type": "MAP3D",
       "id": "s137",
-      "durF": 149,
+      "durF": 128,
       "_sec": "memphis",
       "title": "Shelby County",
       "highlight": [
@@ -2323,12 +2597,14 @@
       ],
       "note": "Metro includes Tipton & Fayette Counties",
       "_vo": "Memphis.",
-      "_t": 890.633
+      "_t": 890.633,
+      "vo_start_s": 757.767,
+      "vo_end_s": 762.033
     },
     {
       "type": "PHOTO",
       "id": "s138",
-      "durF": 274,
+      "durF": 235,
       "_sec": "memphis",
       "src": "memphis_downtown",
       "cap": "Memphis, Tennessee",
@@ -2336,46 +2612,54 @@
       "zoom": 108,
       "pan": "slow_pan_right",
       "_vo": "I know the name carries baggage. Crime statistics. Rough neighborhoods. I am not going to pretend those problems do not exist.",
-      "_t": 895.6
+      "_t": 895.6,
+      "vo_start_s": 762.033,
+      "vo_end_s": 769.867
     },
     {
       "type": "KINETIC",
       "id": "s139",
-      "durF": 190,
+      "durF": 163,
       "_sec": "memphis",
       "text": "Memphis is not one neighborhood.",
       "accent": "#C0282D",
       "_vo": "They do. But Memphis is not one neighborhood. It is a massive metro area.",
-      "_t": 904.733
+      "_t": 904.733,
+      "vo_start_s": 769.867,
+      "vo_end_s": 775.3
     },
     {
       "type": "PHOTO",
       "id": "s140",
-      "durF": 321,
+      "durF": 275,
       "_sec": "memphis",
       "src": "memphis_neighborhood_quiet",
       "cap": "Quiet Memphis neighborhood",
       "zoom": 106,
       "pan": "push_in",
       "_vo": "and within it there are communities — in Tipton County, in Fayette County, in parts of Shelby County — that feel nothing like the headlines.",
-      "_t": 911.067
+      "_t": 911.067,
+      "vo_start_s": 775.3,
+      "vo_end_s": 784.467
     },
     {
       "type": "PHOTO",
       "id": "s141",
-      "durF": 130,
+      "durF": 111,
       "_sec": "memphis",
       "src": "memphis_park_greenery",
       "cap": "Established neighborhoods",
       "zoom": 104,
       "pan": "slow_pan_left",
       "_vo": "Quiet streets. Established neighborhoods. Homes under two hundred thousand.",
-      "_t": 921.767
+      "_t": 921.767,
+      "vo_start_s": 784.467,
+      "vo_end_s": 788.167
     },
     {
       "type": "STAT",
       "id": "s142",
-      "durF": 202,
+      "durF": 173,
       "_sec": "memphis",
       "prefix": "$",
       "value": 186000,
@@ -2384,23 +2668,27 @@
       "sub": "One of the cheapest major cities in the South",
       "color": "#2F6B4F",
       "_vo": "The median home price in Memphis proper is around a hundred and eighty-six thousand dollars.",
-      "_t": 926.1
+      "_t": 926.1,
+      "vo_start_s": 788.167,
+      "vo_end_s": 793.933
     },
     {
       "type": "KINETIC",
       "id": "s143",
-      "durF": 202,
+      "durF": 173,
       "_sec": "memphis",
       "text": "Infrastructure the small towns can't match.",
       "accent": "#C0282D",
       "eye": "WHAT MEMPHIS GIVES YOU",
       "_vo": "But what Memphis gives you that the smaller towns on this list cannot is infrastructure.",
-      "_t": 932.833
+      "_t": 932.833,
+      "vo_start_s": 793.933,
+      "vo_end_s": 799.7
     },
     {
       "type": "PHOTO",
       "id": "s144",
-      "durF": 166,
+      "durF": 142,
       "_sec": "memphis",
       "src": "memphis_night_skyline",
       "cap": "Memphis International Airport",
@@ -2408,36 +2696,42 @@
       "zoom": 106,
       "pan": "slow_pan_right",
       "_vo": "A major international airport with direct flights to most of the country.",
-      "_t": 939.567
+      "_t": 939.567,
+      "vo_start_s": 799.7,
+      "vo_end_s": 804.433
     },
     {
       "type": "PHOTO",
       "id": "s145",
-      "durF": 122,
+      "durF": 105,
       "_sec": "memphis",
       "src": "memphis_hospital",
       "cap": "Methodist Le Bonheur Healthcare",
       "zoom": 108,
       "pan": "push_in",
       "_vo": "World-class hospitals through the Methodist Le Bonheur system.",
-      "_t": 945.1
+      "_t": 945.1,
+      "vo_start_s": 804.433,
+      "vo_end_s": 807.933
     },
     {
       "type": "PHOTO",
       "id": "s146",
-      "durF": 118,
+      "durF": 101,
       "_sec": "memphis",
       "src": "memphis_fedex",
       "cap": "FedEx Global Headquarters",
       "zoom": 104,
       "pan": "slow_pan_left",
       "_vo": "A job market anchored by FedEx's global headquarters.",
-      "_t": 949.167
+      "_t": 949.167,
+      "vo_start_s": 807.933,
+      "vo_end_s": 811.3
     },
     {
       "type": "INFOGRAPHIC",
       "id": "s147",
-      "durF": 237,
+      "durF": 203,
       "_sec": "memphis",
       "motif": "airport_comparison",
       "title": "Airport Access vs. Home Price",
@@ -2460,24 +2754,28 @@
         ]
       },
       "_vo": "If you have grandkids scattered across the country and you are going to be on a plane six or eight times a year, that airport matters. Nashville's airport is great but the median home price around it is pushing half a million. Memphis gives you airport access at a hundred eighty-six thousand.",
-      "_t": 953.1
+      "_t": 953.1,
+      "vo_start_s": 811.3,
+      "vo_end_s": 818.067
     },
     {
       "type": "PHOTO",
       "id": "s148",
-      "durF": 193,
+      "durF": 165,
       "_sec": "memphis",
       "src": "memphis_beale_st",
       "cap": "Airport Access vs. Home Price",
       "zoom": 106,
       "pan": "slow_pan_left",
       "_split": "second-pass split from s138",
-      "_t": 961
+      "_t": 961,
+      "vo_start_s": 818.067,
+      "vo_end_s": 823.567
     },
     {
       "type": "PHOTO",
       "id": "s149",
-      "durF": 215,
+      "durF": 184,
       "_sec": "memphis",
       "src": "memphis_riverfront",
       "cap": "Airport Access vs. Home Price",
@@ -2485,12 +2783,14 @@
       "pan": "push_in",
       "_vo": "(visual break — B-roll)",
       "_split": "auto-split from s138",
-      "_t": 967.433
+      "_t": 967.433,
+      "vo_start_s": 823.567,
+      "vo_end_s": 829.7
     },
     {
       "type": "BARS",
       "id": "s150",
-      "durF": 249,
+      "durF": 213,
       "_sec": "memphis",
       "title": "Airport City — Home Prices",
       "unit": "K",
@@ -2508,34 +2808,40 @@
       ],
       "_vo": "That spread is massive and it is one of the most undervalued aspects of the Memphis metro for retirees.",
       "_t": 974.6,
-      "prefix": "$"
+      "prefix": "$",
+      "vo_start_s": 829.7,
+      "vo_end_s": 836.8
     },
     {
       "type": "KINETIC",
       "id": "s151",
-      "durF": 263,
+      "durF": 225,
       "_sec": "memphis",
       "text": "Healthcare is not optional.",
       "accent": "#C0282D",
       "eye": "THE HEALTHCARE ANGLE",
       "_vo": "And there is another angle to Memphis that people miss. The healthcare. If you are over sixty and you are choosing where to spend the next twenty or thirty years of your life, hospital quality is not optional.",
-      "_t": 982.9
+      "_t": 982.9,
+      "vo_start_s": 836.8,
+      "vo_end_s": 844.3
     },
     {
       "type": "KINETIC",
       "id": "s152",
-      "durF": 215,
+      "durF": 184,
       "_sec": "memphis",
       "text": "It is essential.",
       "accent": "#C0282D",
       "eye": "THE HEALTHCARE ANGLE",
       "_split": "auto-split from s140",
-      "_t": 991.667
+      "_t": 991.667,
+      "vo_start_s": 844.3,
+      "vo_end_s": 850.433
     },
     {
       "type": "MGFX",
       "id": "s153",
-      "durF": 346,
+      "durF": 296,
       "_sec": "memphis",
       "motif": "medical_corridor",
       "title": "Memphis Medical Corridor",
@@ -2546,19 +2852,23 @@
         "vs": "90 min in rural areas"
       },
       "_vo": "Memphis has one of the most concentrated medical corridors in the entire South. You are not driving ninety minutes to see a specialist. You are driving fifteen.",
-      "_t": 998.833
+      "_t": 998.833,
+      "vo_start_s": 850.433,
+      "vo_end_s": 860.3
     },
     {
       "type": "PHOTO",
       "id": "s154",
-      "durF": 262,
+      "durF": 225,
       "_sec": "memphis",
       "src": "memphis_riverfront",
       "cap": "Tipton County",
       "zoom": 106,
       "pan": "slow_pan_right",
       "_vo": "For a lot of retirees, especially those managing ongoing health conditions, that proximity is worth more than a mountain view.",
-      "_t": 1010.367
+      "_t": 1010.367,
+      "vo_start_s": 860.3,
+      "vo_end_s": 867.8
     },
     {
       "type": "KINETIC",
@@ -2569,12 +2879,14 @@
       "accent": "#C0282D",
       "eye": "THIS COSTS REAL MONEY",
       "_vo": "Alright. Here is the mistake. This is the part that most people skip over and it costs them real money.",
-      "_t": 1019.1
+      "_t": 1019.1,
+      "vo_start_s": 867.8,
+      "vo_end_s": 876.533
     },
     {
       "type": "MGFX",
       "id": "s156",
-      "durF": 270,
+      "durF": 255,
       "_sec": "tax_mistake",
       "motif": "tax_reveal",
       "title": "No State Income Tax — But...",
@@ -2585,24 +2897,28 @@
         "but": "County property taxes vary wildly"
       },
       "_vo": "Tennessee does not have a state income tax. Everyone knows that. It is the headline that gets people on the plane. But what people do not realize is that Tennessee replaces that income tax revenue at the county level.",
-      "_t": 1027.833
+      "_t": 1027.833,
+      "vo_start_s": 876.533,
+      "vo_end_s": 885.033
     },
     {
       "type": "PHOTO",
       "id": "s157",
-      "durF": 220,
+      "durF": 208,
       "_sec": "tax_mistake",
       "src": "tn_landscape_golden",
       "cap": "No State Income Tax — But...",
       "zoom": 108,
       "pan": "slow_pan_right",
       "_split": "auto-split from s144",
-      "_t": 1036.833
+      "_t": 1036.833,
+      "vo_start_s": 885.033,
+      "vo_end_s": 891.967
     },
     {
       "type": "STAT",
       "id": "s158",
-      "durF": 141,
+      "durF": 133,
       "_sec": "tax_mistake",
       "prefix": "",
       "value": 95,
@@ -2611,12 +2927,14 @@
       "sub": "Each sets its own property tax rate",
       "color": "#C0282D",
       "_vo": "Property tax rates are set individually by all ninety-five counties.",
-      "_t": 1044.167
+      "_t": 1044.167,
+      "vo_start_s": 891.967,
+      "vo_end_s": 896.4
     },
     {
       "type": "INFOGRAPHIC",
       "id": "s159",
-      "durF": 285,
+      "durF": 269,
       "_sec": "tax_mistake",
       "motif": "county_tax_gap",
       "title": "Same Home — Different County — Different Tax Bill",
@@ -2635,24 +2953,28 @@
         "gap": "$1,200/yr difference"
       },
       "_vo": "Two homes with the exact same appraised value sitting in neighboring counties can have tax bills that are hundreds of dollars apart.",
-      "_t": 1048.867
+      "_t": 1048.867,
+      "vo_start_s": 896.4,
+      "vo_end_s": 905.367
     },
     {
       "type": "PHOTO",
       "id": "s160",
-      "durF": 285,
+      "durF": 269,
       "_sec": "tax_mistake",
       "src": "tn_county_courthouse",
       "cap": "County-level tax policy",
       "zoom": 104,
       "pan": "push_in",
       "_vo": "Two homes with the exact same appraised value sitting in neighboring counties can have tax bills that are hundreds of dollars apart.",
-      "_t": 1058.367
+      "_t": 1058.367,
+      "vo_start_s": 905.367,
+      "vo_end_s": 914.333
     },
     {
       "type": "MGFX",
       "id": "s161",
-      "durF": 262,
+      "durF": 248,
       "_sec": "tax_mistake",
       "motif": "senior_freeze",
       "title": "Senior Property Tax Freeze",
@@ -2664,12 +2986,14 @@
         "label": "Only 27 of 95 counties participate"
       },
       "_vo": "Some counties offer a property tax freeze for homeowners sixty-five and older. But only twenty-seven out of ninety-five counties participate.",
-      "_t": 1067.867
+      "_t": 1067.867,
+      "vo_start_s": 914.333,
+      "vo_end_s": 922.6
     },
     {
       "type": "DONUT",
       "id": "s162",
-      "durF": 177,
+      "durF": 167,
       "_sec": "tax_mistake",
       "eye": "SENIOR FREEZE",
       "title": "Counties with Tax Freeze",
@@ -2678,12 +3002,14 @@
       "color": "#2F6B4F",
       "sub": "Income thresholds vary in each",
       "_vo": "And the income thresholds to qualify differ in every one of those twenty-seven.",
-      "_t": 1076.6
+      "_t": 1076.6,
+      "vo_start_s": 922.6,
+      "vo_end_s": 928.167
     },
     {
       "type": "STAT",
       "id": "s163",
-      "durF": 298,
+      "durF": 282,
       "_sec": "tax_mistake",
       "prefix": "$",
       "value": 60000,
@@ -2692,35 +3018,41 @@
       "sub": "Wrong county over a 20-year retirement",
       "color": "#C0282D",
       "_vo": "Over a twenty-year retirement, the wrong county can cost you forty to sixty thousand dollars in taxes you did not need to pay.",
-      "_t": 1082.5
+      "_t": 1082.5,
+      "vo_start_s": 928.167,
+      "vo_end_s": 937.567
     },
     {
       "type": "KINETIC",
       "id": "s164",
-      "durF": 285,
+      "durF": 269,
       "_sec": "tax_mistake",
       "text": "This does not show up on Zillow.",
       "accent": "#C0282D",
       "hi": "Zillow",
       "_vo": "This is the kind of detail that does not show up on Zillow. It does not show up in a Redfin search.",
-      "_t": 1092.433
+      "_t": 1092.433,
+      "vo_start_s": 937.567,
+      "vo_end_s": 946.533
     },
     {
       "type": "PHOTO",
       "id": "s165",
-      "durF": 334,
+      "durF": 316,
       "_sec": "tax_mistake",
       "src": "tn_tax_office",
       "cap": "The hidden cost",
       "zoom": 106,
       "pan": "slow_pan_left",
       "_vo": "And most real estate agents in Tennessee will not bring it up because they are focused on closing the sale, not optimizing your twenty-year tax picture.",
-      "_t": 1101.933
+      "_t": 1101.933,
+      "vo_start_s": 946.533,
+      "vo_end_s": 957.067
     },
     {
       "type": "MGFX",
       "id": "s166",
-      "durF": 243,
+      "durF": 230,
       "_sec": "tax_mistake",
       "motif": "product_card",
       "title": "The Tax Ledger",
@@ -2738,36 +3070,42 @@
         "url": "tennesseebound.it.com"
       },
       "_vo": "That is exactly why I built the Tax Ledger. Every county's property tax rate. Which twenty-seven counties offer the senior freeze. What the income limits are in each one. How to actually apply. Twenty-seven dollars.",
-      "_t": 1113.067
+      "_t": 1113.067,
+      "vo_start_s": 957.067,
+      "vo_end_s": 964.733
     },
     {
       "type": "PHOTO",
       "id": "s167",
-      "durF": 199,
+      "durF": 188,
       "_sec": "tax_mistake",
       "src": "tn_river_valley",
       "cap": "The Tax Ledger",
       "zoom": 108,
       "pan": "slow_pan_right",
       "_split": "auto-split from s153",
-      "_t": 1121.167
+      "_t": 1121.167,
+      "vo_start_s": 964.733,
+      "vo_end_s": 971
     },
     {
       "type": "PHOTO",
       "id": "s168",
-      "durF": 230,
+      "durF": 217,
       "_sec": "tax_mistake",
       "src": "tn_senior_home",
       "cap": "Compare counties first",
       "zoom": 104,
       "pan": "slow_pan_right",
       "_vo": "If you are comparing counties — and you absolutely should be comparing counties before you compare houses — it condenses about forty hours of research into something you can read in an afternoon.",
-      "_t": 1127.8
+      "_t": 1127.8,
+      "vo_start_s": 971,
+      "vo_end_s": 978.233
     },
     {
       "type": "PHOTO",
       "id": "s169",
-      "durF": 188,
+      "durF": 177,
       "_sec": "tax_mistake",
       "src": "tn_farmland_sunset",
       "cap": "Compare counties first",
@@ -2775,23 +3113,27 @@
       "pan": "push_in",
       "_vo": "If you are comparing counties — and you absolutely should be comparing counties before you compare houses — it condenses about forty hours of research into something you can read in an afternoon.",
       "_split": "auto-split from s154",
-      "_t": 1135.467
+      "_t": 1135.467,
+      "vo_start_s": 978.233,
+      "vo_end_s": 984.133
     },
     {
       "type": "KINETIC",
       "id": "s170",
-      "durF": 238,
+      "durF": 267,
       "_sec": "the_window",
       "text": "The Window",
       "accent": "#C0282D",
       "eye": "NOBODY ELSE IS TALKING ABOUT THIS",
       "_vo": "Now I want to bring something up that nobody else is talking about and it ties everything together.",
-      "_t": 1141.733
+      "_t": 1141.733,
+      "vo_start_s": 984.133,
+      "vo_end_s": 993.033
     },
     {
       "type": "STAT",
       "id": "s171",
-      "durF": 321,
+      "durF": 343,
       "_sec": "the_window",
       "prefix": "",
       "value": 53.6,
@@ -2801,12 +3143,14 @@
       "sub": "Tennessee — right now",
       "color": "#2F6B4F",
       "_vo": "Right now, today, more than half of all homes listed for sale in Tennessee have had at least one price reduction. Fifty-three point six percent.",
-      "_t": 1149.667
+      "_t": 1149.667,
+      "vo_start_s": 993.033,
+      "vo_end_s": 1004.467
     },
     {
       "type": "STAT",
       "id": "s172",
-      "durF": 149,
+      "durF": 159,
       "_sec": "the_window",
       "prefix": "",
       "value": 12000,
@@ -2815,12 +3159,14 @@
       "sub": "Across the entire state",
       "color": "#2F6B4F",
       "_vo": "There are nearly twelve thousand price-reduced listings across the state.",
-      "_t": 1160.367
+      "_t": 1160.367,
+      "vo_start_s": 1004.467,
+      "vo_end_s": 1009.767
     },
     {
       "type": "ARTICLE",
       "id": "s173",
-      "durF": 321,
+      "durF": 343,
       "_sec": "the_window",
       "motif": "data_table",
       "data": {
@@ -2841,12 +3187,14 @@
         ]
       },
       "_vo": "In Nashville, more than a third of all listings are sitting with price cuts and the median time on market has stretched to sixty-seven days.",
-      "_t": 1165.333
+      "_t": 1165.333,
+      "vo_start_s": 1009.767,
+      "vo_end_s": 1021.2
     },
     {
       "type": "INFOGRAPHIC",
       "id": "s174",
-      "durF": 206,
+      "durF": 220,
       "_sec": "the_window",
       "motif": "opposing_forces",
       "title": "Two Opposing Forces — Overlapping Now",
@@ -2864,24 +3212,28 @@
         "result": "Rare overlap — won't last"
       },
       "_vo": "What that means is you are living in a rare moment where two opposing forces overlap. On one side, you have forty-two thousand net domestic migrants pouring into the state every year. On the other side, you have sellers who overshot on their listing prices.",
-      "_t": 1176.033
+      "_t": 1176.033,
+      "vo_start_s": 1021.2,
+      "vo_end_s": 1028.533
     },
     {
       "type": "PHOTO",
       "id": "s175",
-      "durF": 168,
+      "durF": 179,
       "_sec": "the_window",
       "src": "tn_landscape_golden",
       "cap": "Two Opposing Forces — Overlapping Now",
       "zoom": 106,
       "pan": "slow_pan_left",
       "_split": "second-pass split from s159",
-      "_t": 1182.9
+      "_t": 1182.9,
+      "vo_start_s": 1028.533,
+      "vo_end_s": 1034.5
     },
     {
       "type": "PHOTO",
       "id": "s176",
-      "durF": 188,
+      "durF": 201,
       "_sec": "the_window",
       "src": "tn_landscape_golden",
       "cap": "Two Opposing Forces — Overlapping Now",
@@ -2889,12 +3241,14 @@
       "pan": "push_in",
       "_vo": "(visual break — B-roll)",
       "_split": "auto-split from s159",
-      "_t": 1188.5
+      "_t": 1188.5,
+      "vo_start_s": 1034.5,
+      "vo_end_s": 1041.2
     },
     {
       "type": "MGFX",
       "id": "s177",
-      "durF": 202,
+      "durF": 216,
       "_sec": "the_window",
       "motif": "force_collision",
       "title": "These Forces Cannot Coexist",
@@ -2904,34 +3258,40 @@
         "result": "Migration eats inventory"
       },
       "_vo": "Those two forces cannot coexist forever. The migration eats the inventory. The price cuts disappear.",
-      "_t": 1194.767
+      "_t": 1194.767,
+      "vo_start_s": 1041.2,
+      "vo_end_s": 1048.4
     },
     {
       "type": "KINETIC",
       "id": "s178",
-      "durF": 321,
+      "durF": 343,
       "_sec": "the_window",
       "text": "Multiple offers. Waived inspections. The insanity returns.",
       "accent": "#C0282D",
       "_vo": "And then you are back to multiple offers and waived inspections and all the insanity that Nashville went through between twenty twenty and twenty twenty-two.",
-      "_t": 1201.5
+      "_t": 1201.5,
+      "vo_start_s": 1048.4,
+      "vo_end_s": 1059.833
     },
     {
       "type": "PHOTO",
       "id": "s179",
-      "durF": 238,
+      "durF": 254,
       "_sec": "the_window",
       "src": "tn_classic_home",
       "cap": "Tennessee listings",
       "zoom": 106,
       "pan": "push_in",
       "_vo": "That cycle will repeat in the smaller markets. It just has not started yet in most of them.",
-      "_t": 1212.2
+      "_t": 1212.2,
+      "vo_start_s": 1059.833,
+      "vo_end_s": 1068.3
     },
     {
       "type": "QUOTE",
       "id": "s180",
-      "durF": 310,
+      "durF": 331,
       "_sec": "the_window",
       "user": "Tennessee Bound Subscriber",
       "meta": "Email received last month",
@@ -2942,12 +3302,14 @@
         "I had to bid $15,000 over asking."
       ],
       "_vo": "She said she had been watching Tennessee videos for two years. She finally flew out, toured three towns, and found a home she loved.",
-      "_t": 1220.133
+      "_t": 1220.133,
+      "vo_start_s": 1068.3,
+      "vo_end_s": 1079.333
     },
     {
       "type": "STAT",
       "id": "s181",
-      "durF": 334,
+      "durF": 357,
       "_sec": "the_window",
       "prefix": "+$",
       "value": 15000,
@@ -2956,12 +3318,14 @@
       "sub": "The cost of waiting two years",
       "color": "#C0282D",
       "_vo": "She had to bid fifteen thousand over asking. The home she had been watching for two years cost her fifteen thousand dollars more because she waited.",
-      "_t": 1230.467
+      "_t": 1230.467,
+      "vo_start_s": 1079.333,
+      "vo_end_s": 1091.233
     },
     {
       "type": "INFOGRAPHIC",
       "id": "s182",
-      "durF": 204,
+      "durF": 218,
       "_sec": "the_window",
       "motif": "cost_of_waiting",
       "title": "$15,000 — What That Means",
@@ -2982,35 +3346,41 @@
         ]
       },
       "_vo": "Fifteen thousand dollars is real money on a two-hundred-thousand-dollar house. That is a year of property taxes. That is six months of living expenses in a low-cost Tennessee town.",
-      "_t": 1241.6
+      "_t": 1241.6,
+      "vo_start_s": 1091.233,
+      "vo_end_s": 1098.5
     },
     {
       "type": "PHOTO",
       "id": "s183",
-      "durF": 166,
+      "durF": 177,
       "_sec": "the_window",
       "src": "tn_river_valley",
       "cap": "$15,000 — What That Means",
       "zoom": 108,
       "pan": "slow_pan_right",
       "_split": "auto-split from s165",
-      "_t": 1248.4
+      "_t": 1248.4,
+      "vo_start_s": 1098.5,
+      "vo_end_s": 1104.4
     },
     {
       "type": "KINETIC",
       "id": "s184",
-      "durF": 141,
+      "durF": 151,
       "_sec": "the_window",
       "text": "She is not the exception. She is the pattern.",
       "accent": "#C0282D",
       "hi": "the pattern",
       "_vo": "And she is not the exception. She is the pattern.",
-      "_t": 1253.933
+      "_t": 1253.933,
+      "vo_start_s": 1104.4,
+      "vo_end_s": 1109.433
     },
     {
       "type": "MGFX",
       "id": "s185",
-      "durF": 210,
+      "durF": 224,
       "_sec": "the_window",
       "motif": "window_closing",
       "title": "The Window Is Closing",
@@ -3025,24 +3395,28 @@
         "timeline": "2-3 more years at most"
       },
       "_vo": "So when I say the window is closing, I am not being dramatic for a thumbnail. I am telling you that the specific combination of cheap prices, motivated sellers, and high inventory will not survive another two or three years of forty-two thousand people arriving annually.",
-      "_t": 1258.633
+      "_t": 1258.633,
+      "vo_start_s": 1109.433,
+      "vo_end_s": 1116.9
     },
     {
       "type": "PHOTO",
       "id": "s186",
-      "durF": 172,
+      "durF": 184,
       "_sec": "the_window",
       "src": "tn_river_valley",
       "cap": "The Window Is Closing",
       "zoom": 106,
       "pan": "slow_pan_left",
       "_split": "second-pass split from s167",
-      "_t": 1265.633
+      "_t": 1265.633,
+      "vo_start_s": 1116.9,
+      "vo_end_s": 1123.033
     },
     {
       "type": "PHOTO",
       "id": "s187",
-      "durF": 191,
+      "durF": 204,
       "_sec": "the_window",
       "src": "tn_farmland_sunset",
       "cap": "The Window Is Closing",
@@ -3050,23 +3424,27 @@
       "pan": "push_in",
       "_vo": "(visual break — B-roll)",
       "_split": "auto-split from s167",
-      "_t": 1271.367
+      "_t": 1271.367,
+      "vo_start_s": 1123.033,
+      "vo_end_s": 1129.833
     },
     {
       "type": "KINETIC",
       "id": "s188",
-      "durF": 108,
+      "durF": 117,
       "_sec": "math_close",
       "text": "Let me bottom-line this.",
       "accent": "#C0282D",
       "eye": "THE MATH",
       "_vo": "Let me bottom-line this.",
-      "_t": 1277.733
+      "_t": 1277.733,
+      "vo_start_s": 1129.833,
+      "vo_end_s": 1133.733
     },
     {
       "type": "STAT",
       "id": "s189",
-      "durF": 202,
+      "durF": 194,
       "_sec": "math_close",
       "prefix": "$",
       "value": 135000,
@@ -3075,12 +3453,14 @@
       "sub": "You can still buy this — right now",
       "color": "#2F6B4F",
       "_vo": "You can still buy a home in Tennessee for a hundred and thirty-five thousand dollars.",
-      "_t": 1281.333
+      "_t": 1281.333,
+      "vo_start_s": 1133.733,
+      "vo_end_s": 1140.2
     },
     {
       "type": "MGFX",
       "id": "s190",
-      "durF": 256,
+      "durF": 246,
       "_sec": "math_close",
       "motif": "checklist_stack",
       "title": "What Tennessee Gives You",
@@ -3094,35 +3474,41 @@
         ]
       },
       "_vo": "You can live in a state with no income tax. You can pay property taxes that are a fraction of what coastal states charge. And your Social Security check can actually function as a retirement income here.",
-      "_t": 1288.067
+      "_t": 1288.067,
+      "vo_start_s": 1140.2,
+      "vo_end_s": 1148.4
     },
     {
       "type": "PHOTO",
       "id": "s191",
-      "durF": 209,
+      "durF": 201,
       "_sec": "math_close",
       "src": "tn_landscape_golden",
       "cap": "What Tennessee Gives You",
       "zoom": 108,
       "pan": "slow_pan_right",
       "_split": "auto-split from s170",
-      "_t": 1296.6
+      "_t": 1296.6,
+      "vo_start_s": 1148.4,
+      "vo_end_s": 1155.1
     },
     {
       "type": "KINETIC",
       "id": "s192",
-      "durF": 154,
+      "durF": 148,
       "_sec": "math_close",
       "text": "That is not a gimmick. It is math.",
       "accent": "#C0282D",
       "hi": "math",
       "_vo": "That is real. That is not a gimmick. It is math.",
-      "_t": 1303.567
+      "_t": 1303.567,
+      "vo_start_s": 1155.1,
+      "vo_end_s": 1160.033
     },
     {
       "type": "INFOGRAPHIC",
       "id": "s193",
-      "durF": 259,
+      "durF": 249,
       "_sec": "math_close",
       "motif": "equity_math",
       "title": "The California → Tennessee Math",
@@ -3155,24 +3541,28 @@
         ]
       },
       "_vo": "If you sell a home in California for six hundred thousand dollars and you buy a home in Dyersburg for a hundred and fifty thousand, you pocket four hundred and fifty thousand in equity. Put that in a basic high-yield savings account at four percent and you are earning eighteen thousand dollars a year in interest alone.",
-      "_t": 1308.7
+      "_t": 1308.7,
+      "vo_start_s": 1160.033,
+      "vo_end_s": 1168.333
     },
     {
       "type": "PHOTO",
       "id": "s194",
-      "durF": 211,
+      "durF": 203,
       "_sec": "math_close",
       "src": "tn_landscape_golden",
       "cap": "The California → Tennessee Math",
       "zoom": 106,
       "pan": "slow_pan_left",
       "_split": "second-pass split from s172",
-      "_t": 1317.333
+      "_t": 1317.333,
+      "vo_start_s": 1168.333,
+      "vo_end_s": 1175.1
     },
     {
       "type": "PHOTO",
       "id": "s195",
-      "durF": 236,
+      "durF": 227,
       "_sec": "math_close",
       "src": "tn_river_valley",
       "cap": "The California → Tennessee Math",
@@ -3180,24 +3570,28 @@
       "pan": "push_in",
       "_vo": "(visual break — B-roll)",
       "_split": "auto-split from s172",
-      "_t": 1324.367
+      "_t": 1324.367,
+      "vo_start_s": 1175.1,
+      "vo_end_s": 1182.667
     },
     {
       "type": "PHOTO",
       "id": "s196",
-      "durF": 166,
+      "durF": 159,
       "_sec": "math_close",
       "src": "nashville_expensive",
       "cap": "California — $600K median",
       "zoom": 108,
       "pan": "slow_pan_left",
       "_vo": "If you sell a home in California for six hundred thousand dollars.",
-      "_t": 1332.233
+      "_t": 1332.233,
+      "vo_start_s": 1182.667,
+      "vo_end_s": 1187.967
     },
     {
       "type": "STAT",
       "id": "s197",
-      "durF": 149,
+      "durF": 143,
       "_sec": "math_close",
       "prefix": "$",
       "value": 450000,
@@ -3206,12 +3600,14 @@
       "sub": "$600K sale → $150K purchase",
       "color": "#2F6B4F",
       "_vo": "you pocket four hundred and fifty thousand in equity.",
-      "_t": 1337.767
+      "_t": 1337.767,
+      "vo_start_s": 1187.967,
+      "vo_end_s": 1192.733
     },
     {
       "type": "STAT",
       "id": "s198",
-      "durF": 298,
+      "durF": 286,
       "_sec": "math_close",
       "prefix": "$",
       "value": 18000,
@@ -3220,12 +3616,14 @@
       "sub": "4% on $450K — doing nothing",
       "color": "#2F6B4F",
       "_vo": "Put that in a basic high-yield savings account at four percent and you are earning eighteen thousand dollars a year in interest alone.",
-      "_t": 1342.733
+      "_t": 1342.733,
+      "vo_start_s": 1192.733,
+      "vo_end_s": 1202.267
     },
     {
       "type": "BARS",
       "id": "s199",
-      "durF": 210,
+      "durF": 202,
       "_sec": "math_close",
       "title": "Your Income vs. Local Median",
       "unit": "K",
@@ -3243,43 +3641,51 @@
       ],
       "_vo": "Add your Social Security on top of that. You are now making close to forty-five thousand a year in a town where the median household income is about thirty-five thousand.",
       "_t": 1352.667,
-      "prefix": "$"
+      "prefix": "$",
+      "vo_start_s": 1202.267,
+      "vo_end_s": 1209
     },
     {
       "type": "KINETIC",
       "id": "s200",
-      "durF": 172,
+      "durF": 165,
       "_sec": "math_close",
       "text": "Your Income vs. Local Median",
       "accent": "#C0282D",
       "_split": "auto-split from s176",
-      "_t": 1359.667
+      "_t": 1359.667,
+      "vo_start_s": 1209,
+      "vo_end_s": 1214.5
     },
     {
       "type": "KINETIC",
       "id": "s201",
-      "durF": 230,
+      "durF": 221,
       "_sec": "math_close",
       "text": "That is not a lifestyle downgrade. That",
       "accent": "#2F6B4F",
       "hi": "lifestyle inversion",
       "_vo": "You go from barely scraping by in California to being above the local median income in Tennessee without working a single day. That is not a lifestyle downgrade. That is a lifestyle inversion.",
-      "_t": 1365.4
+      "_t": 1365.4,
+      "vo_start_s": 1214.5,
+      "vo_end_s": 1221.867
     },
     {
       "type": "KINETIC",
       "id": "s202",
-      "durF": 188,
+      "durF": 180,
       "_sec": "math_close",
       "text": "is a lifestyle inversion.",
       "accent": "#2F6B4F",
       "_split": "auto-split from s177",
-      "_t": 1373.067
+      "_t": 1373.067,
+      "vo_start_s": 1221.867,
+      "vo_end_s": 1227.867
     },
     {
       "type": "PHOTO",
       "id": "s203",
-      "durF": 108,
+      "durF": 104,
       "_sec": "math_close",
       "src": "tn_dream_home",
       "cap": "Tennessee",
@@ -3287,22 +3693,26 @@
       "zoom": 106,
       "pan": "push_in",
       "_vo": "That is a lifestyle inversion.",
-      "_t": 1379.333
+      "_t": 1379.333,
+      "vo_start_s": 1227.867,
+      "vo_end_s": 1231.333
     },
     {
       "type": "KINETIC",
       "id": "s204",
-      "durF": 141,
+      "durF": 135,
       "_sec": "math_close",
       "text": "But math changes. And it is changing in one direction.",
       "accent": "#C0282D",
       "_vo": "But math changes. And it is changing in one direction.",
-      "_t": 1382.933
+      "_t": 1382.933,
+      "vo_start_s": 1231.333,
+      "vo_end_s": 1235.833
     },
     {
       "type": "MGFX",
       "id": "s205",
-      "durF": 250,
+      "durF": 240,
       "_sec": "math_close",
       "motif": "product_lineup",
       "title": "Tennessee Bound Guides",
@@ -3329,69 +3739,81 @@
         "url": "tennesseebound.it.com"
       },
       "_vo": "The Tax Ledger covers taxes for twenty-seven dollars. The Town Ledger breaks down over thirty towns side by side for forty-seven. And the Landing Ledger bundles all of it with a full moving checklist for ninety-seven.",
-      "_t": 1387.633
+      "_t": 1387.633,
+      "vo_start_s": 1235.833,
+      "vo_end_s": 1243.833
     },
     {
       "type": "PHOTO",
       "id": "s206",
-      "durF": 204,
+      "durF": 196,
       "_sec": "math_close",
       "src": "tn_farmland_sunset",
       "cap": "Tennessee Bound Guides",
       "zoom": 108,
       "pan": "slow_pan_right",
       "_split": "auto-split from s180",
-      "_t": 1395.967
+      "_t": 1395.967,
+      "vo_start_s": 1243.833,
+      "vo_end_s": 1250.367
     },
     {
       "type": "PHOTO",
       "id": "s207",
-      "durF": 321,
+      "durF": 306,
       "_sec": "math_close",
       "src": "tn_sunset_porch",
       "cap": "Tennessee living",
       "zoom": 104,
       "pan": "slow_pan_right",
       "_vo": "They exist because I got tired of answering the same questions in the comments that could be solved with the right data in one place.",
-      "_t": 1402.767
+      "_t": 1402.767,
+      "vo_start_s": 1250.367,
+      "vo_end_s": 1260.567
     },
     {
       "type": "KINETIC",
       "id": "s208",
-      "durF": 177,
+      "durF": 178,
       "_sec": "cta_final",
       "text": "Before you close this video — two things.",
       "accent": "#C0282D",
       "eye": "DO THIS NOW",
       "_vo": "Now before you close this video I need you to do two things.",
-      "_t": 1413.467
+      "_t": 1413.467,
+      "vo_start_s": 1260.567,
+      "vo_end_s": 1266.5
     },
     {
       "type": "PHOTO",
       "id": "s209",
-      "durF": 170,
+      "durF": 157,
       "_sec": "cta_final",
       "src": "tn_sunset_view",
       "cap": "",
       "zoom": 106,
       "pan": "push_in",
       "_split": "auto-split from s183",
-      "_t": 1419.367
+      "_t": 1419.367,
+      "vo_start_s": 1266.5,
+      "vo_end_s": 1271.733
     },
     {
       "type": "CTA",
       "id": "s210",
-      "durF": 208,
+      "durF": 192,
       "_sec": "cta_final",
       "headline": "Comment & Subscribe",
       "note": "Tell me your state and your biggest hesitation about Tennessee",
       "_vo": "First, drop a comment and tell me what state you are sitting in right now and what your biggest hesitation is about Tennessee. I read every single comment.",
-      "_t": 1425.033
+      "_t": 1425.033,
+      "vo_start_s": 1271.733,
+      "vo_end_s": 1278.133
     },
     {
       "type": "ARTICLE",
       "id": "s211",
-      "durF": 262,
+      "durF": 242,
       "_sec": "cta_final",
       "motif": "source_citation",
       "data": {
@@ -3400,29 +3822,35 @@
         "date": "Coming soon"
       },
       "_vo": "Next week I am releasing a breakdown of the five Tennessee counties with the absolute lowest total cost of retirement.",
-      "_t": 1431.967
+      "_t": 1431.967,
+      "vo_start_s": 1278.133,
+      "vo_end_s": 1286.2
     },
     {
       "type": "KINETIC",
       "id": "s212",
-      "durF": 226,
+      "durF": 209,
       "_sec": "cta_final",
       "text": "Two of them are going to surprise you.",
       "accent": "#C0282D",
       "_vo": "Two of them are going to surprise you because they almost never get mentioned on other channels.",
-      "_t": 1440.7
+      "_t": 1440.7,
+      "vo_start_s": 1286.2,
+      "vo_end_s": 1293.167
     },
     {
       "type": "PHOTO",
       "id": "s213",
-      "durF": 285,
+      "durF": 263,
       "_sec": "cta_final",
       "src": "tn_welcome_back",
       "cap": "Tennessee Bound",
       "zoom": 108,
       "pan": "push_in",
       "_vo": "If you are serious about this move, you do not want to miss that one. I will see you in that video.",
-      "_t": 1448.233
+      "_t": 1448.233,
+      "vo_start_s": 1293.167,
+      "vo_end_s": 1301.933
     }
   ]
 }

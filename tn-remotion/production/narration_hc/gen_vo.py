@@ -11,7 +11,7 @@ import numpy as np
 import soundfile as sf
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-SCRIPT = os.path.join(HERE, "..", "SCRIPT.md")
+SCRIPT = os.path.join(HERE, "..", "..", "..", "production", "scripts", "tn-affordable-housing.md")
 MODELS = "/home/user/models"
 OUT_WAV = os.path.join(HERE, "vo.wav")
 OUT_JSON = os.path.join(HERE, "sentences.json")
