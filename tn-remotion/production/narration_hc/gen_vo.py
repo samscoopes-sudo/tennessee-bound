@@ -17,7 +17,7 @@ OUT_WAV = os.path.join(HERE, "vo.wav")
 OUT_JSON = os.path.join(HERE, "sentences.json")
 
 VOICE = "am_michael"
-SPEED = 0.9
+SPEED = 1.0
 SR = 24000
 GAP_SENT = 0.12      # seconds between sentences
 GAP_PARA = 0.30      # seconds between paragraphs
